@@ -106,7 +106,7 @@ export default function Onboarding() {
               <div className="row-title">{a.label}</div>
               <div className="row-sub">{a.sub}</div>
             </div>
-            <span style={{ color: 'var(--accent)', fontWeight: 800 }}>{activity === a.value ? '✓' : ''}</span>
+            {activity === a.value && <span className="pill accent">Selected</span>}
           </div>
         ))}
       </Card>
@@ -138,7 +138,7 @@ export default function Onboarding() {
         )}
       </Card>
       {p && (
-        <Card>
+        <Card className="hero">
           <div className="muted small">Estimated maintenance: {fmt(p.tdee)} kcal</div>
           <div className="big-num" style={{ margin: '6px 0' }}>
             {fmt(p.t.kcal)} kcal / day

@@ -131,8 +131,10 @@ function Thumb(props: { photo: ProgressPhoto; onClick?: () => void; selected?: b
   const url = usePhotoUrl(props.photo.id)
   return (
     <button className={`pg-thumb ${props.selected ? 'on' : ''} ${props.small ? 'small' : ''}`} onClick={props.onClick} aria-label={`${poseLabel(props.photo.pose)} photo, ${formatDay(props.photo.date)}`}>
-      {url ? <img src={url} alt="" draggable={false} /> : <span className="pg-thumb-blank" />}
-      <span className="pg-thumb-cap">{formatShort(props.photo.date)}</span>
+      <span className="pg-thumb-frame">
+        {url ? <img src={url} alt="" draggable={false} /> : <span className="pg-thumb-blank" />}
+        <span className="pg-thumb-cap">{formatShort(props.photo.date)}</span>
+      </span>
     </button>
   )
 }
@@ -239,12 +241,14 @@ function PhotoViewer(props: { id: string; series: TrendPoint[] }) {
         </button>
       }
     >
-      <div className="pg-viewer">{url ? <img src={url} alt={`${poseLabel(photo.pose)} photo`} /> : <div className="loading">Loading…</div>}</div>
+      <div className="pg-viewer">
+        <div className="pg-viewer-frame">{url ? <img src={url} alt={`${poseLabel(photo.pose)} photo`} /> : <div className="loading">Loading…</div>}</div>
+      </div>
       <div className="pg-viewer-meta">
-        <span className="pill">{poseLabel(photo.pose)}</span>
-        <span className="muted small">{dateWithYear(photo.date)}</span>
+        <span className="pill accent">{poseLabel(photo.pose)}</span>
+        <span className="label-xs">{dateWithYear(photo.date)}</span>
         {w != null && (
-          <span className="small num">
+          <span className="pg-viewer-w">
             Trend {kgToDisplay(w, units).toFixed(1)} {weightUnit(units)}
           </span>
         )}
@@ -307,14 +311,14 @@ function CompareSheet(props: { initialPose?: PhotoPose }) {
           <div className="pg-compare-summary">
             <div>
               <div className="label-xs">Between</div>
-              <div className="small">
+              <div className="pg-compare-dates">
                 {dateWithYear(a.date)} → {dateWithYear(b.date)}
                 <span className="muted"> · {Math.abs(daysBetween(a.date, b.date))} days</span>
               </div>
             </div>
             <div className="pg-compare-change">
               <div className="label-xs">Trend change</div>
-              <div className="num pg-compare-val">{wa != null && wb != null ? `${signed(kgToDisplay(wb - wa, units))} ${unit}` : '–'}</div>
+              <div className="pg-compare-val">{wa != null && wb != null ? `${signed(kgToDisplay(wb - wa, units))} ${unit}` : '–'}</div>
             </div>
           </div>
           <Segmented
@@ -360,8 +364,8 @@ function CompareSide(props: { id: string; title: string; weight?: string }) {
     <div>
       <div className="pg-side">{url && <img src={url} alt="" draggable={false} />}</div>
       <div className="pg-side-cap">
-        <strong className="small">{props.title}</strong>
-        {props.weight && <span className="muted small num">{props.weight}</span>}
+        <strong>{props.title}</strong>
+        {props.weight && <span className="muted">{props.weight}</span>}
       </div>
     </div>
   )
@@ -383,33 +387,35 @@ function BeforeAfter(props: { before: string; after: string; beforeLabel: string
 
   return (
     <>
-      <div
-        ref={box}
-        className="pg-ba"
-        onPointerDown={(e) => {
-          dragging.current = true
-          e.currentTarget.setPointerCapture(e.pointerId)
-          move(e)
-        }}
-        onPointerMove={(e) => {
-          if (dragging.current) move(e)
-        }}
-        onPointerUp={() => (dragging.current = false)}
-        onPointerCancel={() => (dragging.current = false)}
-      >
-        {after && <img src={after} alt="" draggable={false} />}
-        {before && <img src={before} alt="" draggable={false} style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }} />}
-        <div className="pg-ba-line" style={{ left: `${pos}%` }}>
-          <div className="pg-ba-knob">
-            <svg width={20} height={20} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round">
-              <path d="M9 7l-5 5 5 5M15 7l5 5-5 5" />
-            </svg>
+      <div className="pg-ba-wrap">
+        <div
+          ref={box}
+          className="pg-ba"
+          onPointerDown={(e) => {
+            dragging.current = true
+            e.currentTarget.setPointerCapture(e.pointerId)
+            move(e)
+          }}
+          onPointerMove={(e) => {
+            if (dragging.current) move(e)
+          }}
+          onPointerUp={() => (dragging.current = false)}
+          onPointerCancel={() => (dragging.current = false)}
+        >
+          {after && <img src={after} alt="" draggable={false} />}
+          {before && <img src={before} alt="" draggable={false} style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }} />}
+          <div className="pg-ba-line" style={{ left: `${pos}%` }}>
+            <div className="pg-ba-knob">
+              <svg width={20} height={20} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.6} strokeLinecap="square" strokeLinejoin="miter">
+                <path d="M9 7l-5 5 5 5M15 7l5 5-5 5" />
+              </svg>
+            </div>
           </div>
+          <span className="pg-ba-tag left">{props.beforeLabel}</span>
+          <span className="pg-ba-tag right">{props.afterLabel}</span>
         </div>
-        <span className="pg-ba-tag left">{props.beforeLabel}</span>
-        <span className="pg-ba-tag right">{props.afterLabel}</span>
       </div>
-      <input className="pg-ba-range" type="range" min={0} max={100} value={pos} onChange={(e) => setPos(Number(e.target.value))} aria-label="Before and after position" />
+      <input className="slant-range pg-ba-range" type="range" min={0} max={100} value={pos} onChange={(e) => setPos(Number(e.target.value))} aria-label="Before and after position" />
     </>
   )
 }

@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { THEMES } from '../../ui/theme'
+import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from 'react'
 import './more.css'
 import { useAppState } from '../../store'
 import { targetFor } from '../../calc'
@@ -69,10 +70,11 @@ const IconInfo = () => (
   </Glyph>
 )
 
-function MoreRow(props: { icon: ReactNode; tint: string; title: string; sub?: ReactNode; onClick: () => void }) {
+function MoreRow(props: { n: number; icon: ReactNode; tint: string; title: string; sub?: ReactNode; onClick: () => void }) {
   return (
     <div className="row tappable mo-row" onClick={props.onClick} role="button">
-      <span className="mo-icon" style={{ color: props.tint, background: `color-mix(in srgb, ${props.tint} 16%, transparent)` }}>
+      <span className="idx mo-row-idx">{String(props.n).padStart(2, '0')}</span>
+      <span className="mo-icon" style={{ '--tint': props.tint } as CSSProperties}>
         {props.icon}
       </span>
       <div className="row-main">
@@ -108,44 +110,48 @@ export default function MoreTab() {
       </div>
 
       {needsBackup(s) && (
-        <button className="mo-banner" onClick={openBackup}>
-          <span className="mo-banner-icon">
+        <button className="notice mo-alert" onClick={openBackup}>
+          <span className="mo-alert-icon">
             <IconArchive />
           </span>
-          <span className="mo-banner-text">
-            <b>Back up your data.</b> It only lives on this phone.
+          <span className="mo-alert-text">
+            <span className="mo-alert-title">Back up your data</span>
+            <span className="mo-alert-sub">It only lives on this phone.</span>
           </span>
-          <IconChevronRight />
+          <span className="mo-chev">
+            <IconChevronRight />
+          </span>
         </button>
       )}
 
       <div className="section-label">Your plan</div>
-      <Card>
-        <MoreRow icon={<IconTarget />} tint="var(--accent)" title="Goals & targets" sub={`${goalSummary(s)} · ${fmt(t.kcal)} kcal today`} onClick={openGoals} />
-        <MoreRow icon={<IconUser />} tint="var(--protein)" title="Profile" sub={profileSummary(s)} onClick={openProfile} />
-        <MoreRow icon={<IconClock />} tint="var(--warn)" title="Fasting timer" sub={fastSub} onClick={openFasting} />
+      <Card className="mo-menu">
+        <MoreRow n={1} icon={<IconTarget />} tint="var(--accent)" title="Goals & targets" sub={`${goalSummary(s)} · ${fmt(t.kcal)} kcal today`} onClick={openGoals} />
+        <MoreRow n={2} icon={<IconUser />} tint="var(--protein)" title="Profile" sub={profileSummary(s)} onClick={openProfile} />
+        <MoreRow n={3} icon={<IconClock />} tint="var(--warn)" title="Fasting timer" sub={fastSub} onClick={openFasting} />
       </Card>
 
       <div className="section-label">Data</div>
-      <Card>
-        <MoreRow icon={<IconHeart />} tint="var(--bad)" title="Apple Health import" sub={healthSummary(s)} onClick={openHealthImport} />
-        <MoreRow icon={<IconStar />} tint="var(--carbs)" title="My foods & meals" sub={myFoodsSummary(s)} onClick={openMyFoods} />
-        <MoreRow icon={<IconArchive />} tint="var(--good)" title="Backup & restore" sub={backupLabel(s.settings.lastBackupAt)} onClick={openBackup} />
+      <Card className="mo-menu">
+        <MoreRow n={1} icon={<IconHeart />} tint="var(--bad)" title="Apple Health import" sub={healthSummary(s)} onClick={openHealthImport} />
+        <MoreRow n={2} icon={<IconStar />} tint="var(--carbs)" title="My foods & meals" sub={myFoodsSummary(s)} onClick={openMyFoods} />
+        <MoreRow n={3} icon={<IconArchive />} tint="var(--good)" title="Backup & restore" sub={backupLabel(s.settings.lastBackupAt)} onClick={openBackup} />
       </Card>
 
       <div className="section-label">App</div>
-      <Card>
+      <Card className="mo-menu">
         <MoreRow
+          n={1}
           icon={<IconGear />}
-          tint="var(--muted)"
+          tint="var(--ice)"
           title="Settings"
-          sub={`${s.settings.theme === 'system' ? 'System' : s.settings.theme === 'light' ? 'Light' : 'Dark'} theme · ${s.profile.units === 'imperial' ? 'lb / ft' : 'kg / cm'}`}
+          sub={`${THEMES.find((t) => t.value === s.settings.theme)?.label ?? 'Moonlight'} theme · ${s.profile.units === 'imperial' ? 'lb / ft' : 'kg / cm'}`}
           onClick={openSettings}
         />
-        {!standalone && <MoreRow icon={<IconPhone />} tint="var(--water)" title="Add to Home Screen" sub="Get the full-screen app" onClick={openHomeScreenHelp} />}
-        <MoreRow icon={<IconInfo />} tint="var(--muted)" title="About & data sources" sub="Version 1.0" onClick={openAbout} />
+        {!standalone && <MoreRow n={2} icon={<IconPhone />} tint="var(--water)" title="Add to Home Screen" sub="Get the full-screen app" onClick={openHomeScreenHelp} />}
+        <MoreRow n={standalone ? 2 : 3} icon={<IconInfo />} tint="var(--muted)" title="About & data sources" sub="Version 1.0" onClick={openAbout} />
       </Card>
-      <div className="muted small mo-foot-note mo-center">All your data stays on this device.</div>
+      <div className="mo-foot-note mo-center mo-caps">All your data stays on this device.</div>
     </div>
   )
 }

@@ -123,7 +123,11 @@ export type PlanItem = Portion & { id: string; meal: Meal }
 
 export type GroceryItem = { id: string; text: string; checked: boolean }
 
-export type Theme = 'system' | 'light' | 'dark'
+export type Theme = 'moonlight' | 'darkhour' | 'crimson' | 'daylight'
+
+export type Motion = 'full' | 'quick' | 'off'
+
+export type ArtSettings = { bg?: number; portrait?: number; portraitOpacity: number; bgDim: number }
 
 export type AppState = {
   version: number
@@ -146,5 +150,5 @@ export type AppState = {
   grocery: GroceryItem[]
   favorites: string[]
   notes: Record<string, string>
-  settings: { theme: Theme; usdaKey: string; lastBackupAt?: number }
+  settings: { theme: Theme; motion: Motion; usdaKey: string; lastBackupAt?: number; art: ArtSettings }
 }

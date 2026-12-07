@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Forkcast · theme directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,300;0,500;0,700;0,800;1,800&display=swap" rel="stylesheet" />
+<style>
+:root{--navy:#0c0f1d;--deep:#0d1a3a;--blue:#1a6aff;--sky:#209fcd;--cyan:#5fcfdf;--ice:#7dd4fc;--white:#eef6ff;--dim:#7d8fb3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#05070f;color:var(--white);font-family:Montserrat,sans-serif;padding:28px 18px 60px}
+h1{font-family:'Bebas Neue';font-size:44px;letter-spacing:2px;color:var(--ice);transform:skewX(-8deg);display:inline-block}
+.lede{color:var(--dim);max-width:900px;margin:6px 0 22px;font-size:14px;line-height:1.6}
+.row{display:flex;gap:34px;flex-wrap:wrap;align-items:flex-start}
+.col{width:330px}
+.tag{font-family:'Bebas Neue';font-size:30px;letter-spacing:1.5px;display:flex;align-items:center;gap:10px;margin-bottom:4px}
+.tag b{background:var(--cyan);color:var(--navy);padding:0 10px;transform:skewX(-14deg);display:inline-block}
+.desc{font-size:12.5px;color:var(--dim);line-height:1.55;margin-bottom:12px;min-height:58px}
+.phone{position:relative;width:330px;height:690px;border-radius:44px;border:3px solid #1d2440;overflow:hidden;background:var(--navy);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.status{position:absolute;top:12px;left:28px;right:24px;display:flex;justify-content:space-between;font-size:12px;font-weight:700;z-index:30}
+.btn{margin-top:12px;background:none;border:2px solid var(--cyan);color:var(--cyan);font-family:'Bebas Neue';font-size:20px;letter-spacing:1px;padding:6px 16px;cursor:pointer;transform:skewX(-12deg)}
+.btn:hover{background:var(--cyan);color:var(--navy)}
+.wipe{position:absolute;inset:0;z-index:50;pointer-events:none}
+.wipe i{position:absolute;inset:0;transform:scaleX(0);transform-origin:left}
+.wipe i:nth-child(1){background:#0d1a3a}.wipe i:nth-child(2){background:#1a6aff}.wipe i:nth-child(3){background:#7dd4fc}
+.wipe.go i{animation:wipe 900ms cubic-bezier(.77,0,.18,1) both}
+.wipe.go i:nth-child(2){animation-delay:100ms}.wipe.go i:nth-child(3){animation-delay:200ms}
+@keyframes wipe{0%{transform:scaleX(0);transform-origin:left}38%{transform:scaleX(1);transform-origin:left}62%{transform:scaleX(1);transform-origin:right}100%{transform:scaleX(0);transform-origin:right}}
+.stagger>*{opacity:0;transform:translateX(40px) skewX(-6deg)}
+.phone.play .stagger>*{animation:inn 520ms cubic-bezier(.34,1.56,.64,1) forwards}
+@keyframes inn{to{opacity:1;transform:none}}
+.bg-sea{position:absolute;inset:0;background:radial-gradient(120% 60% at 80% 0%,#1b3f8f 0%,#0d1a3a 45%,#0c0f1d 80%)}
+.moonglow{position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,#cfe9ff 0 28%,rgba(125,212,252,.25) 30%,transparent 62%)}
+.ripples{position:absolute;left:-20%;right:-20%;bottom:0;height:40%;background:repeating-linear-gradient(-8deg,transparent 0 22px,rgba(95,207,223,.08) 22px 24px)}
+.slab{position:absolute;background:var(--blue);opacity:.18;transform:skewX(-22deg)}
+.date{font-family:'Bebas Neue';line-height:.85}
+.bebas{font-family:'Bebas Neue';letter-spacing:.5px}
+.tabbar{position:absolute;left:0;right:0;bottom:0;height:78px;z-index:20;display:flex;align-items:flex-end;padding:0 10px 20px;gap:4px}
+.tab{flex:1;font-family:'Bebas Neue';font-size:17px;text-align:center;color:var(--dim);padding:6px 0;transform:skewX(-14deg)}
+.tab.on{background:var(--white);color:var(--navy)}
+</style>
+</head>
+<body>
+<h1>FORKCAST · PICK A DIRECTION</h1>
+<p class="lede">The same Today screen, laid out three ways. All three share the navy, blue and cyan palette, Bebas Neue headings, the three-slab wipe between tabs, slide-in lists that overshoot slightly, and an original moonlit-water background (not a game asset). Tap <b>Play transition</b> under each to see the motion.</p>
+<div class="row">
+
+<div class="col">
+  <div class="tag"><b>A</b> COMMAND MENU</div>
+  <p class="desc">Today screen as a pause menu: meals are giant tilted words down the right, calories left is a huge angled number. The most dramatic look, with the least on screen at once.</p>
+  <div class="phone" id="pa">
+    <div class="bg-sea"></div><div class="moonglow"></div><div class="ripples"></div>
+    <div class="slab" style="left:-40px;top:300px;width:260px;height:120px"></div>
+    <div class="status"><span>9:41</span><span>●●●</span></div>
+    <div style="position:absolute;left:22px;top:52px" class="stagger">
+      <div class="date" style="font-size:64px;color:var(--white)">12/7</div>
+      <div style="display:flex;gap:8px;align-items:center;margin-top:2px">
+        <span class="bebas" style="background:var(--cyan);color:var(--navy);padding:0 8px;font-size:20px;transform:skewX(-14deg)">MON</span>
+        <span style="font-size:11px;font-weight:800;letter-spacing:2px;color:var(--ice)">AFTER SCHOOL</span>
+      </div>
+    </div>
+    <div style="position:absolute;left:18px;top:200px;transform:rotate(-6deg)" class="stagger">
+      <div class="bebas" style="font-size:104px;line-height:.8;color:var(--white)">1,856</div>
+      <div style="font-size:12px;font-weight:800;letter-spacing:3px;color:var(--cyan);margin-left:4px">KCAL REMAINING</div>
+    </div>
+    <div style="position:absolute;right:-6px;top:340px;text-align:right;transform:rotate(-8deg)" class="stagger">
+      <div style="font-family:'Montserrat';font-style:italic;font-weight:800;font-size:42px;line-height:1.05;color:var(--navy);background:var(--white);padding:0 18px 0 30px;clip-path:polygon(8% 0,100% 0,100% 100%,0 100%)">BREAKFAST <span style="font-size:18px">143</span></div>
+      <div style="font-family:'Montserrat';font-style:italic;font-weight:800;font-size:38px;line-height:1.15;margin-right:22px;color:var(--white)">LUNCH</div>
+      <div style="font-family:'Montserrat';font-style:italic;font-weight:800;font-size:38px;line-height:1.1;margin-right:40px;color:var(--white)">DINNER</div>
+      <div style="font-family:'Montserrat';font-style:italic;font-weight:800;font-size:38px;line-height:1.1;margin-right:58px;color:var(--white)">SNACKS</div>
+    </div>
+    <div style="position:absolute;left:20px;right:20px;bottom:100px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px" class="stagger">
+      <div><div class="bebas" style="font-size:15px;color:var(--ice)">PROTEIN 12/168</div><div style="height:6px;background:#1d2a4f;transform:skewX(-30deg)"><div style="width:8%;height:100%;background:var(--cyan)"></div></div></div>
+      <div><div class="bebas" style="font-size:15px;color:var(--ice)">CARBS 1/192</div><div style="height:6px;background:#1d2a4f;transform:skewX(-30deg)"><div style="width:2%;height:100%;background:var(--cyan)"></div></div></div>
+      <div><div class="bebas" style="font-size:15px;color:var(--ice)">FAT 10/62</div><div style="height:6px;background:#1d2a4f;transform:skewX(-30deg)"><div style="width:16%;height:100%;background:var(--cyan)"></div></div></div>
+    </div>
+    <div class="tabbar"><div class="tab on">TODAY</div><div class="tab">PROGRESS</div><div class="tab">INSIGHTS</div><div class="tab">PLAN</div><div class="tab">MORE</div></div>
+    <div class="wipe"><i></i><i></i><i></i></div>
+  </div>
+  <button class="btn" onclick="play('pa')">PLAY TRANSITION</button>
+</div>
+
+<div class="col">
+  <div class="tag"><b>B</b> CALENDAR HUD <span style="font-size:15px;color:var(--cyan)">· RECOMMENDED</span></div>
+  <p class="desc">Keeps today's practical layout (every number visible) but every panel is a slanted card with a cyan shadow slab, a big date-and-moon header, numbered meal rows, and the calorie ring drawn as a moon that fills up.</p>
+  <div class="phone" id="pb">
+    <div class="bg-sea"></div><div class="moonglow" style="opacity:.6"></div><div class="ripples"></div>
+    <div class="status"><span>9:41</span><span>●●●</span></div>
+    <div style="position:absolute;left:18px;right:18px;top:46px;display:flex;justify-content:space-between;align-items:flex-end" class="stagger">
+      <div style="display:flex;align-items:flex-end;gap:8px"><div class="date" style="font-size:58px">12/7</div><div style="padding-bottom:6px"><div class="bebas" style="background:var(--cyan);color:var(--navy);padding:0 8px;font-size:18px;transform:skewX(-14deg);display:inline-block">MON</div><div style="font-size:9.5px;font-weight:800;letter-spacing:2px;color:var(--ice);margin-top:4px">AFTER SCHOOL</div></div></div>
+      <div style="text-align:right;padding-bottom:6px"><svg width="34" height="34" viewBox="0 0 34 34"><circle cx="17" cy="17" r="15" fill="#1d2a4f"/><path d="M17 2a15 15 0 0 1 0 30a9 15 0 0 0 0-30z" fill="#dff1ff"/></svg><div style="font-size:9px;font-weight:700;color:var(--dim);letter-spacing:1px">WAXING</div></div>
+    </div>
+    <div class="stagger" style="position:absolute;left:16px;right:16px;top:132px">
+      <div style="position:relative;margin-bottom:14px">
+        <div style="position:absolute;inset:0;background:var(--blue);transform:translate(6px,6px) skewX(-6deg)"></div>
+        <div style="position:relative;background:#101a36;border:1.5px solid #2b3f72;transform:skewX(-6deg);padding:12px 16px;display:flex;gap:14px;align-items:center">
+          <div style="transform:skewX(6deg);display:flex;gap:14px;align-items:center;width:100%">
+            <div style="position:relative;width:92px;height:92px;flex-shrink:0"><svg width="92" height="92" viewBox="0 0 92 92"><circle cx="46" cy="46" r="40" fill="none" stroke="#1d2a4f" stroke-width="9"/><circle cx="46" cy="46" r="40" fill="none" stroke="#5fcfdf" stroke-width="9" stroke-dasharray="18 251" transform="rotate(-90 46 46)"/></svg><div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center"><div class="bebas" style="font-size:30px;line-height:.9">1,856</div><div style="font-size:8.5px;font-weight:800;letter-spacing:1.5px;color:var(--cyan)">LEFT</div></div></div>
+            <div style="flex:1">
+              <div class="bebas" style="font-size:15px;display:flex;justify-content:space-between"><span>PROTEIN</span><span style="color:var(--dim)">12 / 168</span></div><div style="height:5px;background:#1d2a4f;margin:2px 0 7px;transform:skewX(-30deg)"><div style="width:8%;height:100%;background:#7b93ff"></div></div>
+              <div class="bebas" style="font-size:15px;display:flex;justify-content:space-between"><span>CARBS</span><span style="color:var(--dim)">1 / 192</span></div><div style="height:5px;background:#1d2a4f;margin:2px 0 7px;transform:skewX(-30deg)"><div style="width:2%;height:100%;background:var(--ice)"></div></div>
+              <div class="bebas" style="font-size:15px;display:flex;justify-content:space-between"><span>FAT</span><span style="color:var(--dim)">10 / 62</span></div><div style="height:5px;background:#1d2a4f;margin-top:2px;transform:skewX(-30deg)"><div style="width:16%;height:100%;background:#ff8fb1"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;margin-bottom:14px">
+        <div class="bebas" style="flex:1;text-align:center;background:var(--white);color:var(--navy);font-size:18px;padding:6px 0;transform:skewX(-14deg)">WHAT FITS?</div>
+        <div class="bebas" style="flex:1;text-align:center;border:1.5px solid var(--cyan);color:var(--cyan);font-size:18px;padding:5px 0;transform:skewX(-14deg)">START FAST</div>
+      </div>
+      <div style="background:#101a36;border-left:4px solid var(--cyan);padding:8px 12px;margin-bottom:8px">
+        <div style="display:flex;justify-content:space-between;align-items:center"><div class="bebas" style="font-size:22px"><span style="color:var(--cyan);margin-right:8px">01</span>BREAKFAST</div><span class="bebas" style="font-size:18px;color:var(--ice)">143 ＋</span></div>
+        <div style="font-size:11px;color:#c9d6ef;margin-top:2px">Egg, whole, boiled · 2 eggs · <span style="color:var(--dim)">12p 1c 10f</span></div>
+      </div>
+      <div style="background:#0f1630;border-left:4px solid #2b3f72;padding:8px 12px;margin-bottom:8px;display:flex;justify-content:space-between"><div class="bebas" style="font-size:22px"><span style="color:#4b6299;margin-right:8px">02</span>LUNCH</div><span class="bebas" style="font-size:18px;color:var(--cyan)">＋ ADD</span></div>
+      <div style="background:#0f1630;border-left:4px solid #2b3f72;padding:8px 12px;margin-bottom:8px;display:flex;justify-content:space-between"><div class="bebas" style="font-size:22px"><span style="color:#4b6299;margin-right:8px">03</span>DINNER</div><span class="bebas" style="font-size:18px;color:var(--cyan)">＋ ADD</span></div>
+    </div>
+    <div class="tabbar"><div class="tab on">TODAY</div><div class="tab">PROGRESS</div><div class="tab">INSIGHTS</div><div class="tab">PLAN</div><div class="tab">MORE</div></div>
+    <div class="wipe"><i></i><i></i><i></i></div>
+  </div>
+  <button class="btn" onclick="play('pb')">PLAY TRANSITION</button>
+</div>
+
+<div class="col">
+  <div class="tag"><b>C</b> STATUS SCREEN</div>
+  <p class="desc">An RPG status page. Macros are stats with rank names, your logging streak is a day counter, and meals are a row of slanted cards you swipe. Fun and game-like, but you'd swipe more to see everything.</p>
+  <div class="phone" id="pc">
+    <div class="bg-sea"></div><div class="ripples"></div>
+    <div class="slab" style="right:-60px;top:0;width:160px;height:700px;opacity:.12"></div>
+    <div class="status"><span>9:41</span><span>●●●</span></div>
+    <div class="stagger" style="position:absolute;left:18px;right:18px;top:48px">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start">
+        <div><div style="font-size:10px;font-weight:800;letter-spacing:3px;color:var(--cyan)">STREAK</div><div class="bebas" style="font-size:66px;line-height:.85">DAY 12</div></div>
+        <div style="text-align:right"><div class="date" style="font-size:30px">12/7 MON</div><div style="font-size:9.5px;font-weight:800;letter-spacing:2px;color:var(--ice)">AFTER SCHOOL</div></div>
+      </div>
+      <div style="margin-top:14px;background:var(--white);color:var(--navy);transform:skewX(-8deg);padding:10px 16px">
+        <div style="transform:skewX(8deg);display:flex;justify-content:space-between;align-items:center"><div><div style="font-size:10px;font-weight:800;letter-spacing:2px">CALORIES LEFT</div><div class="bebas" style="font-size:46px;line-height:.9">1,856</div></div><div class="bebas" style="font-size:16px;text-align:right">GOAL 1,999<br/>EATEN 143</div></div>
+      </div>
+      <div style="margin-top:16px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="bebas" style="font-size:20px">PROTEIN</span><span style="font-size:10px;font-weight:800;letter-spacing:1.5px;color:var(--cyan)">RANK 1 · SLACKING</span></div>
+        <div style="display:flex;gap:3px;margin:3px 0 10px">${'<i></i>'}</div>
+      </div>
+    </div>
+    <div class="stagger" style="position:absolute;left:18px;right:18px;top:300px" id="stats"></div>
+    <div class="stagger" style="position:absolute;left:0;right:0;top:470px;display:flex;gap:12px;padding-left:18px">
+      <div style="flex:0 0 120px;height:150px;background:var(--white);color:var(--navy);transform:skewX(-8deg);padding:12px"><div style="transform:skewX(8deg)"><div class="bebas" style="font-size:13px;color:var(--blue)">I</div><div class="bebas" style="font-size:24px;line-height:1">BREAK<br/>FAST</div><div class="bebas" style="font-size:30px;margin-top:16px">143</div></div></div>
+      <div style="flex:0 0 120px;height:150px;background:#101a36;border:1.5px solid #2b3f72;transform:skewX(-8deg);padding:12px"><div style="transform:skewX(8deg)"><div class="bebas" style="font-size:13px;color:var(--cyan)">II</div><div class="bebas" style="font-size:24px;line-height:1">LUNCH</div><div class="bebas" style="font-size:20px;margin-top:38px;color:var(--cyan)">＋ ADD</div></div></div>
+      <div style="flex:0 0 120px;height:150px;background:#101a36;border:1.5px solid #2b3f72;transform:skewX(-8deg);padding:12px"><div style="transform:skewX(8deg)"><div class="bebas" style="font-size:13px;color:var(--cyan)">III</div><div class="bebas" style="font-size:24px;line-height:1">DINNER</div></div></div>
+    </div>
+    <div class="tabbar"><div class="tab on">TODAY</div><div class="tab">PROGRESS</div><div class="tab">INSIGHTS</div><div class="tab">PLAN</div><div class="tab">MORE</div></div>
+    <div class="wipe"><i></i><i></i><i></i></div>
+  </div>
+  <button class="btn" onclick="play('pc')">PLAY TRANSITION</button>
+</div>
+
+</div>
+<script>
+const statDefs=[['CARBS','RANK 1 · STARTING',2,'#7dd4fc'],['FAT','RANK 2 · GROWING',16,'#ff8fb1'],['WATER','RANK 3 · STEADY',40,'#4cc3ff']]
+document.querySelector('#pc .stagger div[style*="gap:3px"]').innerHTML=Array.from({length:10},(_,i)=>`<i style="flex:1;height:8px;transform:skewX(-30deg);background:${i<1?'#7b93ff':'#1d2a4f'}"></i>`).join('')
+document.getElementById('stats').innerHTML=statDefs.map(([n,r,p,c])=>`<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="bebas" style="font-size:20px">${n}</span><span style="font-size:10px;font-weight:800;letter-spacing:1.5px;color:var(--cyan)">${r}</span></div><div style="display:flex;gap:3px;margin:3px 0 10px">${Array.from({length:10},(_,i)=>`<i style="flex:1;height:8px;transform:skewX(-30deg);background:${i<Math.round(p/10)?c:'#1d2a4f'}"></i>`).join('')}</div>`).join('')
+function play(id){const p=document.getElementById(id),w=p.querySelector('.wipe');p.classList.remove('play');w.classList.remove('go');void p.offsetWidth;w.classList.add('go');setTimeout(()=>{document.querySelectorAll('#'+id+' .stagger>*').forEach((el,i)=>{el.style.animationDelay=(i*70)+'ms'});p.classList.add('play')},380)}
+['pa','pb','pc'].forEach((id,i)=>setTimeout(()=>play(id),300+i*250))
+</script>
+</body>
+</html>

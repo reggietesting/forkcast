@@ -144,16 +144,35 @@ export function Progress(props: { value: number; max: number; color?: string; ov
   )
 }
 
-export function Ring(props: { value: number; max: number; size?: number; stroke?: number; color?: string; children?: ReactNode }) {
+export function Ring(props: { value: number; max: number; size?: number; stroke?: number; color?: string; ticks?: boolean; children?: ReactNode }) {
   const size = props.size ?? 150
   const stroke = props.stroke ?? 12
-  const r = (size - stroke) / 2
+  const pad = props.ticks ? 7 : 0
+  const r = (size - stroke) / 2 - pad
   const c = 2 * Math.PI * r
   const frac = props.max > 0 ? Math.min(1, props.value / props.max) : 0
   const over = props.value > props.max
   return (
     <div className="ring" style={{ width: size, height: size }}>
       <svg width={size} height={size}>
+        {props.ticks &&
+          Array.from({ length: 48 }).map((_, i) => {
+            const a = (i / 48) * Math.PI * 2 - Math.PI / 2
+            const r1 = size / 2 - 1
+            const r2 = size / 2 - (i % 4 === 0 ? 6 : 3)
+            const lit = i / 48 <= frac && frac > 0
+            return (
+              <line
+                key={i}
+                x1={size / 2 + Math.cos(a) * r1}
+                y1={size / 2 + Math.sin(a) * r1}
+                x2={size / 2 + Math.cos(a) * r2}
+                y2={size / 2 + Math.sin(a) * r2}
+                stroke={lit ? 'var(--accent)' : 'var(--line)'}
+                strokeWidth={i % 4 === 0 ? 2 : 1}
+              />
+            )
+          })}
         <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="var(--track)" strokeWidth={stroke} />
         <circle
           opacity={frac > 0 ? 1 : 0}
@@ -164,9 +183,8 @@ export function Ring(props: { value: number; max: number; size?: number; stroke?
           stroke={over ? 'var(--bad)' : props.color ?? 'var(--accent)'}
           strokeWidth={stroke}
           strokeDasharray={`${c * frac} ${c}`}
-          strokeLinecap="round"
+          strokeLinecap="butt"
           transform={`rotate(-90 ${size / 2} ${size / 2})`}
-          style={{ transition: 'stroke-dasharray 400ms ease' }}
         />
       </svg>
       <div className="ring-center">{props.children}</div>

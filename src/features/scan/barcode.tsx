@@ -296,66 +296,78 @@ function BarcodeScanner(props: { onFood: (f: Food) => void }) {
     >
       <input ref={fileRef} type="file" accept="image/*" className="scan-file" onChange={onPhoto} />
 
-      <div className={`scan-view ${scanning || phase === 'looking' ? '' : 'hidden'} ${scanning && (cam === 'denied' || cam === 'unavailable' || cam === 'paused') ? 'compact' : ''}`}>
-        <video ref={videoRef} playsInline muted autoPlay className={cam === 'live' ? 'on' : ''} />
-        {cam === 'live' && scanning && (
-          <>
-            <div className="scan-frame">
-              <div className="scan-line" />
+      <div className={`scan-stage ${scanning || phase === 'looking' ? '' : 'hidden'} ${scanning && (cam === 'denied' || cam === 'unavailable' || cam === 'paused') ? 'compact' : ''}`}>
+        <div className="scan-view">
+          <video ref={videoRef} playsInline muted autoPlay className={cam === 'live' ? 'on' : ''} />
+          {cam === 'live' && scanning && (
+            <>
+              <div className="scan-frame">
+                <i className="scan-corner tl" />
+                <i className="scan-corner tr" />
+                <i className="scan-corner bl" />
+                <i className="scan-corner br" />
+                <div className="scan-line" />
+              </div>
+              <div className={`scan-hint ${readerError ? 'bad' : ''}`}>{readerError ? 'The barcode reader didn’t load. Type the number below.' : 'Line up the barcode inside the box'}</div>
+              {torchSupported && (
+                <button className={`icon-btn scan-torch ${torchOn ? 'on' : ''}`} onClick={toggleTorch} aria-label={torchOn ? 'Turn light off' : 'Turn light on'}>
+                  <IconBolt />
+                </button>
+              )}
+            </>
+          )}
+          {cam === 'starting' && scanning && (
+            <div className="scan-msg">
+              <div className="scan-spinner" />
+              <div className="scan-msg-status">Starting the camera…</div>
             </div>
-            <div className="scan-hint">{readerError ? 'The barcode reader didn’t load. Type the number below.' : 'Line up the barcode inside the box'}</div>
-            {torchSupported && (
-              <button className={`scan-torch ${torchOn ? 'on' : ''}`} onClick={toggleTorch} aria-label={torchOn ? 'Turn light off' : 'Turn light on'}>
-                <IconBolt />
+          )}
+          {cam === 'denied' && scanning && (
+            <div className="scan-msg">
+              <span className="scan-badge">
+                <IconCamera />
+              </span>
+              <div className="scan-msg-title">Camera access is off</div>
+              <div className="small">Allow camera access for Safari (Settings → Apps → Safari → Camera), then try again. You can also type the number or use a photo below.</div>
+              <button className="btn" onClick={() => void startCamera()}>
+                Try again
               </button>
-            )}
-          </>
-        )}
-        {cam === 'starting' && scanning && (
-          <div className="scan-msg">
-            <div className="scan-spinner" />
-            <div>Starting the camera…</div>
-          </div>
-        )}
-        {cam === 'denied' && scanning && (
-          <div className="scan-msg">
-            <IconCamera />
-            <div className="scan-msg-title">Camera access is off</div>
-            <div className="small">Allow camera access for Safari (Settings → Apps → Safari → Camera), then try again. You can also type the number or use a photo below.</div>
-            <button className="btn" onClick={() => void startCamera()}>
-              Try again
-            </button>
-          </div>
-        )}
-        {cam === 'unavailable' && scanning && (
-          <div className="scan-msg">
-            <IconCamera />
-            <div className="scan-msg-title">No camera available</div>
-            <div className="small">Type the number or use a photo of the barcode below.</div>
-            <button className="btn" onClick={() => void startCamera()}>
-              Try again
-            </button>
-          </div>
-        )}
-        {cam === 'paused' && scanning && (
-          <div className="scan-msg">
-            <IconCamera />
-            <div className="scan-msg-title">Camera paused</div>
-            <button className="btn primary" onClick={() => void startCamera()}>
-              Restart camera
-            </button>
-          </div>
-        )}
-        {phase === 'looking' && (
-          <div className="scan-msg">
-            <div className="scan-spinner" />
-            <div className="scan-msg-title">Looking up {code}…</div>
-          </div>
-        )}
+            </div>
+          )}
+          {cam === 'unavailable' && scanning && (
+            <div className="scan-msg">
+              <span className="scan-badge">
+                <IconCamera />
+              </span>
+              <div className="scan-msg-title">No camera available</div>
+              <div className="small">Type the number or use a photo of the barcode below.</div>
+              <button className="btn" onClick={() => void startCamera()}>
+                Try again
+              </button>
+            </div>
+          )}
+          {cam === 'paused' && scanning && (
+            <div className="scan-msg">
+              <span className="scan-badge">
+                <IconCamera />
+              </span>
+              <div className="scan-msg-title">Camera paused</div>
+              <button className="btn primary" onClick={() => void startCamera()}>
+                Restart camera
+              </button>
+            </div>
+          )}
+          {phase === 'looking' && (
+            <div className="scan-msg">
+              <div className="scan-spinner" />
+              <div className="scan-msg-title">Looking up {code}…</div>
+            </div>
+          )}
+        </div>
       </div>
 
       {(phase === 'notfound' || phase === 'offline') && (
-        <Card>
+        <Card className="hero">
           <div className="scan-result-code num">{code}</div>
           {phase === 'notfound' ? (
             <>
@@ -390,7 +402,7 @@ function BarcodeScanner(props: { onFood: (f: Food) => void }) {
       {scanning && (
         <Card>
           <form className="scan-type" onSubmit={submitTyped}>
-            <label className="field">
+            <label className="field scan-digits">
               <span className="field-label">Type the number</span>
               <span className="field-input">
                 <input

@@ -251,9 +251,9 @@ function LabelScanner(props: { onFood: (f: Food) => void; barcode?: string }) {
       <input ref={libraryRef} type="file" accept="image/*" className="scan-file" onChange={onPick} />
 
       {phase === 'idle' && (
-        <Card>
+        <Card className="hero">
           <div className="scan-intro">
-            <span className="scan-intro-icon">
+            <span className="scan-badge">
               <IconLabel />
             </span>
             <div>
@@ -261,38 +261,57 @@ function LabelScanner(props: { onFood: (f: Food) => void; barcode?: string }) {
               <div className="muted small">Straight on, in good light, with the whole panel filling the frame. Avoid glare on shiny wrappers.</div>
             </div>
           </div>
-          {props.barcode && <div className="muted small scan-barcode-note">This food will be saved with barcode {props.barcode}, so it scans instantly next time.</div>}
+          {props.barcode && (
+            <div className="muted small scan-barcode-note">
+              This food will be saved with barcode <span className="num">{props.barcode}</span>, so it scans instantly next time.
+            </div>
+          )}
           {pickers}
         </Card>
       )}
 
       {preview && (
-        <div className="scan-preview">
+        <div className={`scan-preview ${phase === 'reading' ? 'reading' : ''}`}>
           <img src={preview} alt="Label photo" />
+          {phase === 'reading' && <div className="scan-line" />}
         </div>
       )}
 
       {phase === 'reading' && (
         <Card>
           <div className="scan-reading">
-            <span>{status}</span>
-            <span className="num muted">{Math.round(progress * 100)}%</span>
+            <span className="scan-reading-status">{status}</span>
+            <span className="scan-pct num">
+              {Math.round(progress * 100)}
+              <small>%</small>
+            </span>
           </div>
-          <Progress value={progress} max={1} />
+          <div className="scan-bar">
+            <Progress value={progress} max={1} />
+          </div>
           <div className="muted small scan-reading-sub">This runs on your phone. The first time can take a little longer.</div>
         </Card>
       )}
 
       {phase === 'done' && parsed && (
-        <Card title="What we read" right={<span className="pill accent">{parsed.per === '100g' ? 'per 100 g' : 'per serving'}</span>}>
+        <Card className="hero scan-readout" title="What we read" right={<span className="pill accent">{parsed.per === '100g' ? 'per 100 g' : 'per serving'}</span>}>
           {(parsed.servingLabel || parsed.servingGrams) && (
             <Row
               title="Serving"
               right={[parsed.servingLabel, parsed.servingGrams ? `${parsed.servingGrams} g` : ''].filter(Boolean).join(' · ')}
             />
           )}
-          {shown.map((x) => (
-            <Row key={x.key} title={x.label} right={fmtNutrient(x.key, parsed.values[x.key])} />
+          {shown.map((x, i) => (
+            <Row
+              key={x.key}
+              title={
+                <>
+                  <span className="idx">{String(i + 1).padStart(2, '0')}</span>
+                  {x.label}
+                </>
+              }
+              right={fmtNutrient(x.key, parsed.values[x.key])}
+            />
           ))}
           <div className="btn-row scan-actions">
             <button className="btn primary" onClick={() => openEditor(parsed)}>
@@ -303,7 +322,7 @@ function LabelScanner(props: { onFood: (f: Food) => void; barcode?: string }) {
       )}
 
       {phase === 'failed' && (
-        <Card>
+        <Card className="scan-fail">
           <div className="scan-intro-title">No nutrition numbers found</div>
           <div className="muted small scan-tip">Try again closer and straight on, so the Nutrition Facts panel fills the photo and the text is sharp. Flat, even light helps a lot.</div>
           <button className="btn block" onClick={manual}>
@@ -313,7 +332,7 @@ function LabelScanner(props: { onFood: (f: Food) => void; barcode?: string }) {
       )}
 
       {phase === 'error' && (
-        <Card>
+        <Card className="scan-fail">
           <div className="scan-intro-title">The label reader couldn’t start</div>
           <div className="muted small scan-tip">It needs an internet connection the first time it’s used, to download its reading files. After that it works offline.</div>
           <button className="btn block" onClick={manual}>

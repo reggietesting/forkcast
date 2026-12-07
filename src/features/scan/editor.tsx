@@ -127,10 +127,16 @@ function CustomFoodEditor(props: { initial?: Food; onSave?: (f: Food) => void; o
           {missing.length > 0 && <div className="small scan-missing">Couldn’t find: {missing.join(', ')}.</div>}
         </div>
       )}
-      <Card>
+      <Card
+        title={
+          <span>
+            <span className="idx">01</span>Food
+          </span>
+        }
+      >
         <TextField label="Name" value={name} onChange={setName} placeholder="e.g. Peanut butter protein bar" />
         <TextField label="Brand (optional)" value={brand} onChange={setBrand} />
-        <label className="field">
+        <label className="field scan-digits">
           <span className="field-label">Barcode (optional)</span>
           <span className="field-input">
             <input inputMode="numeric" autoComplete="off" value={barcode} placeholder="Digits under the bars" onChange={(e) => setBarcode(e.target.value.replace(/\D/g, '').slice(0, 14))} />
@@ -138,7 +144,13 @@ function CustomFoodEditor(props: { initial?: Food; onSave?: (f: Food) => void; o
         </label>
       </Card>
 
-      <Card title="Serving">
+      <Card
+        title={
+          <span>
+            <span className="idx">02</span>Serving
+          </span>
+        }
+      >
         <TextField label="Serving description" value={desc} onChange={setDesc} placeholder="e.g. 1 bar, 2/3 cup, 1 slice" />
         {!unknown && <NumberField label="Serving weight" value={grams} onChange={setGrams} suffix="g" placeholder="e.g. 40" />}
         <Toggle
@@ -149,9 +161,18 @@ function CustomFoodEditor(props: { initial?: Food; onSave?: (f: Food) => void; o
         />
       </Card>
 
-      <Card title="Nutrition per serving">
-        <NumberField label="Calories" value={n.kcal} onChange={set('kcal')} suffix="kcal" placeholder={derived > 0 ? String(Math.round(derived)) : ''} />
-        <div className="grid3">
+      <Card
+        className="hero"
+        title={
+          <span>
+            <span className="idx">03</span>Nutrition per serving
+          </span>
+        }
+      >
+        <div className="scan-kcal">
+          <NumberField label="Calories" value={n.kcal} onChange={set('kcal')} suffix="kcal" placeholder={derived > 0 ? String(Math.round(derived)) : ''} />
+        </div>
+        <div className="grid3 scan-macros">
           <NumberField label="Protein" value={n.protein} onChange={set('protein')} suffix="g" />
           <NumberField label="Carbs" value={n.carbs} onChange={set('carbs')} suffix="g" />
           <NumberField label="Fat" value={n.fat} onChange={set('fat')} suffix="g" />

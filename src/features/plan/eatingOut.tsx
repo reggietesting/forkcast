@@ -115,9 +115,9 @@ function EatingOut(props: { date: string; meal: Meal }) {
               title={d.name}
               sub={`${d.sizes[0]} ${fmt(d.est[0][0])} · ${d.sizes[1]} ${fmt(reg[0])} · ${d.sizes[2]} ${fmt(d.est[2][0])}${per}`}
               right={
-                <span className="num">
-                  ≈{fmt(reg[0])}
-                  <span className="muted small">{d.unit ? `/${d.unit[0]}` : ''}</span>
+                <span>
+                  <span className="plan-kcal">≈{fmt(reg[0])}</span>
+                  <span className="plan-per">{d.unit ? `/${d.unit[0]}` : ''}</span>
                 </span>
               }
             />
@@ -126,6 +126,15 @@ function EatingOut(props: { date: string; meal: Meal }) {
         {!list.length && <Empty title="No match" sub="Try a simpler word, or use Quick add with your own estimate." />}
       </Card>
     </SheetPage>
+  )
+}
+
+function Numbered(props: { n: string; label: string }) {
+  return (
+    <span>
+      <span className="idx">{props.n}</span>
+      {props.label}
+    </span>
   )
 }
 
@@ -159,13 +168,13 @@ function DishSheet(props: { dish: Dish; date: string; meal: Meal }) {
         </button>
       }
     >
-      <Card title="Size" className="eo-seg">
+      <Card title={<Numbered n="01" label="Size" />} className="eo-seg">
         <Segmented value={size} options={d.sizes.map((label, i) => ({ value: i, label }))} onChange={setSize} />
       </Card>
-      <Card title="How many">
+      <Card title={<Numbered n="02" label="How many" />}>
         <Stepper value={qty} onChange={setQty} step={step} min={step} max={d.unit ? 30 : 4} label={unitWord} />
       </Card>
-      <Card title="Portion felt" className="eo-seg">
+      <Card title={<Numbered n="03" label="Portion felt" />} className="eo-seg">
         <Segmented
           value={adjust}
           options={[
@@ -176,25 +185,32 @@ function DishSheet(props: { dish: Dish; date: string; meal: Meal }) {
           onChange={setAdjust}
         />
       </Card>
-      <Card>
-        <div className="eo-preview">
-          <div>
-            <div className="big-num">{fmt(n.kcal)}</div>
-            <div className="label-xs">kcal</div>
+      <Card className="hero">
+        <div className="plan-sum">
+          <span className="big-num">{fmt(n.kcal)}</span>
+          <span className="label-xs">kcal</span>
+        </div>
+        <div className="stat-grid">
+          <div className="stat">
+            <div className="stat-val" style={{ color: 'var(--protein)' }}>
+              {fmt(n.protein)}
+              <span className="plan-unit">g</span>
+            </div>
+            <div className="stat-lbl">Protein</div>
           </div>
-          <div className="grid3 small eo-macros">
-            <div>
-              <b>{fmt(n.protein)}g</b>
-              <div className="muted">Protein</div>
+          <div className="stat">
+            <div className="stat-val" style={{ color: 'var(--carbs)' }}>
+              {fmt(n.carbs)}
+              <span className="plan-unit">g</span>
             </div>
-            <div>
-              <b>{fmt(n.carbs)}g</b>
-              <div className="muted">Carbs</div>
+            <div className="stat-lbl">Carbs</div>
+          </div>
+          <div className="stat">
+            <div className="stat-val" style={{ color: 'var(--fat)' }}>
+              {fmt(n.fat)}
+              <span className="plan-unit">g</span>
             </div>
-            <div>
-              <b>{fmt(n.fat)}g</b>
-              <div className="muted">Fat</div>
-            </div>
+            <div className="stat-lbl">Fat</div>
           </div>
         </div>
         {(n.caffeine || n.alcohol) && (

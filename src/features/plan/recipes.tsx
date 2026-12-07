@@ -35,14 +35,19 @@ export function RecipesView() {
         <IconPlus /> New recipe
       </button>
       {s.recipes.length ? (
-        <Card>
-          {s.recipes.map((r) => {
+        <Card className="plan-list">
+          {s.recipes.map((r, i) => {
             const { n } = perServing(r)
             return (
               <Row
                 key={r.id}
                 onClick={() => openRecipeEditor(r)}
-                title={r.name || 'Untitled recipe'}
+                title={
+                  <>
+                    <span className="idx">{String(i + 1).padStart(2, '0')}</span>
+                    {r.name || 'Untitled recipe'}
+                  </>
+                }
                 sub={
                   <>
                     {r.servings} {r.servings === 1 ? 'serving' : 'servings'} · <MacroDots n={n} />
@@ -50,9 +55,9 @@ export function RecipesView() {
                 }
                 right={
                   <div className="plan-row-right">
-                    <span className="num">
-                      <b>{fmt(n.kcal)}</b>
-                      <span className="muted small"> /serving</span>
+                    <span>
+                      <span className="plan-kcal">{fmt(n.kcal)}</span>
+                      <span className="plan-per"> /serving</span>
                     </span>
                     <button
                       className="btn primary plan-mini-btn"
@@ -177,12 +182,13 @@ function RecipeEditor(props: { initial?: Recipe }) {
           placeholder={rawGrams ? String(Math.round(rawGrams)) : 'optional'}
         />
       </div>
-      <div className="muted small plan-hint">Weigh the finished pot for accuracy. Cooking changes the weight, so servings by weight are only right if you enter it.</div>
+      <div className="notice">Weigh the finished pot for accuracy. Cooking changes the weight, so servings by weight are only right if you enter it.</div>
 
       <Card
+        className="plan-list"
         title={
           <span>
-            Ingredients <span className="muted small num">{draft.items.length ? `${fmt(total.kcal)} kcal total` : ''}</span>
+            Ingredients <span className="plan-title-meta">{draft.items.length ? `${fmt(total.kcal)} kcal total` : ''}</span>
           </span>
         }
       >
@@ -192,9 +198,14 @@ function RecipeEditor(props: { initial?: Recipe }) {
             <Row
               key={i}
               onClick={() => ingredientMenu(i)}
-              title={item.food.name}
+              title={
+                <>
+                  <span className="idx">{String(i + 1).padStart(2, '0')}</span>
+                  {item.food.name}
+                </>
+              }
               sub={describePortion(item)}
-              right={<span className="num">{fmt(pn.kcal)}</span>}
+              right={<span className="plan-kcal">{fmt(pn.kcal)}</span>}
             />
           )
         })}
@@ -226,25 +237,32 @@ function RecipeEditor(props: { initial?: Recipe }) {
       </Card>
 
       {draft.items.length > 0 && (
-        <Card title="Per serving">
-          <div className="recipe-summary">
-            <div>
-              <div className="big-num">{fmt(n.kcal)}</div>
-              <div className="label-xs">kcal</div>
+        <Card className="hero" title="Per serving">
+          <div className="plan-sum">
+            <span className="big-num">{fmt(n.kcal)}</span>
+            <span className="label-xs">kcal</span>
+          </div>
+          <div className="stat-grid plan-gap">
+            <div className="stat">
+              <div className="stat-val" style={{ color: 'var(--protein)' }}>
+                {fmt(n.protein, 1)}
+                <span className="plan-unit">g</span>
+              </div>
+              <div className="stat-lbl">Protein</div>
             </div>
-            <div className="grid3 small recipe-macros">
-              <div>
-                <b>{fmt(n.protein, 1)}g</b>
-                <div className="muted">Protein</div>
+            <div className="stat">
+              <div className="stat-val" style={{ color: 'var(--carbs)' }}>
+                {fmt(n.carbs, 1)}
+                <span className="plan-unit">g</span>
               </div>
-              <div>
-                <b>{fmt(n.carbs, 1)}g</b>
-                <div className="muted">Carbs</div>
+              <div className="stat-lbl">Carbs</div>
+            </div>
+            <div className="stat">
+              <div className="stat-val" style={{ color: 'var(--fat)' }}>
+                {fmt(n.fat, 1)}
+                <span className="plan-unit">g</span>
               </div>
-              <div>
-                <b>{fmt(n.fat, 1)}g</b>
-                <div className="muted">Fat</div>
-              </div>
+              <div className="stat-lbl">Fat</div>
             </div>
           </div>
           <div className="muted small plan-gap">
@@ -368,7 +386,7 @@ function ImportSheet(props: { onAdd: (list: Portion[]) => void }) {
           </button>
         }
       >
-        <div className="muted small plan-gap">Paste a recipe’s ingredient list, one ingredient per line. Amounts like 2 cups, 200 g, 1 ½ tbsp or 3 large eggs work.</div>
+        <div className="notice">Paste a recipe’s ingredient list, one ingredient per line. Amounts like 2 cups, 200 g, 1 ½ tbsp or 3 large eggs work.</div>
         <label className="field">
           <span className="field-input">
             <textarea
@@ -411,29 +429,35 @@ function ImportSheet(props: { onAdd: (list: Portion[]) => void }) {
         </button>
       }
     >
-      <div className="muted small plan-gap">Best guesses from the built-in food list. Tap a line to fix the food or amount.</div>
+      <div className="notice">Best guesses from the built-in food list. Tap a line to fix the food or amount.</div>
       <Card
+        className="hero plan-list"
         title={
           <span>
             {rows.length} {rows.length === 1 ? 'line' : 'lines'}
           </span>
         }
-        right={ready.length > 0 && <span className="muted small num">{fmt(n.kcal)} kcal</span>}
+        right={ready.length > 0 && <span className="plan-kcal">{fmt(n.kcal)} kcal</span>}
       >
-        {rows.map((row) => {
+        {rows.map((row, i) => {
           const pn = row.portion ? portionNutrients(row.portion) : undefined
           return (
             <Row
               key={row.key}
               onClick={() => rowMenu(row)}
               className={row.status === 'none' ? 'import-miss' : ''}
-              title={row.status === 'loading' ? <span className="muted">Matching…</span> : row.portion ? row.portion.food.name : 'No match. Tap to pick a food'}
+              title={
+                <>
+                  <span className="idx">{String(i + 1).padStart(2, '0')}</span>
+                  {row.status === 'loading' ? <span className="muted">Matching…</span> : row.portion ? row.portion.food.name : 'No match. Tap to pick a food'}
+                </>
+              }
               sub={
                 <>
                   “{row.parsed.line}”{row.portion ? ` → ${describePortion(row.portion)}` : ''}
                 </>
               }
-              right={pn ? <span className="num">{fmt(pn.kcal)}</span> : undefined}
+              right={pn ? <span className="plan-kcal">{fmt(pn.kcal)}</span> : undefined}
             />
           )
         })}

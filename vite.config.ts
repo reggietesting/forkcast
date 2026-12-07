@@ -26,7 +26,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,json,wasm}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,json,wasm}'],
         globIgnores: ['ocr/**'],
         maximumFileSizeToCacheInBytes: 4000000,
         runtimeCaching: [

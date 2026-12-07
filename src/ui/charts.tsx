@@ -39,102 +39,88 @@ function niceStep(span: number, count: number): number {
   return unit * mag
 }
 
-function smoothPath(pts: [number, number][]): string {
-  const n = pts.length
-  if (!n) return ''
-  if (n === 1) return `M${pts[0][0]},${pts[0][1]}`
-  if (n === 2) return `M${pts[0][0]},${pts[0][1]}L${pts[1][0]},${pts[1][1]}`
-  const m: number[] = []
-  for (let i = 0; i < n - 1; i++) {
-    const dx = pts[i + 1][0] - pts[i][0]
-    m.push(dx ? (pts[i + 1][1] - pts[i][1]) / dx : 0)
-  }
-  const t: number[] = [m[0]]
-  for (let i = 1; i < n - 1; i++) t.push(m[i - 1] * m[i] <= 0 ? 0 : (m[i - 1] + m[i]) / 2)
-  t.push(m[n - 2])
-  for (let i = 0; i < n - 1; i++) {
-    if (m[i] === 0) {
-      t[i] = 0
-      t[i + 1] = 0
-      continue
-    }
-    const a = t[i] / m[i]
-    const b = t[i + 1] / m[i]
-    const s = a * a + b * b
-    if (s > 9) {
-      const k = 3 / Math.sqrt(s)
-      t[i] = k * a * m[i]
-      t[i + 1] = k * b * m[i]
-    }
-  }
-  let d = `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`
-  for (let i = 0; i < n - 1; i++) {
-    const [x0, y0] = pts[i]
-    const [x1, y1] = pts[i + 1]
-    const h = (x1 - x0) / 3
-    d += `C${(x0 + h).toFixed(1)},${(y0 + t[i] * h).toFixed(1)} ${(x1 - h).toFixed(1)},${(y1 - t[i + 1] * h).toFixed(1)} ${x1.toFixed(1)},${y1.toFixed(1)}`
-  }
-  return d
+function linePath(pts: [number, number][]): string {
+  return pts.map((p, i) => `${i ? 'L' : 'M'}${p[0].toFixed(1)},${p[1].toFixed(1)}`).join('')
 }
 
 function barPath(x: number, base: number, w: number, h: number): string {
-  const r = Math.min(4, w / 2, h)
+  const k = Math.min(w * 0.4, h * 0.5, 6)
   const top = base - h
-  return `M${x},${base}V${top + r}Q${x},${top} ${x + r},${top}H${x + w - r}Q${x + w},${top} ${x + w},${top + r}V${base}Z`
+  return `M${x},${base}L${x + k},${top}H${x + w}L${x + w - k},${base}Z`
 }
+
+function diamondPath(x: number, y: number, r: number): string {
+  return `M${x},${y - r}L${x + r},${y}L${x},${y + r}L${x - r},${y}Z`
+}
+
+const axisText: CSSProperties = { fill: 'var(--muted)', fontFamily: 'var(--font-display)', fontSize: 13, letterSpacing: '0.04em', fontVariantNumeric: 'tabular-nums' }
+
+const tipMuted = 'color-mix(in srgb, var(--hl-text) 62%, transparent)'
 
 const tipStyle: CSSProperties = {
   position: 'absolute',
   width: 156,
-  background: 'var(--surface2)',
-  color: 'var(--text)',
-  borderRadius: 10,
-  padding: '7px 10px',
-  fontSize: 12,
-  lineHeight: 1.4,
-  boxShadow: '0 6px 18px rgba(0, 0, 0, 0.28)',
+  isolation: 'isolate',
+  color: 'var(--hl-text)',
+  padding: '7px 14px 8px 16px',
+  fontSize: 11.5,
+  fontWeight: 600,
+  lineHeight: 1.35,
   pointerEvents: 'none',
   zIndex: 3,
+  animation: 'fade-in 160ms ease',
 }
 
+const tipShape = 'polygon(9px 0, 100% 0, calc(100% - 9px) 100%, 0 100%)'
+
 function Tip(props: { x: number; width: number; top?: number; children: ReactNode }) {
-  const left = Math.max(0, Math.min(props.width - 156, props.x - 78))
-  return <div style={{ ...tipStyle, left, top: props.top ?? 0 }}>{props.children}</div>
+  const left = Math.max(0, Math.min(props.width - 160, props.x - 78))
+  return (
+    <div style={{ ...tipStyle, left, top: props.top ?? 0 }}>
+      <span style={{ position: 'absolute', inset: 0, zIndex: -2, background: 'var(--accent2)', clipPath: tipShape, transform: 'translate(4px, 4px)' }} />
+      <span style={{ position: 'absolute', inset: 0, zIndex: -1, background: 'var(--hl)', clipPath: tipShape }} />
+      {props.children}
+    </div>
+  )
+}
+
+function TipHead(props: { children: ReactNode }) {
+  return <div style={{ color: tipMuted, fontSize: 9.5, fontWeight: 800, letterSpacing: '0.16em', textTransform: 'uppercase', marginBottom: 2 }}>{props.children}</div>
 }
 
 function TipRow(props: { mark: ReactNode; value: ReactNode; label?: ReactNode }) {
   return (
     <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
       {props.mark}
-      <strong className="num" style={{ fontWeight: 700 }}>
+      <strong className="num" style={{ fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 19, letterSpacing: '0.02em', lineHeight: 1.1, whiteSpace: 'nowrap' }}>
         {props.value}
       </strong>
-      {props.label && <span style={{ color: 'var(--muted)' }}>{props.label}</span>}
+      {props.label && <span style={{ marginLeft: 'auto', color: tipMuted, fontSize: 9.5, fontWeight: 800, letterSpacing: '0.1em', textTransform: 'uppercase', whiteSpace: 'nowrap' }}>{props.label}</span>}
     </div>
   )
 }
 
 function LineKey(props: { color: string; dashed?: boolean }) {
   return (
-    <svg width={14} height={8} style={{ flexShrink: 0 }}>
-      <line x1={1} y1={4} x2={13} y2={4} style={{ stroke: props.color }} strokeWidth={2} strokeLinecap="round" strokeDasharray={props.dashed ? '3 3' : undefined} />
+    <svg width={16} height={8} style={{ flexShrink: 0 }}>
+      <line x1={0} y1={4} x2={16} y2={4} style={{ stroke: props.color }} strokeWidth={2.5} strokeLinecap="butt" strokeDasharray={props.dashed ? '4 3' : undefined} />
     </svg>
   )
 }
 
-function DotKey(props: { color: string }) {
+function DiamondKey(props: { color: string }) {
   return (
     <svg width={10} height={10} style={{ flexShrink: 0 }}>
-      <circle cx={5} cy={5} r={4} style={{ fill: props.color }} />
+      <path d={diamondPath(5, 5, 4.5)} style={{ fill: props.color }} />
     </svg>
   )
 }
 
 function RectKey(props: { color: string }) {
-  return <span style={{ display: 'inline-block', width: 10, height: 10, borderRadius: 3, background: props.color, flexShrink: 0 }} />
+  return <span style={{ display: 'inline-block', width: 12, height: 10, background: props.color, flexShrink: 0, clipPath: 'polygon(3px 0, 100% 0, calc(100% - 3px) 100%, 0 100%)' }} />
 }
 
-const legendStyle: CSSProperties = { display: 'flex', flexWrap: 'wrap', gap: '4px 14px', fontSize: 12, color: 'var(--muted)', marginTop: 8 }
+const legendStyle: CSSProperties = { display: 'flex', flexWrap: 'wrap', gap: '4px 14px', fontFamily: 'var(--font-display)', fontSize: 15, letterSpacing: '0.05em', color: 'var(--muted)', marginTop: 10 }
 
 function LegendItem(props: { mark: ReactNode; children: ReactNode }) {
   return (
@@ -231,7 +217,7 @@ export function LineChart(props: {
     pts.forEach((p, i) => {
       if (p.trend != null) list.push([X(i), Y(p.trend)])
     })
-    return smoothPath(list)
+    return linePath(list)
   }, [geo, width, height])
 
   const pick = (e: ReactPointerEvent<SVGSVGElement>) => {
@@ -253,8 +239,8 @@ export function LineChart(props: {
   if (!geo) return <div ref={ref} style={{ height }} />
 
   const yDots = pts.reduce((a, p) => a + (p.y != null ? 1 : 0), 0)
-  const r = yDots > 120 ? 2 : yDots > 45 ? 3 : 4
-  const ring = r > 2 ? 2 : 1
+  const r = yDots > 120 ? 2.5 : yDots > 45 ? 3.5 : 5
+  const ring = r > 3 ? 1.5 : 1
   const mid = Math.floor((pts.length - 1) / 2)
   const spanDays = geo.span
   const ap = active != null ? pts[active] : null
@@ -281,40 +267,41 @@ export function LineChart(props: {
             {geo.ticks.map((t) => (
               <g key={t}>
                 <line x1={padL} x2={padL + plotW} y1={Y(t)} y2={Y(t)} style={{ stroke: 'var(--line)' }} strokeWidth={1} />
-                <text x={padL + plotW + 8} y={Y(t) + 4} className="num" style={{ fill: 'var(--muted)', fontSize: 11 }}>
+                <text x={padL + plotW + 8} y={Y(t) + 5} style={axisText}>
                   {f(t)}
                 </text>
               </g>
             ))}
             {goal != null && geo.goalIn && (
               <g>
-                <line x1={padL} x2={padL + plotW} y1={Y(goal)} y2={Y(goal)} style={{ stroke: 'var(--text)', opacity: 0.5 }} strokeWidth={1.5} strokeDasharray="5 5" />
-                <text x={padL + 2} y={Y(goal) - 5} style={{ fill: 'var(--muted)', fontSize: 11, fontWeight: 600 }}>
+                <line x1={padL} x2={padL + plotW} y1={Y(goal)} y2={Y(goal)} style={{ stroke: 'var(--accent)' }} strokeWidth={1.5} strokeDasharray="7 5" strokeLinecap="butt" />
+                <text x={padL + 2} y={Y(goal) - 5} style={{ ...axisText, fill: 'var(--accent)' }}>
                   {labels.goal}
                 </text>
               </g>
             )}
+            {trendPath && <path d={trendPath} transform="translate(0 3)" fill="none" style={{ stroke: 'var(--accent2)' }} strokeWidth={2.5} strokeLinecap="butt" strokeLinejoin="miter" />}
             {pts.map((p, i) =>
-              p.y != null ? <circle key={p.x} cx={X(i)} cy={Y(p.y)} r={r} style={{ fill: 'var(--muted)', stroke: 'var(--surface)' }} strokeWidth={ring} /> : null,
+              p.y != null ? <path key={p.x} d={diamondPath(X(i), Y(p.y), r)} style={{ fill: 'var(--muted)', stroke: 'var(--surface)' }} strokeWidth={ring} /> : null,
             )}
-            {trendPath && <path d={trendPath} fill="none" style={{ stroke: 'var(--accent)' }} strokeWidth={2.25} strokeLinecap="round" strokeLinejoin="round" />}
+            {trendPath && <path d={trendPath} fill="none" style={{ stroke: 'var(--accent)' }} strokeWidth={2.5} strokeLinecap="butt" strokeLinejoin="miter" />}
             {ap && active != null && (
               <g>
-                <line x1={X(active)} x2={X(active)} y1={padT - 4} y2={padT + plotH} style={{ stroke: 'var(--muted)' }} strokeWidth={1} />
-                {ap.y != null && <circle cx={X(active)} cy={Y(ap.y)} r={5} style={{ fill: 'var(--text)', stroke: 'var(--surface)' }} strokeWidth={2} />}
-                {ap.trend != null && <circle cx={X(active)} cy={Y(ap.trend)} r={5} style={{ fill: 'var(--accent)', stroke: 'var(--surface)' }} strokeWidth={2} />}
+                <line x1={X(active)} x2={X(active)} y1={padT - 4} y2={padT + plotH} style={{ stroke: 'var(--hl)', opacity: 0.6 }} strokeWidth={1} />
+                {ap.y != null && <path d={diamondPath(X(active), Y(ap.y), 7)} style={{ fill: 'var(--hl)', stroke: 'var(--surface)' }} strokeWidth={2} />}
+                {ap.trend != null && <rect x={X(active) - 5} y={Y(ap.trend) - 5} width={10} height={10} style={{ fill: 'var(--accent)', stroke: 'var(--surface)' }} strokeWidth={2} />}
               </g>
             )}
-            <text x={padL} y={height - 6} style={{ fill: 'var(--muted)', fontSize: 11 }}>
+            <text x={padL} y={height - 5} style={axisText}>
               {axisDate(pts[0].x, spanDays)}
             </text>
             {pts.length > 2 && plotW > 200 && (
-              <text x={X(mid)} y={height - 6} textAnchor="middle" style={{ fill: 'var(--muted)', fontSize: 11 }}>
+              <text x={X(mid)} y={height - 5} textAnchor="middle" style={axisText}>
                 {axisDate(pts[mid].x, spanDays)}
               </text>
             )}
             {pts.length > 1 && (
-              <text x={padL + plotW} y={height - 6} textAnchor="end" style={{ fill: 'var(--muted)', fontSize: 11 }}>
+              <text x={padL + plotW} y={height - 5} textAnchor="end" style={axisText}>
                 {axisDate(pts[pts.length - 1].x, spanDays)}
               </text>
             )}
@@ -322,22 +309,22 @@ export function LineChart(props: {
         )}
         {ap && active != null && (
           <Tip x={X(active)} width={width} top={-6}>
-            <div style={{ color: 'var(--muted)', marginBottom: 2 }}>{longDate(ap.x)}</div>
-            {ap.trend != null && <TipRow mark={<LineKey color="var(--accent)" />} value={`${f(ap.trend)} ${props.unit}`} label={labels.trend} />}
+            <TipHead>{longDate(ap.x)}</TipHead>
+            {ap.trend != null && <TipRow mark={<LineKey color="var(--accent2)" />} value={`${f(ap.trend)} ${props.unit}`} label={labels.trend} />}
             {ap.y != null ? (
-              <TipRow mark={<DotKey color="var(--muted)" />} value={`${f(ap.y)} ${props.unit}`} label={labels.y} />
+              <TipRow mark={<DiamondKey color="var(--hl-text)" />} value={`${f(ap.y)} ${props.unit}`} label={labels.y} />
             ) : (
-              geo.hasY && <div style={{ color: 'var(--muted)' }}>No weigh-in</div>
+              geo.hasY && <div style={{ color: tipMuted }}>No weigh-in</div>
             )}
           </Tip>
         )}
       </div>
       {(geo.hasY && geo.hasTrend) || goal != null ? (
         <div style={legendStyle}>
-          {geo.hasY && <LegendItem mark={<DotKey color="var(--muted)" />}>{labels.y}</LegendItem>}
+          {geo.hasY && <LegendItem mark={<DiamondKey color="var(--muted)" />}>{labels.y}</LegendItem>}
           {geo.hasTrend && <LegendItem mark={<LineKey color="var(--accent)" />}>{labels.trend}</LegendItem>}
           {goal != null && (
-            <LegendItem mark={<LineKey color="var(--muted)" dashed />}>
+            <LegendItem mark={<LineKey color="var(--accent)" dashed />}>
               {labels.goal} {f(goal)} {props.unit}
               {!geo.goalIn && (goal < geo.yMin ? ' (below this view)' : ' (above this view)')}
             </LegendItem>
@@ -398,8 +385,8 @@ export function BarChart(props: { bars: BarDatum[]; height?: number; unit: strin
           <svg width={width} height={height} role="img" aria-label={`Bar chart of ${n} values in ${props.unit}`} style={{ display: 'block', userSelect: 'none', WebkitUserSelect: 'none' }}>
             {scale.ticks.map((t) => (
               <g key={t}>
-                <line x1={0} x2={plotW} y1={Y(t)} y2={Y(t)} style={{ stroke: t === 0 ? 'var(--track)' : 'var(--line)' }} strokeWidth={1} />
-                <text x={plotW + 8} y={Y(t) + 4} className="num" style={{ fill: 'var(--muted)', fontSize: 11 }}>
+                <line x1={0} x2={plotW} y1={Y(t)} y2={Y(t)} style={{ stroke: 'var(--line)' }} strokeWidth={t === 0 ? 2 : 1} />
+                <text x={plotW + 8} y={Y(t) + 5} style={axisText}>
                   {t >= 10000 ? `${fmt(t / 1000)}K` : fmt(t)}
                 </text>
               </g>
@@ -409,21 +396,22 @@ export function BarChart(props: { bars: BarDatum[]; height?: number; unit: strin
               const faded = active != null && active !== i
               const h = b.value > 0 ? Math.max(2, base - Y(b.value)) : 3
               return (
-                <g key={i} style={{ opacity: faded ? 0.45 : 1, transition: 'opacity 150ms' }}>
+                <g key={i} style={{ opacity: faded ? 0.4 : 1, transition: 'opacity 150ms' }}>
+                  {!b.dim && active === i && b.value > 0 && <path d={barPath(x + 3, base, bw, h)} style={{ fill: 'var(--accent2)' }} />}
                   {!b.dim && <path d={barPath(x, base, bw, h)} style={{ fill: barColor(b) }} />}
                   {b.target != null && b.target > 0 && (
                     <line
-                      x1={x - 3}
-                      x2={x + bw + 3}
+                      x1={x - 2}
+                      x2={x + bw + 2}
                       y1={Y(b.target)}
                       y2={Y(b.target)}
-                      style={{ stroke: 'var(--text)', opacity: b.dim ? 0.3 : 0.6 }}
+                      style={{ stroke: 'var(--hl)', opacity: b.dim ? 0.3 : 0.85 }}
                       strokeWidth={2}
-                      strokeLinecap="round"
+                      strokeLinecap="butt"
                     />
                   )}
                   {(i % every === (n - 1) % every || n <= 16) && (
-                    <text x={x + bw / 2} y={height - 6} textAnchor="middle" style={{ fill: active === i ? 'var(--text)' : 'var(--muted)', fontSize: 11, fontWeight: active === i ? 700 : 400 }}>
+                    <text x={x + bw / 2} y={height - 5} textAnchor="middle" style={{ ...axisText, fill: active === i ? 'var(--accent)' : 'var(--muted)' }}>
                       {b.label}
                     </text>
                   )}
@@ -448,16 +436,16 @@ export function BarChart(props: { bars: BarDatum[]; height?: number; unit: strin
         )}
         {ab && active != null && (
           <Tip x={active * slot + slot / 2} width={width} top={-8}>
-            <div style={{ color: 'var(--muted)', marginBottom: 2 }}>{ab.title ?? ab.label}</div>
+            <TipHead>{ab.title ?? ab.label}</TipHead>
             {ab.dim && !ab.value ? (
-              <div style={{ color: 'var(--muted)' }}>Still to come</div>
+              <div style={{ color: tipMuted }}>Still to come</div>
             ) : ab.value ? (
               <TipRow mark={<RectKey color={barColor(ab)} />} value={`${fmt(ab.value)} ${props.unit}`} />
             ) : (
-              <div style={{ color: 'var(--muted)' }}>Nothing logged</div>
+              <div style={{ color: tipMuted }}>Nothing logged</div>
             )}
             {ab.target != null && ab.target > 0 && (
-              <div className="num" style={{ color: 'var(--muted)' }}>
+              <div className="num" style={{ color: tipMuted }}>
                 Target {fmt(ab.target)}
                 {ab.value > 0 && ` · ${ab.value >= ab.target ? `${fmt(ab.value - ab.target)} over` : `${fmt(ab.target - ab.value)} under`}`}
               </div>
@@ -470,7 +458,7 @@ export function BarChart(props: { bars: BarDatum[]; height?: number; unit: strin
           <LegendItem mark={<RectKey color="var(--good)" />}>Within 10%</LegendItem>
           <LegendItem mark={<RectKey color="var(--warn)" />}>Over</LegendItem>
           <LegendItem mark={<RectKey color="var(--muted)" />}>Under</LegendItem>
-          <LegendItem mark={<LineKey color="var(--text)" />}>Target</LegendItem>
+          <LegendItem mark={<LineKey color="var(--hl)" />}>Target</LegendItem>
         </div>
       )}
     </div>
@@ -481,9 +469,9 @@ export type HeatCell = { date: string; level: 0 | 1 | 2 | 3; title?: string }
 
 const heatFill = [
   'var(--track)',
-  'color-mix(in srgb, var(--good) 28%, var(--track))',
-  'color-mix(in srgb, var(--good) 60%, var(--track))',
-  'var(--good)',
+  'color-mix(in srgb, var(--accent) 30%, var(--track))',
+  'color-mix(in srgb, var(--accent) 62%, var(--track))',
+  'var(--accent)',
 ]
 
 export function Heatmap(props: { cells: HeatCell[]; weeks: number; legend?: string[] }) {
@@ -533,13 +521,13 @@ export function Heatmap(props: { cells: HeatCell[]; weeks: number; legend?: stri
         {width > 0 && (
           <svg width={svgW} height={height} role="img" aria-label={`Calendar of the last ${weeks} weeks`} style={{ display: 'block', userSelect: 'none', WebkitUserSelect: 'none' }}>
             {months.map((m) => (
-              <text key={m.x} x={m.x} y={11} style={{ fill: 'var(--muted)', fontSize: 11 }}>
+              <text key={m.x} x={m.x} y={12} style={axisText}>
                 {m.text}
               </text>
             ))}
             {['M', '', 'W', '', 'F', '', ''].map((l, r) =>
               l ? (
-                <text key={r} x={0} y={top + r * (cell + gap) + cell / 2 + 4} style={{ fill: 'var(--muted)', fontSize: 10 }}>
+                <text key={r} x={0} y={top + r * (cell + gap) + cell / 2 + 5} style={{ ...axisText, fontSize: 12 }}>
                   {l}
                 </text>
               ) : null,
@@ -559,12 +547,11 @@ export function Heatmap(props: { cells: HeatCell[]; weeks: number; legend?: stri
                   y={y}
                   width={cell}
                   height={cell}
-                  rx={Math.min(4, cell / 4)}
                   style={{
                     fill: heatFill[data?.level ?? 0],
-                    stroke: active === date ? 'var(--text)' : date === t ? 'var(--muted)' : 'none',
+                    stroke: active === date ? 'var(--hl)' : date === t ? 'var(--accent2)' : 'none',
                   }}
-                  strokeWidth={1.5}
+                  strokeWidth={2}
                   onPointerDown={() => setActive(date)}
                   onPointerEnter={(e) => {
                     if (e.pointerType === 'mouse') setActive(date)
@@ -579,8 +566,8 @@ export function Heatmap(props: { cells: HeatCell[]; weeks: number; legend?: stri
         )}
         {active && (
           <Tip x={tipX} width={svgW} top={Math.min(tipY, height - 10)}>
-            <div style={{ color: 'var(--muted)' }}>{longDate(active)}</div>
-            <div style={{ fontWeight: 700 }}>{ac?.title ?? 'Nothing logged'}</div>
+            <TipHead>{longDate(active)}</TipHead>
+            <div style={{ fontFamily: 'var(--font-display)', fontSize: 18, letterSpacing: '0.03em', lineHeight: 1.1 }}>{ac?.title ?? 'Nothing logged'}</div>
           </Tip>
         )}
       </div>
@@ -610,15 +597,16 @@ export function Sparkline(props: { values: number[]; height?: number; color?: st
     const span = hi - lo || 1
     const pts: [number, number][] = vals.map((v, i) => [4 + (vals.length > 1 ? (i / (vals.length - 1)) * (width - 8) : (width - 8) / 2), 4 + (1 - (v - lo) / span) * (height - 8)])
     if (hi === lo) pts.forEach((p) => (p[1] = height / 2))
-    path = smoothPath(pts)
+    path = linePath(pts)
     last = pts[pts.length - 1]
   }
   return (
     <div ref={ref} style={{ height, width: '100%' }}>
       {width > 0 && (
         <svg width={width} height={height} aria-hidden="true" style={{ display: 'block' }}>
-          {vals.length > 1 && <path d={path} fill="none" style={{ stroke: color }} strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />}
-          {last && <circle cx={last[0]} cy={last[1]} r={3.5} style={{ fill: color, stroke: 'var(--surface)' }} strokeWidth={2} />}
+          {vals.length > 1 && <path d={path} transform="translate(0 2)" fill="none" style={{ stroke: 'var(--accent2)', opacity: 0.7 }} strokeWidth={2} strokeLinecap="butt" strokeLinejoin="miter" />}
+          {vals.length > 1 && <path d={path} fill="none" style={{ stroke: color }} strokeWidth={2} strokeLinecap="butt" strokeLinejoin="miter" />}
+          {last && <path d={diamondPath(last[0], last[1], 4.5)} style={{ fill: color, stroke: 'var(--surface)' }} strokeWidth={1.5} />}
         </svg>
       )}
     </div>
@@ -650,6 +638,7 @@ export function Donut(props: { parts: DonutPart[]; size?: number; stroke?: numbe
         style={{ display: 'block' }}
       >
         <circle cx={size / 2} cy={size / 2} r={r} fill="none" style={{ stroke: 'var(--track)' }} strokeWidth={stroke} />
+        <circle cx={size / 2} cy={size / 2} r={r - stroke / 2 - 4} fill="none" style={{ stroke: 'var(--line)' }} strokeWidth={1} strokeDasharray="2 4" />
         {total > 0 &&
           props.parts.map((p, i) => {
             const len = (Math.max(0, p.value) / total) * c
@@ -666,6 +655,7 @@ export function Donut(props: { parts: DonutPart[]; size?: number; stroke?: numbe
                 fill="none"
                 style={{ stroke: p.color, opacity: active != null && active !== i ? 0.4 : 1, transition: 'opacity 150ms', cursor: 'pointer' }}
                 strokeWidth={active === i ? stroke + 4 : stroke}
+                strokeLinecap="butt"
                 strokeDasharray={`${drawn} ${c - drawn}`}
                 strokeDashoffset={-offset - gapLen / 2}
                 transform={`rotate(-90 ${size / 2} ${size / 2})`}
@@ -677,7 +667,7 @@ export function Donut(props: { parts: DonutPart[]; size?: number; stroke?: numbe
       <div style={{ position: 'absolute', inset: stroke + 4, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', pointerEvents: 'none' }}>
         {ap && total > 0 ? (
           <>
-            <div style={{ fontSize: 22, fontWeight: 800 }}>{Math.round((ap.value / total) * 100)}%</div>
+            <div style={{ fontFamily: 'var(--font-display)', fontSize: 34, lineHeight: 0.9, fontVariantNumeric: 'tabular-nums', color: ap.color }}>{Math.round((ap.value / total) * 100)}%</div>
             <div className="label-xs">{ap.label}</div>
           </>
         ) : (

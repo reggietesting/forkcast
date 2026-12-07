@@ -185,7 +185,7 @@ function MealPlan() {
             <button key={d} className={`plan-day ${d === date ? 'on' : ''}`} onClick={() => setDate(d)}>
               <span className="plan-day-name">{i === 0 ? 'Today' : dt.toLocaleDateString(undefined, { weekday: 'short' })}</span>
               <span className="plan-day-num">{dt.getDate()}</span>
-              <span className="plan-day-kcal num">{list.length ? fmt(kcal) : '·'}</span>
+              <span className="plan-day-kcal">{list.length ? fmt(kcal) : '·'}</span>
             </button>
           )
         })}
@@ -193,12 +193,12 @@ function MealPlan() {
 
       <div className="plan-day-title">
         <h2>{formatDay(date)}</h2>
-        <span className="muted small">
+        <span className="plan-caps">
           {items.length ? `${items.length} planned · ${fmt(total.kcal)} kcal` : 'Nothing planned yet'}
         </span>
       </div>
 
-      {MEALS.map((m) => {
+      {MEALS.map((m, mi) => {
         const list = items.filter((i) => i.meal === m.value)
         const n = totalOf(list)
         return (
@@ -206,7 +206,9 @@ function MealPlan() {
             key={m.value}
             title={
               <span>
-                {m.label} <span className="muted small num">{list.length ? fmt(n.kcal) : ''}</span>
+                <span className="idx">0{mi + 1}</span>
+                {m.label}
+                <span className="plan-title-meta">{list.length ? fmt(n.kcal) : ''}</span>
               </span>
             }
             right={
@@ -240,7 +242,7 @@ function MealPlan() {
                       {describePortion(item)} · <MacroDots n={pn} />
                     </>
                   }
-                  right={<span className="num">{fmt(pn.kcal)}</span>}
+                  right={<span className="plan-kcal">{fmt(pn.kcal)}</span>}
                 />
               )
             })}
@@ -250,6 +252,7 @@ function MealPlan() {
       })}
 
       <Card
+        className="hero"
         title="Planned totals"
         right={
           <span className={`pill ${remaining < 0 ? 'bad' : items.length ? 'good' : ''}`}>

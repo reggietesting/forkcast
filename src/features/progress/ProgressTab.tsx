@@ -77,6 +77,7 @@ function WeighInCard(props: { s: AppState; series: TrendPoint[]; sorted: WeightE
 
   return (
     <Card
+      className="hero"
       title="Weigh-in"
       right={
         <button className="link" onClick={() => openSheet(<WeightEditor />)}>
@@ -89,12 +90,12 @@ function WeighInCard(props: { s: AppState; series: TrendPoint[]; sorted: WeightE
           <div className="pg-weigh-main">
             <div className="label-xs">Trend weight</div>
             <div className="pg-hero">
-              {round1(kgToDisplay(trend, units)).toFixed(1)}
+              <span className="pg-hero-num">{round1(kgToDisplay(trend, units)).toFixed(1)}</span>
               <span className="pg-hero-unit">{unit}</span>
             </div>
             {last && (
-              <div className="muted small">
-                Scale <span className="num">{round1(kgToDisplay(last.kg, units)).toFixed(1)}</span> · {formatDay(last.date)}
+              <div className="pg-scale">
+                Scale <span className="pg-scale-val">{round1(kgToDisplay(last.kg, units)).toFixed(1)}</span> · {formatDay(last.date)}
               </div>
             )}
           </div>
@@ -127,7 +128,7 @@ function Delta(props: { label: string; data: { change: number; days: number } | 
   const units = props.s.profile.units
   if (!props.data) {
     return (
-      <div className="pg-delta">
+      <div className="stat pg-delta">
         <div className="pg-delta-val muted">–</div>
         <div className="stat-lbl">{props.label}</div>
       </div>
@@ -136,8 +137,8 @@ function Delta(props: { label: string; data: { change: number; days: number } | 
   const tone = changeTone(props.data.change, props.s.goals.mode)
   const short = props.label.startsWith(String(props.data.days)) ? props.label : `${props.data.days} ${props.data.days === 1 ? 'day' : 'days'}`
   return (
-    <div className="pg-delta">
-      <div className={`pg-delta-val num ${tone}`}>
+    <div className="stat pg-delta">
+      <div className={`pg-delta-val ${tone}`}>
         {signed(kgToDisplay(props.data.change, units))} <span className="pg-delta-unit">{weightUnit(units)}</span>
       </div>
       <div className="stat-lbl">{short}</div>
@@ -169,7 +170,7 @@ function TrendCard(props: { s: AppState; series: TrendPoint[] }) {
   const change = points.length > 1 ? (points[points.length - 1].trend ?? 0) - (points[0].trend ?? 0) : null
 
   return (
-    <Card title="Weight trend" right={change != null ? <span className="muted small num">{signed(change)} {unit} in view</span> : undefined}>
+    <Card title="Weight trend" right={change != null ? <span className="pill num">{signed(change)} {unit} in view</span> : undefined}>
       {!series.length ? (
         <Empty title="Your chart starts here" sub="Weigh in a few mornings a week. The trend line needs about a week to settle." />
       ) : (
@@ -268,9 +269,9 @@ function ProjectionCard(props: { s: AppState; series: TrendPoint[] }) {
       <div className="pg-proj">{body}</div>
       {pct != null && goalKg != null && current != null && start != null && (
         <div className="pg-goalbar">
-          <div className="pg-goalbar-labels small">
-            <span className="muted num">Start {fmtW(start)}</span>
-            <span className="num">
+          <div className="pg-goalbar-labels">
+            <span className="muted">Start {fmtW(start)}</span>
+            <span>
               <strong>{Math.round(pct * 100)}%</strong> <span className="muted">· {fmtW(Math.abs(goalKg - current))} to go</span>
             </span>
           </div>
@@ -297,15 +298,15 @@ function HistoryCard(props: { s: AppState; sorted: WeightEntry[] }) {
   if (!rows.length) return null
   const shown = all ? rows : rows.slice(0, 7)
   return (
-    <Card title="Weigh-ins" right={<span className="muted small">{props.sorted.length} total</span>}>
+    <Card title="Weigh-ins" right={<span className="label-xs">{props.sorted.length} total</span>}>
       {shown.map(({ e, diff, prev }) => (
         <Row
           key={e.date}
           title={formatDay(e.date)}
           sub={diff != null && prev ? `${signed(kgToDisplay(diff, units))} ${unit} vs ${formatShort(prev)}` : 'First weigh-in'}
           right={
-            <span className="num pg-hist-val">
-              {round1(kgToDisplay(e.kg, units)).toFixed(1)} <span className="muted small">{unit}</span>
+            <span className="pg-hist-val">
+              {round1(kgToDisplay(e.kg, units)).toFixed(1)} <span className="pg-hist-unit">{unit}</span>
             </span>
           }
           onClick={() => weightMenu(e)}

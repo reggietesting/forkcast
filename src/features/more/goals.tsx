@@ -97,28 +97,34 @@ function GoalsEditor() {
 
   return (
     <SheetPage title="Goals & targets">
-      <div className="mo-sticky">
+      <div className="card hero mo-sticky">
         <div className="mo-preview">
-          <div>
+          <div className="mo-preview-main">
             <div className="label-xs">Today’s target</div>
-            <div className="big-num">{fmt(t.kcal)} kcal</div>
+            <div className="mo-preview-num">
+              {fmt(t.kcal)}
+              <span className="mo-unit">kcal</span>
+            </div>
           </div>
           <div className="mo-preview-macros">
             <span>
               <i className="dot" style={{ background: 'var(--protein)' }} />
+              <span className="mo-macro-lbl">P</span>
               {t.protein} g
             </span>
             <span>
               <i className="dot" style={{ background: 'var(--carbs)' }} />
+              <span className="mo-macro-lbl">C</span>
               {t.carbs} g
             </span>
             <span>
               <i className="dot" style={{ background: 'var(--fat)' }} />
+              <span className="mo-macro-lbl">F</span>
               {t.fat} g
             </span>
           </div>
         </div>
-        <div className="muted small mo-preview-sub">
+        <div className="mo-preview-sub">
           Maintenance {fmt(t.maintenance)} kcal{t.notes.length ? ` · ${t.notes.join(' · ')}` : ''}
         </div>
       </div>
@@ -211,7 +217,7 @@ function GoalsEditor() {
         />
         <input
           type="range"
-          className="mo-range"
+          className="slant-range mo-range"
           min={1.2}
           max={3}
           step={0.1}
@@ -379,18 +385,25 @@ function ProfileEditor() {
 
   return (
     <SheetPage title="Profile">
-      <div className="stat-grid">
-        <div className="stat">
-          <div className="stat-val">{fmt(bmr(s))}</div>
-          <div className="stat-lbl">BMR kcal</div>
-        </div>
-        <div className="stat">
-          <div className="stat-val">{fmt(staticTdee(s))}</div>
-          <div className="stat-lbl">Maintenance</div>
-        </div>
-        <div className="stat">
-          <div className="stat-val">{age(s)}</div>
-          <div className="stat-lbl">Age</div>
+      <div className="card hero mo-sticky">
+        <div className="mo-preview">
+          <div className="mo-preview-main">
+            <div className="label-xs">Maintenance</div>
+            <div className="mo-preview-num">
+              {fmt(staticTdee(s))}
+              <span className="mo-unit">kcal</span>
+            </div>
+          </div>
+          <div className="mo-preview-side">
+            <div className="stat">
+              <div className="stat-val">{fmt(bmr(s))}</div>
+              <div className="stat-lbl">BMR kcal</div>
+            </div>
+            <div className="stat">
+              <div className="stat-val">{age(s)}</div>
+              <div className="stat-lbl">Age</div>
+            </div>
+          </div>
         </div>
       </div>
       <div className="muted small mo-foot-note">BMR is roughly what you burn at rest. Maintenance adds your activity level, using the Mifflin-St Jeor formula and your latest weight.</div>
@@ -437,13 +450,14 @@ function ProfileEditor() {
 
       <div className="section-label">Activity level</div>
       <Card>
-        {ACTIVITY_LEVELS.map((a) => (
-          <div key={a.value} className="row tappable" onClick={() => setState((st) => void (st.profile.activity = a.value))}>
+        {ACTIVITY_LEVELS.map((a, i) => (
+          <div key={a.value} className={`row tappable mo-pick ${p.activity === a.value ? 'on' : ''}`} aria-current={p.activity === a.value ? 'true' : undefined} onClick={() => setState((st) => void (st.profile.activity = a.value))}>
+            <span className="idx">{String(i + 1).padStart(2, '0')}</span>
             <div className="row-main">
               <div className="row-title">{a.label}</div>
               <div className="row-sub">{a.sub}</div>
             </div>
-            <span className="mo-check">{p.activity === a.value ? '✓' : ''}</span>
+            <span className="mo-check" aria-hidden="true" />
           </div>
         ))}
       </Card>

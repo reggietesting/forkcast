@@ -45,11 +45,12 @@ export function PortionSheet(props: { title: string; initial: Portion; saveLabel
         {p.food.name}
         <SourceBadge food={p.food} />
       </div>
-      <Card>
+      <Card className="hero">
         <PortionEditor value={p} onChange={setP} />
         <div className="plan-portion-sum">
-          <div>
-            <span className="big-num">{fmt(n.kcal)}</span> <span className="muted small">kcal</span>
+          <div className="plan-sum">
+            <span className="big-num">{fmt(n.kcal)}</span>
+            <span className="label-xs">kcal</span>
           </div>
           <MacroDots n={n} />
         </div>
@@ -98,7 +99,7 @@ export function Stepper(props: { value: number; onChange: (v: number) => void; s
       </button>
       <div className="plan-stepper-val num">
         {fmt(props.value, 2)}
-        {props.label && <span className="muted small"> {props.label}</span>}
+        {props.label && <span className="plan-stepper-unit">{props.label}</span>}
       </div>
       <button className="icon-btn" aria-label="More" disabled={props.value >= max} onClick={() => props.onChange(round(Math.min(max, props.value + step)))}>
         +
@@ -108,20 +109,20 @@ export function Stepper(props: { value: number; onChange: (v: number) => void; s
 }
 
 export const IconCheck = () => (
-  <svg width={16} height={16} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={3} strokeLinecap="round" strokeLinejoin="round">
+  <svg width={16} height={16} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={3.5} strokeLinecap="square" strokeLinejoin="miter">
     <path d="M5 12.5l4.5 4.5L19 7.5" />
   </svg>
 )
 
 export const IconClose = () => (
-  <svg width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round">
+  <svg width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.2} strokeLinecap="square">
     <path d="M6 6l12 12M18 6L6 18" />
   </svg>
 )
 
 export const IconShare = () => (
-  <svg width={20} height={20} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+  <svg width={20} height={20} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="square" strokeLinejoin="miter">
     <path d="M12 3v12M7.5 7.5L12 3l4.5 4.5" />
-    <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" />
+    <path d="M5 12v9h14v-9" />
   </svg>
 )

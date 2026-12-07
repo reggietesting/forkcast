@@ -34,7 +34,7 @@ export function NutrientsCard(props: { d: InsightData }) {
       title="Nutrients"
       right={
         rows.length ? (
-          <span className="muted small">
+          <span className="label-xs">
             {recent.withToday ? 'Today so far' : `Avg of ${recent.dates.length} logged ${recent.dates.length === 1 ? 'day' : 'days'}`}
           </span>
         ) : undefined
@@ -55,7 +55,7 @@ export function NutrientsCard(props: { d: InsightData }) {
                   {r.status === 'low' && <span className="pill warn">Low</span>}
                   {r.status === 'high' && <span className="pill bad">High</span>}
                 </span>
-                <span className="num small">
+                <span className="in-nutr-num">
                   <strong>{fmtNutrient(r.info.key, r.avg)}</strong>
                   <span className="muted">
                     {' '}
@@ -132,18 +132,21 @@ function NutrientSources(props: { nutrient: NutrientKey; dates: string[]; avg: n
       </div>
       <Card>
         {data.list.length ? (
-          data.list.map((r) => {
+          data.list.map((r, i) => {
             const share = data.total > 0 ? r.amount / data.total : 0
             return (
               <div key={r.name} className="in-source">
                 <div className="in-source-top">
-                  <span className="in-source-name">{r.name}</span>
-                  <span className="num small">
+                  <span className="in-source-name">
+                    <span className="idx">{String(i + 1).padStart(2, '0')}</span>
+                    {r.name}
+                  </span>
+                  <span className="in-source-num">
                     <strong>{fmtNutrient(props.nutrient, r.amount)}</strong> <span className="muted">· {Math.round(share * 100)}%</span>
                   </span>
                 </div>
-                <div className="in-source-bar">
-                  <div style={{ width: `${Math.max(2, share * 100)}%` }} />
+                <div className="progress in-source-bar">
+                  <div className="progress-fill" style={{ width: `${Math.max(2, share * 100)}%`, background: 'var(--accent)' }} />
                 </div>
                 <div className="muted small">{r.times === 1 ? 'Logged once' : `Logged ${r.times} times`}</div>
               </div>

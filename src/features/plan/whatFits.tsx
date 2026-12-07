@@ -5,7 +5,7 @@ import { useAppState } from '../../store'
 import { formatDay, today } from '../../dates'
 import { dayIntake, targetFor } from '../../calc'
 import { describePortion, fmt, totalOf } from '../../nutrients'
-import { Card, Empty, Row, SheetPage } from '../../ui/kit'
+import { Card, Empty, Progress, Row, SheetPage } from '../../ui/kit'
 import { openSheet, toast } from '../../ui/nav'
 import { openActions } from '../../ui/actionsheet'
 import { localFoodByName } from '../../food/local'
@@ -227,21 +227,21 @@ function WhatFits(props: { date: string }) {
 
   return (
     <SheetPage title={isToday ? 'What fits?' : `What fits · ${formatDay(props.date)}`}>
-      <Card>
+      <Card className="hero">
         <div className="fits-head">
           <div>
-            <div className="big-num" style={{ color: left.kcal < 0 ? 'var(--bad)' : undefined }}>
+            <div className="fits-num" style={{ color: left.kcal < 0 ? 'var(--bad)' : undefined }}>
               {fmt(Math.abs(left.kcal))}
             </div>
             <div className="label-xs">{left.kcal < 0 ? 'kcal over' : 'kcal left'}</div>
           </div>
           <div className="fits-macros">
-            <MacroLeft label="Protein" value={left.protein} color="var(--protein)" />
-            <MacroLeft label="Carbs" value={left.carbs} color="var(--carbs)" />
-            <MacroLeft label="Fat" value={left.fat} color="var(--fat)" />
+            <MacroLeft label="Protein" value={left.protein} max={target.protein} color="var(--protein)" />
+            <MacroLeft label="Carbs" value={left.carbs} max={target.carbs} color="var(--carbs)" />
+            <MacroLeft label="Fat" value={left.fat} max={target.fat} color="var(--fat)" />
           </div>
         </div>
-        <div className="muted small plan-gap-top">
+        <div className="plan-caps fits-meta">
           Target {fmt(target.kcal)} · eaten {fmt(intake.kcal ?? 0)}
           {left.protein >= 25 && left.kcal >= 50 ? ' · protein first, since you still have a lot to go' : ''}
         </div>
@@ -268,13 +268,14 @@ function WhatFits(props: { date: string }) {
       ) : !loaded && !options.length ? (
         <div className="loading">Finding ideas…</div>
       ) : options.length ? (
-        <Card title="Ideas that fit" right={<span className="muted small">tap to log</span>}>
-          {options.map((o) => (
+        <Card className="plan-list" title="Ideas that fit" right={<span className="plan-caps">tap to log</span>}>
+          {options.map((o, i) => (
             <Row
               key={o.c.key}
               onClick={() => pick(o)}
               title={
                 <>
+                  <span className="idx">{String(i + 1).padStart(2, '0')}</span>
                   {o.c.title}
                   <span className="badge-src">{KIND_LABEL[o.c.kind]}</span>
                 </>
@@ -288,7 +289,7 @@ function WhatFits(props: { date: string }) {
                   <div className="fits-why">{o.why}</div>
                 </>
               }
-              right={<span className="num fits-kcal">{fmt(o.n.kcal)}</span>}
+              right={<span className="plan-kcal">{fmt(o.n.kcal)}</span>}
             />
           ))}
         </Card>
@@ -302,13 +303,18 @@ function WhatFits(props: { date: string }) {
   )
 }
 
-function MacroLeft(props: { label: string; value: number; color: string }) {
+function MacroLeft(props: { label: string; value: number; max: number; color: string }) {
   const over = props.value < 0
   return (
-    <div className="fits-macro">
-      <i className="dot" style={{ background: props.color }} />
-      <span className="fits-macro-label">{props.label}</span>
-      <span className={`num ${over ? 'fits-over' : ''}`}>{over ? `${fmt(-props.value)} g over` : `${fmt(props.value)} g left`}</span>
+    <div>
+      <div className="macro-line">
+        <span className="fits-macro-label">
+          <i className="dot" style={{ background: props.color }} />
+          {props.label}
+        </span>
+        <span className={`num ${over ? 'fits-over' : 'muted'}`}>{over ? `${fmt(-props.value)} g over` : `${fmt(props.value)} g left`}</span>
+      </div>
+      <Progress value={Math.max(0, props.value)} max={props.max} color={props.color} />
     </div>
   )
 }

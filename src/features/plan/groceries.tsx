@@ -152,7 +152,14 @@ export function Groceries() {
 
   return (
     <>
-      <Card title="Build from plan">
+      <Card
+        title={
+          <span>
+            <span className="idx">01</span>
+            Build from plan
+          </span>
+        }
+      >
         <div className="chips">
           {[3, 7].map((n) => (
             <Chip key={n} on={days === n} onClick={() => setDays(n)}>
@@ -188,7 +195,9 @@ export function Groceries() {
       <Card
         title={
           <span>
-            Shopping list <span className="muted small num">{s.grocery.length ? `${s.grocery.length - checkedCount} left` : ''}</span>
+            <span className="idx">02</span>
+            Shopping list
+            <span className="plan-title-meta">{s.grocery.length ? `${s.grocery.length - checkedCount} left` : ''}</span>
           </span>
         }
         right={
@@ -200,7 +209,7 @@ export function Groceries() {
         }
       >
         {list.map((g) => (
-          <div key={g.id} className={`grocery-item ${g.checked ? 'checked' : ''}`} onClick={() => toggle(g.id)}>
+          <div key={g.id} className={`row tappable grocery-item ${g.checked ? 'checked' : ''}`} onClick={() => toggle(g.id)}>
             <span className="grocery-check">{g.checked && <IconCheck />}</span>
             <span className="grocery-text">{g.text}</span>
             <button

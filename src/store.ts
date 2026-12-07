@@ -37,7 +37,7 @@ export function defaultState(): AppState {
     grocery: [],
     favorites: [],
     notes: {},
-    settings: { theme: 'system', usdaKey: '' },
+    settings: { theme: 'moonlight', motion: 'full', usdaKey: '', art: { portraitOpacity: 0.35, bgDim: 0.55 } },
   }
 }
 
@@ -79,9 +79,14 @@ export function migrate(raw: Partial<AppState>): AppState {
     profile: { ...base.profile, ...raw.profile },
     goals: { ...base.goals, ...raw.goals },
     fasting: { ...base.fasting, ...raw.fasting },
-    settings: { ...base.settings, ...raw.settings },
+    settings: { ...base.settings, ...raw.settings, theme: fixTheme(raw.settings?.theme), art: { ...base.settings.art, ...raw.settings?.art } },
     version: base.version,
   }
+}
+
+function fixTheme(t: unknown): AppState['settings']['theme'] {
+  if (t === 'moonlight' || t === 'darkhour' || t === 'crimson' || t === 'daylight') return t
+  return t === 'light' ? 'daylight' : 'moonlight'
 }
 
 export function getState() {

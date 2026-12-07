@@ -95,11 +95,12 @@ function HealthImport() {
 
   return (
     <SheetPage title="Apple Health">
-      <Card>
+      <Card className="hero">
+        <div className="label-xs mo-label-top">Sync from Shortcuts</div>
         <button className="btn primary block" onClick={paste}>
           Paste from Health
         </button>
-        {status && <div className={`mo-status ${status.ok ? 'ok' : 'err'}`}>{status.text}</div>}
+        {status && <div className={`notice mo-status ${status.ok ? 'mo-ok' : 'mo-err'}`}>{status.text}</div>}
         {manual ? (
           <div className="mo-gap">
             <TextField multiline label="Shortcut text" value={text} onChange={setText} placeholder="FORKCAST steps=8123 active=412 weight=180.2 unit=lb minutes=35 date=2026-12-07" />
@@ -131,7 +132,9 @@ function HealthImport() {
             Save
           </button>
         </div>
-        <div className="muted small">Goal: {fmt(s.goals.stepsGoal)} steps a day.</div>
+        <div className="muted small">
+          Goal: <span className="mo-hl">{fmt(s.goals.stepsGoal)}</span> steps a day.
+        </div>
       </Card>
 
       {history.length > 0 && (
@@ -143,7 +146,12 @@ function HealthImport() {
                 key={date}
                 title={formatDay(date)}
                 sub={[h.activeKcal != null ? `${fmt(h.activeKcal)} active kcal` : '', h.workoutMinutes ? `${fmt(h.workoutMinutes)} min workouts` : ''].filter(Boolean).join(' · ') || 'Steps only'}
-                right={<span className="num">{h.steps != null ? `${fmt(h.steps)} steps` : '–'}</span>}
+                right={
+                  <span className="num mo-val">
+                    {h.steps != null ? fmt(h.steps) : '–'}
+                    {h.steps != null && <span className="mo-unit">steps</span>}
+                  </span>
+                }
               />
             ))}
           </Card>

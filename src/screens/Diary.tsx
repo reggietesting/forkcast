@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react'
 import type { Meal } from '../types'
 import { useAppState, setState, uid } from '../store'
-import { addDays, formatDay, today } from '../dates'
+import { addDays, formatDay, fromKey, today } from '../dates'
+import { MoonIcon, moonPhase, timeOfDay } from '../ui/theme'
 import { dayEntries, dayIntake, exerciseFor, targetFor } from '../calc'
 import { fmt, portionNutrients, describePortion, totalOf } from '../nutrients'
 import { Card, Row, Ring, Progress, NumberField, TextField, SheetPage } from '../ui/kit'
@@ -39,26 +40,38 @@ export default function Diary() {
 
   return (
     <div className="screen">
-      <div className="daynav">
-        <button className="icon-btn" onClick={() => setDate(addDays(date, -1))} aria-label="Previous day">
-          <IconChevronLeft />
+      <div className="hud">
+        <button className="hud-date" onClick={() => setDate(today())} onDoubleClick={dayMenu} aria-label="Jump to today">
+          <span className="hud-day">{fromKey(date).getMonth() + 1}/{fromKey(date).getDate()}</span>
+          <span className="hud-meta">
+            <span className="hud-weekday">{fromKey(date).toLocaleDateString('en-US', { weekday: 'short' }).toUpperCase()}</span>
+            <span className="hud-tod" style={{ display: 'block' }}>
+              {date === today() ? timeOfDay() : formatDay(date)}
+            </span>
+          </span>
         </button>
-        <button onClick={() => setDate(today())} onDoubleClick={dayMenu}>
-          <h1>{formatDay(date)}</h1>
-        </button>
-        <div style={{ display: 'flex', gap: 6 }}>
-          <button className="icon-btn" onClick={dayMenu} aria-label="Day options">
-            ⋯
-          </button>
-          <button className="icon-btn" onClick={() => setDate(addDays(date, 1))} aria-label="Next day">
-            <IconChevronRight />
-          </button>
+        <div className="hud-right">
+          <div className="hud-moon">
+            <span className="hud-moon-name">{moonPhase(date).name}</span>
+            <MoonIcon dateKey={date} size={40} />
+          </div>
+          <div className="hud-nav">
+            <button className="icon-btn" onClick={() => setDate(addDays(date, -1))} aria-label="Previous day">
+              <IconChevronLeft />
+            </button>
+            <button className="icon-btn" onClick={dayMenu} aria-label="Day options">
+              ⋯
+            </button>
+            <button className="icon-btn" onClick={() => setDate(addDays(date, 1))} aria-label="Next day">
+              <IconChevronRight />
+            </button>
+          </div>
         </div>
       </div>
 
-      <Card>
+      <Card className="hero">
         <div className="summary">
-          <Ring value={eaten} max={target.kcal} size={140}>
+          <Ring value={eaten} max={target.kcal} size={136} stroke={11} ticks>
             <div className="big-num" style={{ color: remaining < 0 ? 'var(--bad)' : undefined }}>
               {fmt(Math.abs(remaining))}
             </div>
@@ -107,7 +120,7 @@ export default function Diary() {
         </Card>
       )}
 
-      {MEALS.map((m) => {
+      {MEALS.map((m, mi) => {
         const list = entries.filter((e) => e.meal === m.value)
         const n = totalOf(list)
         return (
@@ -115,7 +128,8 @@ export default function Diary() {
             key={m.value}
             title={
               <span>
-                {m.label} <span className="muted small num">{list.length ? fmt(n.kcal) : ''}</span>
+                <span className="idx">0{mi + 1}</span>
+                {m.label} <span className="muted num" style={{ fontSize: 18 }}>{list.length ? fmt(n.kcal) : ''}</span>
               </span>
             }
             right={

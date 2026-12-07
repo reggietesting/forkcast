@@ -94,14 +94,14 @@ function WeekReportCard(props: { d: InsightData }) {
   const anyData = main.logged || prev.logged
 
   return (
-    <Card title="Weekly report" right={<span className="muted small">{report.thisWeek ? `Mon – ${formatDay(addDays(d.today, -1))}` : 'Mon – Sun'}</span>}>
+    <Card className="hero" title="Weekly report" right={<span className="label-xs">{report.thisWeek ? `Mon – ${formatDay(addDays(d.today, -1))}` : 'Mon – Sun'}</span>}>
       {!anyData ? (
         <Empty title="Your report card shows up here" sub="Log your meals for a few days and you’ll get a grade, highlights and a week-over-week comparison." />
       ) : (
         <>
           <div className="in-report">
             <div className={`in-grade ${gradeTone(main.grade)}`} aria-label={`Grade ${main.grade}`}>
-              {main.grade}
+              <span className="in-grade-letter">{main.grade}</span>
             </div>
             <div className="in-report-side">
               <div className="label-xs">{report.mainLabel}</div>
@@ -119,8 +119,11 @@ function WeekReportCard(props: { d: InsightData }) {
                 <div className="muted small">Nothing logged {report.thisWeek ? 'yet this week' : 'last week'}.</div>
               )}
               <ul className="in-highlights">
-                {highlights.slice(0, 3).map((h) => (
-                  <li key={h}>{h}</li>
+                {highlights.slice(0, 3).map((h, i) => (
+                  <li key={h}>
+                    <span className="idx">0{i + 1}</span>
+                    <span>{h}</span>
+                  </li>
                 ))}
               </ul>
             </div>
@@ -132,8 +135,8 @@ function WeekReportCard(props: { d: InsightData }) {
             {rows.map((r) => (
               <div key={r.label} className="in-tr">
                 <div className="in-td-label">{r.label}</div>
-                <div className="in-td num">{r.a}</div>
-                <div className="in-td num muted">{r.b}</div>
+                <div className="in-td">{r.a}</div>
+                <div className="in-td muted">{r.b}</div>
               </div>
             ))}
           </div>
@@ -172,7 +175,7 @@ function BudgetCard(props: { d: InsightData }) {
   const extra = g.bankDays.length ? Math.round((g.bankPerDay * saveDays) / g.bankDays.length) : 0
 
   return (
-    <Card title="Weekly budget" right={<span className="muted small">Mon – Sun</span>}>
+    <Card title="Weekly budget" right={<span className="label-xs">Mon – Sun</span>}>
       <div className="stat-grid in-gap">
         <div className="stat">
           <div className="stat-val">{fmt(ws.budget)}</div>
@@ -188,7 +191,7 @@ function BudgetCard(props: { d: InsightData }) {
         </div>
       </div>
       <BarChart bars={bars} unit="kcal" height={150} />
-      <div className="in-allow">
+      <div className="notice in-allow">
         {perDay > 0 ? (
           <>
             <div>
@@ -251,8 +254,8 @@ function CaloriesCard(props: { d: InsightData }) {
             <div className="in-avg">
               <div>
                 <div className="label-xs">Daily average</div>
-                <div className="in-avg-val num">
-                  {fmt(view.avg)} <span className="muted small">kcal</span>
+                <div className="in-avg-val">
+                  {fmt(view.avg)} <span className="in-avg-unit">kcal</span>
                 </div>
               </div>
               <div className="in-avg-side small">
@@ -316,10 +319,10 @@ function MacroCard(props: { d: InsightData }) {
   const days = view.recent.dates.length
 
   return (
-    <Card title="Macro split" right={<span className="muted small">{view.recent.withToday ? 'Today so far' : `Last 7 days · ${days} logged`}</span>}>
+    <Card title="Macro split" right={<span className="label-xs">{view.recent.withToday ? 'Today so far' : `Last 7 days · ${days} logged`}</span>}>
       <div className="in-macro">
         <Donut parts={items.map((x) => ({ value: x.kcal, color: x.color, label: x.label }))} size={132} stroke={16}>
-          <div className="in-donut-val num">{fmt(view.kcal)}</div>
+          <div className="in-donut-val">{fmt(view.kcal)}</div>
           <div className="label-xs">kcal/day</div>
         </Donut>
         <div className="in-macro-list">
@@ -334,12 +337,12 @@ function MacroCard(props: { d: InsightData }) {
                 <span className="dot" style={{ background: x.color }} />
                 {x.label}
               </span>
-              <span className="num">
+              <span className="in-macro-pct">
                 <strong>{x.pct}%</strong>
-                <span className="muted small in-macro-g">{fmt(x.g)} g</span>
+                <span className="muted in-macro-g">{fmt(x.g)} g</span>
               </span>
-              <span className="num muted">
-                {x.tpct}%<span className="small in-macro-g">{fmt(x.tg)} g</span>
+              <span className="in-macro-pct muted">
+                {x.tpct}%<span className="in-macro-g">{fmt(x.tg)} g</span>
               </span>
             </div>
           ))}
@@ -375,7 +378,7 @@ function StreaksCard(props: { d: InsightData }) {
   return (
     <Card title="Streaks">
       <div className="stat-grid in-gap">
-        <div className="stat">
+        <div className="stat in-streak-now">
           <div className="stat-val">{current}</div>
           <div className="stat-lbl">Current streak</div>
         </div>
@@ -440,7 +443,7 @@ function AdaptiveCard(props: { d: InsightData }) {
       <div className="in-conf">
         <div className="in-conf-top small">
           <span>Confidence</span>
-          <strong className="num">{Math.round(a.confidence * 100)}%</strong>
+          <strong>{Math.round(a.confidence * 100)}%</strong>
         </div>
         <Progress value={a.confidence} max={1} color="var(--good)" />
       </div>
@@ -490,7 +493,7 @@ function Need(props: { label: string; value: number; max: number }) {
     <div className="in-need">
       <div className="in-need-top small">
         <span>{props.label}</span>
-        <span className="num">
+        <span className="in-need-num">
           <strong>{Math.min(props.value, props.max)}</strong>
           <span className="muted"> / {props.max}</span>
           {done && <span className="pill good in-need-pill">Done</span>}

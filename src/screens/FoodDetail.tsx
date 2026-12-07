@@ -173,19 +173,19 @@ export function FoodDetail(props: {
         </div>
       }
     >
-      <h2 style={{ fontSize: 22, fontWeight: 800, marginBottom: 4 }}>{props.food.name}</h2>
+      <h2 className="food-title">{props.food.name}</h2>
       <div className="muted small" style={{ marginBottom: 14 }}>
         {props.food.brand ?? ''}
         <SourceBadge food={props.food} />
       </div>
-      <Card>
+      <Card className="hero">
         <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
           <div>
             <div className="big-num">{fmt(kcal)}</div>
             <div className="label-xs">calories</div>
           </div>
           <div style={{ flex: 1 }}>
-            <div style={{ display: 'flex', height: 10, borderRadius: 5, overflow: 'hidden', background: 'var(--track)', marginBottom: 8 }}>
+            <div className="split-bar">
               <div style={{ width: `${(pcal / tot) * 100}%`, background: 'var(--protein)' }} />
               <div style={{ width: `${(ccal / tot) * 100}%`, background: 'var(--carbs)' }} />
               <div style={{ width: `${(fcal / tot) * 100}%`, background: 'var(--fat)' }} />

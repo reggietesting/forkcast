@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { del, get, set } from 'idb-keyval'
-import type { AppState, Theme } from '../../types'
+import type { AppState } from '../../types'
+import { MotionPicker, ThemePicker } from '../../ui/theme'
+import { ArtPicker } from '../../ui/art'
 import { defaultState, getState, migrate, replaceState, saveNow, setState, useAppState } from '../../store'
 import { today } from '../../dates'
 import { fmt } from '../../nutrients'
@@ -70,17 +72,20 @@ function SettingsSheet() {
 
   return (
     <SheetPage title="Settings">
-      <div className="section-label">Appearance</div>
+      <div className="section-label">Theme</div>
       <Card>
-        <Segmented<Theme>
-          value={s.settings.theme}
-          options={[
-            { value: 'system', label: 'System' },
-            { value: 'light', label: 'Light' },
-            { value: 'dark', label: 'Dark' },
-          ]}
-          onChange={(v) => setState((st) => void (st.settings.theme = v))}
-        />
+        <ThemePicker />
+      </Card>
+
+      <div className="section-label">Transitions</div>
+      <Card>
+        <MotionPicker />
+        <div className="muted small mo-gap-sm">Full plays the screen wipe between tabs. Quick keeps the slide-ins without the wipe. Off turns motion down to a minimum.</div>
+      </Card>
+
+      <div className="section-label">Your art</div>
+      <Card>
+        <ArtPicker />
       </Card>
 
       <div className="section-label">Units</div>
@@ -113,7 +118,7 @@ function SettingsSheet() {
       <Card>
         <Row
           title="Space used"
-          right={<span className="num">{usage?.used != null ? fmtBytes(usage.used) : usage ? 'Unknown' : '…'}</span>}
+          right={<span className="num mo-val">{usage?.used != null ? fmtBytes(usage.used) : usage ? 'Unknown' : '…'}</span>}
           sub={usage?.quota ? `of about ${fmtBytes(usage.quota)} available` : undefined}
         />
         <Row
@@ -131,9 +136,9 @@ function SettingsSheet() {
             )
           }
         />
-        <Row title="Diary entries" right={<span className="num">{fmt(s.diary.length)}</span>} />
-        <Row title="Weigh-ins" right={<span className="num">{fmt(s.weights.length)}</span>} />
-        <Row title="Progress photos" right={<span className="num">{fmt(s.photos.length)}</span>} />
+        <Row title="Diary entries" right={<span className="num mo-val">{fmt(s.diary.length)}</span>} />
+        <Row title="Weigh-ins" right={<span className="num mo-val">{fmt(s.weights.length)}</span>} />
+        <Row title="Progress photos" right={<span className="num mo-val">{fmt(s.photos.length)}</span>} />
       </Card>
     </SheetPage>
   )
@@ -299,19 +304,22 @@ function BackupSheet() {
 
   return (
     <SheetPage title="Backup & restore">
-      <div className={`notice ${needsBackup(s) ? '' : 'mo-notice-good'}`}>
+      <div className={`notice ${needsBackup(s) ? 'mo-err' : 'mo-ok'}`}>
         {backupLabel(s.settings.lastBackupAt)}. Your data only lives on this phone, so keep a copy in Files or iCloud Drive.
       </div>
 
       <div className="section-label">Back up</div>
-      <Card>
+      <Card className="hero">
         <Toggle
           label="Include progress photos"
           sub={s.photos.length ? `${s.photos.length} photo${s.photos.length === 1 ? '' : 's'}${sizes ? ` · about ${fmtBytes(sizes.photos)}` : ''}` : 'No photos yet'}
           value={withPhotos}
           onChange={setWithPhotos}
         />
-        <div className="muted small mo-gap-sm">Estimated file size: {sizes ? fmtBytes(total) : '…'}</div>
+        <div className="mo-size">
+          <span className="label-xs">Estimated file size</span>
+          <span className="num mo-val">{sizes ? fmtBytes(total) : '…'}</span>
+        </div>
         <button className="btn primary block mo-gap" disabled={!!busy} onClick={exportNow}>
           {busy === 'Preparing backup…' ? busy : 'Back up now'}
         </button>
@@ -342,8 +350,8 @@ function BackupSheet() {
         <div className="muted small mo-gap-sm">Restoring replaces everything currently on this phone.</div>
       </Card>
 
-      <div className="section-label">Danger zone</div>
-      <Card>
+      <div className="section-label mo-danger-label">Danger zone</div>
+      <Card className="mo-danger">
         <button className="btn danger block" onClick={resetAll}>
           Erase all data
         </button>
@@ -410,7 +418,7 @@ function About() {
       <div className="mo-about-head">
         <div className="mo-about-logo">F</div>
         <h2>Forkcast</h2>
-        <div className="muted small">Version 1.0</div>
+        <span className="pill accent">Version 1.0</span>
       </div>
       <Card title="Data sources">
         <Row

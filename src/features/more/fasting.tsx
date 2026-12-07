@@ -86,7 +86,7 @@ function MiniRing(props: { frac: number }) {
         fill="none"
         stroke={done ? 'var(--good)' : 'var(--accent)'}
         strokeWidth={2.5}
-        strokeLinecap="round"
+        strokeLinecap="butt"
         strokeDasharray={`${c * Math.min(1, props.frac)} ${c}`}
         transform="rotate(-90 9 9)"
       />
@@ -109,7 +109,7 @@ export function FastingChip() {
   return (
     <button className={`btn mo-fast-chip on ${frac >= 1 ? 'done' : ''}`} onClick={openFasting} aria-label="Fasting timer">
       <MiniRing frac={frac} />
-      <span className="num">⏱ {formatDuration(elapsed)}</span>
+      <span className="num">{formatDuration(elapsed)}</span>
     </button>
   )
 }
@@ -174,33 +174,36 @@ function FastingSheet() {
 
   return (
     <SheetPage title="Fasting">
-      <Card className="mo-fast-hero">
+      <Card className="hero mo-fast-hero">
         <div className="mo-fast-ring">
-          <Ring value={Math.min(elapsed, targetMs)} max={targetMs} size={220} stroke={16} color={reached ? 'var(--good)' : 'var(--accent)'}>
+          <Ring value={Math.min(elapsed, targetMs)} max={targetMs} size={244} stroke={14} ticks color={reached ? 'var(--good)' : 'var(--accent)'}>
             {active ? (
               <>
-                <div className="label-xs">{reached ? 'Target reached' : phaseFor(elapsed / 3600000)}</div>
-                <div className="mo-fast-time num">{formatDuration(elapsed)}</div>
-                <div className="muted small">
+                <div className={`label-xs ${reached ? 'mo-good' : ''}`}>{reached ? 'Target reached' : phaseFor(elapsed / 3600000)}</div>
+                <div className={`mo-fast-time num ${reached ? 'reached' : ''}`}>{formatDuration(elapsed)}</div>
+                <div className="mo-fast-sub">
                   {reached ? `+${formatDuration(elapsed - targetMs)} over` : `${formatDuration(targetMs - elapsed)} to go`}
                 </div>
               </>
             ) : (
               <>
                 <div className="label-xs">Not fasting</div>
-                <div className="mo-fast-time num">{target} h</div>
-                <div className="muted small">{lastEnd ? `Last fast ended ${hoursLabel(now - lastEnd)} ago` : 'Ready when you are'}</div>
+                <div className="mo-fast-time num">
+                  {target}
+                  <span className="mo-unit">h</span>
+                </div>
+                <div className="mo-fast-sub">{lastEnd ? `Last fast ended ${hoursLabel(now - lastEnd)} ago` : 'Ready when you are'}</div>
               </>
             )}
           </Ring>
         </div>
         {active && (
           <div className="mo-fast-times">
-            <div>
+            <div className="stat">
               <div className="label-xs">Started</div>
               <div className="mo-fast-when">{whenLabel(active.start)}</div>
             </div>
-            <div>
+            <div className="stat">
               <div className="label-xs">{reached ? 'Target was' : 'Ends'}</div>
               <div className="mo-fast-when">{whenLabel(active.start + targetMs)}</div>
             </div>
@@ -287,7 +290,7 @@ function FastingSheet() {
 
       <div className="section-label">History</div>
       <Card>
-        {stats.sorted.slice(0, 20).map((f) => (
+        {stats.sorted.slice(0, 20).map((f, i) => (
           <Row
             key={`${f.start}-${f.end}`}
             onClick={() =>
@@ -302,7 +305,12 @@ function FastingSheet() {
                 },
               ])
             }
-            title={<span className="num">{formatDuration(f.end - f.start)}</span>}
+            title={
+              <span className="num mo-val">
+                <span className="idx">{String(i + 1).padStart(2, '0')}</span>
+                {formatDuration(f.end - f.start)}
+              </span>
+            }
             sub={`${formatDay(toKey(new Date(f.start)))} ${clockTime(f.start)} → ${clockTime(f.end)} · ${f.targetHours} h target`}
             right={hit(f) ? <span className="pill good">Hit</span> : <span className="pill">Short</span>}
           />

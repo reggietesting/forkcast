@@ -64,7 +64,12 @@ function MyFoods() {
   return (
     <SheetPage title="My foods & meals">
       <Card
-        title="Custom foods"
+        title={
+          <span>
+            <span className="idx">01</span>
+            Custom foods
+          </span>
+        }
         right={
           <button className="add-btn" onClick={() => openCustomFoodEditor(undefined)}>
             + Create
@@ -97,7 +102,12 @@ function MyFoods() {
         )}
       </Card>
 
-      <Card title="Saved meals">
+      <Card title={
+          <span>
+            <span className="idx">02</span>
+            Saved meals
+          </span>
+        }>
         {s.savedMeals.map((m) => {
           const n = totalOf(m.items)
           return (
@@ -106,17 +116,27 @@ function MyFoods() {
               onClick={() => openSheet(<SavedMealSheet id={m.id} />)}
               title={m.name || 'Untitled meal'}
               sub={`${m.items.length} item${m.items.length === 1 ? '' : 's'} · ${fmt(n.protein)} g protein`}
-              right={<span className="num">{fmt(n.kcal)} kcal</span>}
+              right={
+                <span className="num mo-val">
+                  {fmt(n.kcal)}
+                  <span className="mo-unit">kcal</span>
+                </span>
+              }
             />
           )
         })}
         {!s.savedMeals.length && <Empty title="No saved meals" sub="On the Today screen, tap ⋯ next to a meal and choose “Save as a one-tap meal”." />}
       </Card>
 
-      <Card title="Favorites">
+      <Card title={
+          <span>
+            <span className="idx">03</span>
+            Favorites
+          </span>
+        }>
         {favorites.map(({ id, food }) => (
-          <div key={id} className="row">
-            <div className={`row-main ${food ? 'tappable' : ''}`} onClick={() => food && openFood(food, today(), mealByClock())}>
+          <div key={id} className="row mo-fav">
+            <div className={`row-main ${food ? 'tappable' : 'mo-gone'}`} onClick={() => food && openFood(food, today(), mealByClock())}>
               <div className="row-title">{food?.name ?? 'Food no longer available'}</div>
               <div className="row-sub">{food ? [food.brand, firstServingKcal(food)].filter(Boolean).join(' · ') : 'Remove it from your favorites'}</div>
             </div>
@@ -170,7 +190,7 @@ function SavedMealSheet(props: { id: string }) {
       }
     >
       <TextField label="Name" value={meal.name} onChange={(v) => update((m) => void (m.name = v))} />
-      <div className="stat-grid mo-gap-sm">
+      <div className="stat-grid mo-gap-sm mo-meal-stats">
         <div className="stat">
           <div className="stat-val">{fmt(n.protein)} g</div>
           <div className="stat-lbl">Protein</div>
@@ -191,7 +211,7 @@ function SavedMealSheet(props: { id: string }) {
             key={`${p.food.id}-${i}`}
             title={p.food.name}
             sub={describePortion(p)}
-            right={<span className="num">{fmt(portionNutrients(p).kcal)}</span>}
+            right={<span className="num mo-val">{fmt(portionNutrients(p).kcal)}</span>}
             onClick={() =>
               openActions(p.food.name, [
                 {
