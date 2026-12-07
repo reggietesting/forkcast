@@ -1,0 +1,1507 @@
+{
+  "id": "chick-fil-a",
+  "name": "Chick-fil-A",
+  "colors": [
+    "#E51636",
+    "#FFFFFF"
+  ],
+  "sources": [
+    {
+      "url": "https://www.chick-fil-a.com/nutrition-allergens",
+      "official": true,
+      "fetched": "2026-12-07"
+    }
+  ],
+  "categories": [
+    "Breakfast",
+    "Entrées",
+    "Salads",
+    "Sides",
+    "Drinks",
+    "Treats",
+    "Sauces"
+  ],
+  "items": [
+    {
+      "id": "chicken-biscuit",
+      "name": "Chick-fil-A Chicken Biscuit",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 153,
+          "n": {
+            "kcal": 460,
+            "fat": 23,
+            "satFat": 8,
+            "carbs": 45,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 19,
+            "sodium": 1510,
+            "cholesterol": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "spicy-chicken-biscuit",
+      "name": "Spicy Chicken Biscuit",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 153,
+          "n": {
+            "kcal": 450,
+            "fat": 22,
+            "satFat": 8,
+            "carbs": 44,
+            "fiber": 3,
+            "sugar": 5,
+            "protein": 19,
+            "sodium": 1570,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "chick-n-minis",
+      "name": "Chick-fil-A Chick-n-Minis",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "4 ct",
+          "grams": 127,
+          "n": {
+            "kcal": 360,
+            "fat": 13,
+            "satFat": 4,
+            "carbs": 41,
+            "fiber": 2,
+            "sugar": 8,
+            "protein": 20,
+            "sodium": 1060,
+            "cholesterol": 60
+          }
+        },
+        {
+          "label": "10 ct",
+          "grams": 318,
+          "n": {
+            "kcal": 910,
+            "fat": 34,
+            "satFat": 10,
+            "carbs": 103,
+            "fiber": 6,
+            "sugar": 19,
+            "protein": 49,
+            "sodium": 2640,
+            "cholesterol": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "egg-white-grill",
+      "name": "Egg White Grill",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 172,
+          "n": {
+            "kcal": 300,
+            "fat": 8,
+            "satFat": 4,
+            "carbs": 29,
+            "fiber": 1,
+            "sugar": 2,
+            "protein": 27,
+            "sodium": 990,
+            "cholesterol": 65
+          }
+        }
+      ]
+    },
+    {
+      "id": "sausage-egg-cheese-biscuit",
+      "name": "Sausage, Egg & Cheese Biscuit",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 192,
+          "n": {
+            "kcal": 620,
+            "fat": 42,
+            "satFat": 18,
+            "carbs": 38,
+            "fiber": 2,
+            "sugar": 4,
+            "protein": 22,
+            "sodium": 1510,
+            "cholesterol": 205
+          }
+        }
+      ]
+    },
+    {
+      "id": "hash-browns",
+      "name": "Hash Browns",
+      "category": "Breakfast",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Small",
+          "grams": 77,
+          "n": {
+            "kcal": 270,
+            "fat": 18,
+            "satFat": 2.5,
+            "carbs": 23,
+            "fiber": 3,
+            "sugar": 0,
+            "protein": 3,
+            "sodium": 440,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "grams": 121,
+          "n": {
+            "kcal": 420,
+            "fat": 29,
+            "satFat": 4,
+            "carbs": 35,
+            "fiber": 4,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 700,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-sandwich",
+      "name": "Chick-fil-A Chicken Sandwich",
+      "category": "Entrées",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 183,
+          "n": {
+            "kcal": 420,
+            "fat": 16,
+            "satFat": 3.5,
+            "carbs": 41,
+            "fiber": 1,
+            "sugar": 6,
+            "protein": 29,
+            "sodium": 1470,
+            "cholesterol": 70
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add American Cheese",
+          "n": {
+            "kcal": 50,
+            "fat": 4.5,
+            "satFat": 2.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 3,
+            "sodium": 230,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Pepper Jack Cheese",
+          "n": {
+            "kcal": 80,
+            "fat": 6,
+            "satFat": 4,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 140,
+            "cholesterol": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "deluxe-sandwich",
+      "name": "Chick-fil-A Deluxe Sandwich",
+      "category": "Entrées",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 247,
+          "n": {
+            "kcal": 490,
+            "fat": 21,
+            "satFat": 6,
+            "carbs": 43,
+            "fiber": 1,
+            "sugar": 7,
+            "protein": 32,
+            "sodium": 1710,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "spicy-chicken-sandwich",
+      "name": "Spicy Chicken Sandwich",
+      "category": "Entrées",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 188,
+          "n": {
+            "kcal": 450,
+            "fat": 18,
+            "satFat": 4,
+            "carbs": 44,
+            "fiber": 1,
+            "sugar": 6,
+            "protein": 28,
+            "sodium": 1740,
+            "cholesterol": 65
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add American Cheese",
+          "n": {
+            "kcal": 50,
+            "fat": 4.5,
+            "satFat": 2.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 3,
+            "sodium": 230,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Pepper Jack Cheese",
+          "n": {
+            "kcal": 80,
+            "fat": 6,
+            "satFat": 4,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 140,
+            "cholesterol": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "spicy-deluxe-sandwich",
+      "name": "Spicy Deluxe Sandwich",
+      "category": "Entrées",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 259,
+          "n": {
+            "kcal": 540,
+            "fat": 24,
+            "satFat": 8,
+            "carbs": 46,
+            "fiber": 2,
+            "sugar": 7,
+            "protein": 34,
+            "sodium": 1890,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "grilled-chicken-sandwich",
+      "name": "Grilled Chicken Sandwich",
+      "category": "Entrées",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 206,
+          "n": {
+            "kcal": 390,
+            "fat": 11,
+            "satFat": 2.5,
+            "carbs": 45,
+            "fiber": 3,
+            "sugar": 11,
+            "protein": 28,
+            "sodium": 765,
+            "cholesterol": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "name": "Chick-fil-A Nuggets",
+      "category": "Entrées",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "8 ct",
+          "grams": 113,
+          "n": {
+            "kcal": 250,
+            "fat": 11,
+            "satFat": 2.5,
+            "carbs": 11,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 27,
+            "sodium": 1210,
+            "cholesterol": 85
+          }
+        },
+        {
+          "label": "12 ct",
+          "grams": 170,
+          "n": {
+            "kcal": 380,
+            "fat": 17,
+            "satFat": 3.5,
+            "carbs": 16,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 40,
+            "sodium": 1820,
+            "cholesterol": 125
+          }
+        },
+        {
+          "label": "30 ct",
+          "grams": 425,
+          "n": {
+            "kcal": 950,
+            "fat": 43,
+            "satFat": 9,
+            "carbs": 41,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 100,
+            "sodium": 4550,
+            "cholesterol": 315
+          }
+        }
+      ]
+    },
+    {
+      "id": "grilled-nuggets",
+      "name": "Grilled Nuggets",
+      "category": "Entrées",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "8 ct",
+          "grams": 95,
+          "n": {
+            "kcal": 130,
+            "fat": 3,
+            "satFat": 0.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 25,
+            "sodium": 440,
+            "cholesterol": 85
+          }
+        },
+        {
+          "label": "12 ct",
+          "grams": 142,
+          "n": {
+            "kcal": 200,
+            "fat": 4.5,
+            "satFat": 1,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 38,
+            "sodium": 660,
+            "cholesterol": 130
+          }
+        },
+        {
+          "label": "30 ct",
+          "grams": 369,
+          "n": {
+            "kcal": 510,
+            "fat": 11,
+            "satFat": 3,
+            "carbs": 4,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 98,
+            "sodium": 1710,
+            "cholesterol": 335
+          }
+        }
+      ]
+    },
+    {
+      "id": "chick-n-strips",
+      "name": "Chick-fil-A Chick-n-Strips",
+      "category": "Entrées",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "2 ct",
+          "grams": 91,
+          "n": {
+            "kcal": 200,
+            "fat": 9,
+            "satFat": 2,
+            "carbs": 11,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 19,
+            "sodium": 580,
+            "cholesterol": 50
+          }
+        },
+        {
+          "label": "3 ct",
+          "grams": 136,
+          "n": {
+            "kcal": 310,
+            "fat": 14,
+            "satFat": 2.5,
+            "carbs": 16,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 29,
+            "sodium": 870,
+            "cholesterol": 75
+          }
+        },
+        {
+          "label": "4 ct",
+          "grams": 181,
+          "n": {
+            "kcal": 410,
+            "fat": 19,
+            "satFat": 3.5,
+            "carbs": 22,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 39,
+            "sodium": 1150,
+            "cholesterol": 100
+          }
+        },
+        {
+          "label": "10 ct",
+          "grams": 452,
+          "n": {
+            "kcal": 1020,
+            "fat": 46,
+            "satFat": 9,
+            "carbs": 54,
+            "fiber": 0,
+            "sugar": 6,
+            "protein": 96,
+            "sodium": 2870,
+            "cholesterol": 250
+          }
+        }
+      ]
+    },
+    {
+      "id": "cool-wrap",
+      "name": "Chick-fil-A Cool Wrap",
+      "category": "Entrées",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 231,
+          "n": {
+            "kcal": 660,
+            "fat": 45,
+            "satFat": 9,
+            "carbs": 32,
+            "fiber": 14,
+            "sugar": 5,
+            "protein": 43,
+            "sodium": 1420,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "grilled-chicken-club",
+      "name": "Chick-fil-A Grilled Chicken Club Sandwich",
+      "category": "Entrées",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 237,
+          "n": {
+            "kcal": 520,
+            "fat": 22,
+            "satFat": 8,
+            "carbs": 45,
+            "fiber": 3,
+            "sugar": 12,
+            "protein": 37,
+            "sodium": 1055,
+            "cholesterol": 105
+          }
+        }
+      ]
+    },
+    {
+      "id": "cobb-salad",
+      "name": "Cobb Salad",
+      "category": "Salads",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 411,
+          "n": {
+            "kcal": 830,
+            "fat": 60,
+            "satFat": 13,
+            "carbs": 31,
+            "fiber": 5,
+            "sugar": 8,
+            "protein": 41,
+            "sodium": 2180,
+            "cholesterol": 225
+          }
+        }
+      ]
+    },
+    {
+      "id": "spicy-southwest-salad",
+      "name": "Spicy Southwest Salad",
+      "category": "Salads",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 424,
+          "n": {
+            "kcal": 680,
+            "fat": 49,
+            "satFat": 10,
+            "carbs": 27,
+            "fiber": 7,
+            "sugar": 7,
+            "protein": 33,
+            "sodium": 1570,
+            "cholesterol": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "waffle-fries",
+      "name": "Chick-fil-A Waffle Potato Fries",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Small",
+          "grams": 96,
+          "n": {
+            "kcal": 320,
+            "fat": 19,
+            "satFat": 3,
+            "carbs": 35,
+            "fiber": 4,
+            "sugar": 1,
+            "protein": 4,
+            "sodium": 190,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "grams": 125,
+          "n": {
+            "kcal": 420,
+            "fat": 24,
+            "satFat": 4,
+            "carbs": 45,
+            "fiber": 5,
+            "sugar": 1,
+            "protein": 5,
+            "sodium": 240,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "grams": 179,
+          "n": {
+            "kcal": 600,
+            "fat": 35,
+            "satFat": 5,
+            "carbs": 65,
+            "fiber": 7,
+            "sugar": 1,
+            "protein": 7,
+            "sodium": 340,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "mac-and-cheese",
+      "name": "Mac & Cheese",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Small",
+          "grams": 136,
+          "n": {
+            "kcal": 270,
+            "fat": 17,
+            "satFat": 10,
+            "carbs": 17,
+            "fiber": 2,
+            "sugar": 2,
+            "protein": 12,
+            "sodium": 710,
+            "cholesterol": 40
+          }
+        },
+        {
+          "label": "Medium",
+          "grams": 227,
+          "n": {
+            "kcal": 450,
+            "fat": 29,
+            "satFat": 16,
+            "carbs": 28,
+            "fiber": 3,
+            "sugar": 3,
+            "protein": 20,
+            "sodium": 1190,
+            "cholesterol": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "fruit-cup",
+      "name": "Fruit Cup",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Small",
+          "grams": 107,
+          "n": {
+            "kcal": 60,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 14,
+            "fiber": 2,
+            "sugar": 11,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "grams": 125,
+          "n": {
+            "kcal": 70,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 16,
+            "fiber": 2,
+            "sugar": 12,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "grams": 215,
+          "n": {
+            "kcal": 120,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 28,
+            "fiber": 4,
+            "sugar": 21,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-noodle-soup",
+      "name": "Chicken Noodle Soup",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Cup",
+          "grams": 252,
+          "n": {
+            "kcal": 190,
+            "fat": 4.5,
+            "satFat": 1,
+            "carbs": 27,
+            "fiber": 2,
+            "sugar": 2,
+            "protein": 11,
+            "sodium": 1290,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Bowl",
+          "grams": 476,
+          "n": {
+            "kcal": 320,
+            "fat": 8,
+            "satFat": 2,
+            "carbs": 42,
+            "fiber": 3,
+            "sugar": 3,
+            "protein": 20,
+            "sodium": 2280,
+            "cholesterol": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "kale-crunch-side",
+      "name": "Kale Crunch Side",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 112,
+          "n": {
+            "kcal": 170,
+            "fat": 12,
+            "satFat": 1.5,
+            "carbs": 13,
+            "fiber": 4,
+            "sugar": 8,
+            "protein": 4,
+            "sodium": 250,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-tea",
+      "name": "Freshly-Brewed Sweetened Iced Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 90,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 22,
+            "fiber": 0,
+            "sugar": 22,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 120,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 31,
+            "fiber": 0,
+            "sugar": 30,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 44,
+            "fiber": 0,
+            "sugar": 44,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "unsweet-tea",
+      "name": "Freshly-Brewed Unsweetened Iced Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "lemonade",
+      "name": "Chick-fil-A Lemonade",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 190,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 49,
+            "fiber": 0,
+            "sugar": 45,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 66,
+            "fiber": 0,
+            "sugar": 60,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 380,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 98,
+            "fiber": 1,
+            "sugar": 90,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "diet-lemonade",
+      "name": "Chick-fil-A Diet Lemonade",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 40,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 12,
+            "fiber": 0,
+            "sugar": 8,
+            "protein": 0,
+            "sodium": 10,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 60,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0,
+            "sugar": 11,
+            "protein": 0,
+            "sodium": 10,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 80,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 23,
+            "fiber": 0,
+            "sugar": 17,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "coca-cola",
+      "name": "Coca-Cola",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 130,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 35,
+            "fiber": 0,
+            "sugar": 35,
+            "protein": 0,
+            "sodium": 35,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 46,
+            "fiber": 0,
+            "sugar": 46,
+            "protein": 0,
+            "sodium": 45,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 250,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 68,
+            "fiber": 0,
+            "sugar": 68,
+            "protein": 0,
+            "sodium": 65,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "dr-pepper",
+      "name": "Dr Pepper",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 130,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 34,
+            "fiber": 0,
+            "sugar": 34,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 44,
+            "fiber": 0,
+            "sugar": 44,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 250,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 64,
+            "fiber": 0,
+            "sugar": 64,
+            "protein": 0,
+            "sodium": 75,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iced-coffee",
+      "name": "Iced Coffee",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 110,
+            "fat": 4,
+            "satFat": 3,
+            "carbs": 11,
+            "fiber": 0,
+            "sugar": 10,
+            "protein": 7,
+            "sodium": 115,
+            "cholesterol": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "vanilla-milkshake",
+      "name": "Vanilla Milkshake",
+      "category": "Treats",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 409,
+          "n": {
+            "kcal": 580,
+            "fat": 23,
+            "satFat": 15,
+            "carbs": 82,
+            "fiber": 1,
+            "sugar": 80,
+            "protein": 13,
+            "sodium": 390,
+            "cholesterol": 90
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-milkshake",
+      "name": "Chocolate Milkshake",
+      "category": "Treats",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 409,
+          "n": {
+            "kcal": 600,
+            "fat": 22,
+            "satFat": 14,
+            "carbs": 93,
+            "fiber": 1,
+            "sugar": 90,
+            "protein": 12,
+            "sodium": 350,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "strawberry-milkshake",
+      "name": "Strawberry Milkshake",
+      "category": "Treats",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 409,
+          "n": {
+            "kcal": 560,
+            "fat": 18,
+            "satFat": 11,
+            "carbs": 92,
+            "fiber": 1,
+            "sugar": 86,
+            "protein": 10,
+            "sodium": 370,
+            "cholesterol": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "cookies-and-cream-milkshake",
+      "name": "Cookies & Cream Milkshake",
+      "category": "Treats",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 409,
+          "n": {
+            "kcal": 630,
+            "fat": 25,
+            "satFat": 15,
+            "carbs": 91,
+            "fiber": 1,
+            "sugar": 84,
+            "protein": 13,
+            "sodium": 430,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "frosted-lemonade",
+      "name": "Frosted Lemonade",
+      "category": "Treats",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 383,
+          "n": {
+            "kcal": 350,
+            "fat": 7,
+            "satFat": 4.5,
+            "carbs": 67,
+            "fiber": 0,
+            "sugar": 65,
+            "protein": 7,
+            "sodium": 135,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "icedream-cone",
+      "name": "Chick-fil-A Icedream Cone",
+      "category": "Treats",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 135,
+          "n": {
+            "kcal": 180,
+            "fat": 4,
+            "satFat": 2.5,
+            "carbs": 32,
+            "fiber": 0,
+            "sugar": 25,
+            "protein": 4,
+            "sodium": 90,
+            "cholesterol": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-chunk-cookie",
+      "name": "Chocolate Chunk Cookie",
+      "category": "Treats",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 78,
+          "n": {
+            "kcal": 370,
+            "fat": 17,
+            "satFat": 9,
+            "carbs": 49,
+            "fiber": 3,
+            "sugar": 26,
+            "protein": 5,
+            "sodium": 230,
+            "cholesterol": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-fudge-brownie",
+      "name": "Chocolate Fudge Brownie",
+      "category": "Treats",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 85,
+          "n": {
+            "kcal": 370,
+            "fat": 21,
+            "satFat": 8,
+            "carbs": 47,
+            "fiber": 2,
+            "sugar": 35,
+            "protein": 4,
+            "sodium": 140,
+            "cholesterol": 65
+          }
+        }
+      ]
+    },
+    {
+      "id": "chick-fil-a-sauce",
+      "name": "Chick-fil-A Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 28,
+          "n": {
+            "kcal": 140,
+            "fat": 13,
+            "satFat": 2,
+            "carbs": 6,
+            "fiber": 0,
+            "sugar": 6,
+            "protein": 0,
+            "sodium": 170,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "polynesian-sauce",
+      "name": "Polynesian Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 28,
+          "n": {
+            "kcal": 110,
+            "fat": 6,
+            "satFat": 1,
+            "carbs": 14,
+            "fiber": 0,
+            "sugar": 13,
+            "protein": 0,
+            "sodium": 210,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "honey-mustard-sauce",
+      "name": "Honey Mustard Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 28,
+          "n": {
+            "kcal": 50,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 11,
+            "fiber": 0,
+            "sugar": 10,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "barbeque-sauce",
+      "name": "Barbeque Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 28,
+          "n": {
+            "kcal": 45,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 11,
+            "fiber": 0,
+            "sugar": 9,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "garden-herb-ranch-sauce",
+      "name": "Garden Herb Ranch Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 21,
+          "n": {
+            "kcal": 100,
+            "fat": 11,
+            "satFat": 2,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 170,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "zesty-buffalo-sauce",
+      "name": "Zesty Buffalo Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 21,
+          "n": {
+            "kcal": 25,
+            "fat": 2.5,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 570,
+            "cholesterol": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-spicy-sriracha-sauce",
+      "name": "Sweet & Spicy Sriracha Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 28,
+          "n": {
+            "kcal": 45,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 11,
+            "fiber": 0,
+            "sugar": 10,
+            "protein": 0,
+            "sodium": 380,
+            "cholesterol": 0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1350 @@
+{
+  "id": "starbucks",
+  "name": "Starbucks",
+  "colors": [
+    "#00704A",
+    "#1E3932"
+  ],
+  "sources": [
+    {
+      "url": "https://www.starbucks.com/menu",
+      "official": true,
+      "fetched": "2026-12-07"
+    }
+  ],
+  "categories": [
+    "Hot Coffee & Espresso",
+    "Cold Coffee & Espresso",
+    "Frappuccino & Refreshers",
+    "Breakfast",
+    "Bakery"
+  ],
+  "items": [
+    {
+      "id": "pike-place-roast",
+      "name": "Medium Roast - Pike Place Roast",
+      "category": "Hot Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1
+          }
+        },
+        {
+          "label": "Venti 20 fl oz",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "caffe-americano",
+      "name": "Caffè Americano",
+      "category": "Hot Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1,
+            "caffeine": 150
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1,
+            "caffeine": 225
+          }
+        },
+        {
+          "label": "Venti 20 fl oz",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 15,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1,
+            "caffeine": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "caffe-latte",
+      "name": "Caffè Latte",
+      "category": "Hot Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 150,
+            "fat": 6,
+            "satFat": 3.5,
+            "cholesterol": 25,
+            "sodium": 135,
+            "carbs": 15,
+            "fiber": 0,
+            "sugar": 14,
+            "protein": 10,
+            "caffeine": 75
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 190,
+            "fat": 7,
+            "satFat": 4.5,
+            "cholesterol": 30,
+            "sodium": 170,
+            "carbs": 19,
+            "fiber": 0,
+            "sugar": 18,
+            "protein": 13,
+            "caffeine": 150
+          }
+        },
+        {
+          "label": "Venti 20 fl oz",
+          "n": {
+            "kcal": 250,
+            "fat": 9,
+            "satFat": 6,
+            "cholesterol": 40,
+            "sodium": 220,
+            "carbs": 24,
+            "fiber": 0,
+            "sugar": 23,
+            "protein": 16,
+            "caffeine": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "cappuccino",
+      "name": "Cappuccino",
+      "category": "Hot Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 100,
+            "fat": 4,
+            "satFat": 2.5,
+            "cholesterol": 15,
+            "sodium": 90,
+            "carbs": 10,
+            "fiber": 0,
+            "sugar": 9,
+            "protein": 7,
+            "caffeine": 75
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 140,
+            "fat": 5,
+            "satFat": 3,
+            "cholesterol": 20,
+            "sodium": 120,
+            "carbs": 14,
+            "fiber": 0,
+            "sugar": 12,
+            "protein": 9,
+            "caffeine": 150
+          }
+        },
+        {
+          "label": "Venti 20 fl oz",
+          "n": {
+            "kcal": 200,
+            "fat": 8,
+            "satFat": 5,
+            "cholesterol": 30,
+            "sodium": 180,
+            "carbs": 20,
+            "fiber": 0,
+            "sugar": 19,
+            "protein": 13,
+            "caffeine": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "flat-white",
+      "name": "Flat White",
+      "category": "Hot Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 170,
+            "fat": 9,
+            "satFat": 5,
+            "cholesterol": 25,
+            "sodium": 115,
+            "carbs": 14,
+            "fiber": 0,
+            "sugar": 13,
+            "protein": 9,
+            "caffeine": 130
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 220,
+            "fat": 11,
+            "satFat": 7,
+            "cholesterol": 35,
+            "sodium": 150,
+            "carbs": 18,
+            "fiber": 0,
+            "sugar": 17,
+            "protein": 12,
+            "caffeine": 195
+          }
+        },
+        {
+          "label": "Venti 20 fl oz",
+          "n": {
+            "kcal": 290,
+            "fat": 15,
+            "satFat": 9,
+            "cholesterol": 45,
+            "sodium": 200,
+            "carbs": 24,
+            "fiber": 0,
+            "sugar": 22,
+            "protein": 15,
+            "caffeine": 195
+          }
+        }
+      ]
+    },
+    {
+      "id": "caramel-macchiato",
+      "name": "Caramel Macchiato",
+      "category": "Hot Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 190,
+            "fat": 6,
+            "satFat": 3.5,
+            "cholesterol": 20,
+            "sodium": 120,
+            "carbs": 26,
+            "fiber": 0,
+            "sugar": 25,
+            "protein": 8,
+            "caffeine": 75
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 250,
+            "fat": 7,
+            "satFat": 4.5,
+            "cholesterol": 25,
+            "sodium": 150,
+            "carbs": 35,
+            "fiber": 0,
+            "sugar": 33,
+            "protein": 10,
+            "caffeine": 150
+          }
+        },
+        {
+          "label": "Venti 20 fl oz",
+          "n": {
+            "kcal": 310,
+            "fat": 9,
+            "satFat": 6,
+            "cholesterol": 35,
+            "sodium": 190,
+            "carbs": 44,
+            "fiber": 0,
+            "sugar": 42,
+            "protein": 13,
+            "caffeine": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "caffe-mocha",
+      "name": "Caffè Mocha",
+      "category": "Hot Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 290,
+            "fat": 13,
+            "satFat": 8,
+            "cholesterol": 40,
+            "sodium": 120,
+            "carbs": 33,
+            "fiber": 3,
+            "sugar": 27,
+            "protein": 11,
+            "caffeine": 95
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 370,
+            "fat": 15,
+            "satFat": 10,
+            "cholesterol": 45,
+            "sodium": 150,
+            "carbs": 43,
+            "fiber": 4,
+            "sugar": 35,
+            "protein": 14,
+            "caffeine": 175
+          }
+        },
+        {
+          "label": "Venti 20 fl oz",
+          "n": {
+            "kcal": 450,
+            "fat": 18,
+            "satFat": 11,
+            "cholesterol": 55,
+            "sodium": 190,
+            "carbs": 54,
+            "fiber": 5,
+            "sugar": 45,
+            "protein": 18,
+            "caffeine": 185
+          }
+        }
+      ]
+    },
+    {
+      "id": "white-chocolate-mocha",
+      "name": "White Chocolate Mocha",
+      "category": "Hot Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 290,
+            "fat": 13,
+            "satFat": 9,
+            "cholesterol": 35,
+            "sodium": 160,
+            "carbs": 35,
+            "fiber": 0,
+            "sugar": 34,
+            "protein": 10,
+            "caffeine": 75
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 390,
+            "fat": 17,
+            "satFat": 11,
+            "cholesterol": 50,
+            "sodium": 220,
+            "carbs": 47,
+            "fiber": 0,
+            "sugar": 46,
+            "protein": 13,
+            "caffeine": 150
+          }
+        },
+        {
+          "label": "Venti 20 fl oz",
+          "n": {
+            "kcal": 480,
+            "fat": 20,
+            "satFat": 13,
+            "cholesterol": 55,
+            "sodium": 280,
+            "carbs": 59,
+            "fiber": 0,
+            "sugar": 58,
+            "protein": 17,
+            "caffeine": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "chai-latte",
+      "name": "Chai Latte",
+      "category": "Hot Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 130,
+            "fat": 3,
+            "satFat": 2,
+            "cholesterol": 10,
+            "sodium": 75,
+            "carbs": 21,
+            "fiber": 0,
+            "sugar": 20,
+            "protein": 5,
+            "caffeine": 35
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 200,
+            "fat": 4.5,
+            "satFat": 2.5,
+            "cholesterol": 15,
+            "sodium": 110,
+            "carbs": 33,
+            "fiber": 0,
+            "sugar": 31,
+            "protein": 7,
+            "caffeine": 55
+          }
+        },
+        {
+          "label": "Venti 20 fl oz",
+          "n": {
+            "kcal": 270,
+            "fat": 6,
+            "satFat": 4,
+            "cholesterol": 25,
+            "sodium": 160,
+            "carbs": 44,
+            "fiber": 0,
+            "sugar": 42,
+            "protein": 10,
+            "caffeine": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "iced-coffee",
+      "name": "Iced Coffee",
+      "category": "Cold Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "caffeine": 135
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "caffeine": 185
+          }
+        },
+        {
+          "label": "Venti 24 fl oz",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 15,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "caffeine": 265
+          }
+        }
+      ]
+    },
+    {
+      "id": "cold-brew",
+      "name": "Cold Brew",
+      "category": "Cold Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "caffeine": 155
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 15,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "caffeine": 205
+          }
+        },
+        {
+          "label": "Venti 24 fl oz",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 20,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "caffeine": 310
+          }
+        }
+      ]
+    },
+    {
+      "id": "vanilla-sweet-cream-cold-brew",
+      "name": "Vanilla Sweet Cream Cold Brew",
+      "category": "Cold Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 90,
+            "fat": 5,
+            "satFat": 3.5,
+            "cholesterol": 15,
+            "sodium": 20,
+            "carbs": 9,
+            "fiber": 0,
+            "sugar": 9,
+            "protein": 1,
+            "caffeine": 145
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 110,
+            "fat": 5,
+            "satFat": 3.5,
+            "cholesterol": 15,
+            "sodium": 20,
+            "carbs": 14,
+            "fiber": 0,
+            "sugar": 14,
+            "protein": 1,
+            "caffeine": 185
+          }
+        },
+        {
+          "label": "Venti 24 fl oz",
+          "n": {
+            "kcal": 200,
+            "fat": 11,
+            "satFat": 7,
+            "cholesterol": 35,
+            "sodium": 35,
+            "carbs": 23,
+            "fiber": 0,
+            "sugar": 23,
+            "protein": 2,
+            "caffeine": 275
+          }
+        }
+      ]
+    },
+    {
+      "id": "iced-caffe-latte",
+      "name": "Iced Caffè Latte",
+      "category": "Cold Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 100,
+            "fat": 3.5,
+            "satFat": 2,
+            "cholesterol": 15,
+            "sodium": 90,
+            "carbs": 10,
+            "fiber": 0,
+            "sugar": 9,
+            "protein": 6,
+            "caffeine": 75
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 130,
+            "fat": 4.5,
+            "satFat": 2.5,
+            "cholesterol": 20,
+            "sodium": 115,
+            "carbs": 13,
+            "fiber": 0,
+            "sugar": 11,
+            "protein": 8,
+            "caffeine": 150
+          }
+        },
+        {
+          "label": "Venti 24 fl oz",
+          "n": {
+            "kcal": 180,
+            "fat": 6,
+            "satFat": 3,
+            "cholesterol": 25,
+            "sodium": 160,
+            "carbs": 18,
+            "fiber": 0,
+            "sugar": 15,
+            "protein": 12,
+            "caffeine": 225
+          }
+        }
+      ]
+    },
+    {
+      "id": "iced-caramel-macchiato",
+      "name": "Iced Caramel Macchiato",
+      "category": "Cold Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 180,
+            "fat": 5,
+            "satFat": 3.5,
+            "cholesterol": 20,
+            "sodium": 110,
+            "carbs": 26,
+            "fiber": 0,
+            "sugar": 24,
+            "protein": 7,
+            "caffeine": 75
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 250,
+            "fat": 7,
+            "satFat": 4.5,
+            "cholesterol": 25,
+            "sodium": 150,
+            "carbs": 37,
+            "fiber": 0,
+            "sugar": 34,
+            "protein": 10,
+            "caffeine": 150
+          }
+        },
+        {
+          "label": "Venti 24 fl oz",
+          "n": {
+            "kcal": 350,
+            "fat": 9,
+            "satFat": 6,
+            "cholesterol": 35,
+            "sodium": 200,
+            "carbs": 53,
+            "fiber": 0,
+            "sugar": 49,
+            "protein": 13,
+            "caffeine": 225
+          }
+        }
+      ]
+    },
+    {
+      "id": "iced-brown-sugar-oatmilk-shaken-espresso",
+      "name": "Iced Brown Sugar Oatmilk Shaken Espresso",
+      "category": "Cold Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 100,
+            "fat": 3.5,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 90,
+            "carbs": 18,
+            "fiber": 1,
+            "sugar": 8,
+            "protein": 1,
+            "caffeine": 170
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 150,
+            "fat": 4.5,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 150,
+            "carbs": 27,
+            "fiber": 2,
+            "sugar": 15,
+            "protein": 2,
+            "caffeine": 255
+          }
+        },
+        {
+          "label": "Venti 24 fl oz",
+          "n": {
+            "kcal": 220,
+            "fat": 6,
+            "satFat": 0.5,
+            "cholesterol": 0,
+            "sodium": 210,
+            "carbs": 39,
+            "fiber": 2,
+            "sugar": 22,
+            "protein": 3,
+            "caffeine": 340
+          }
+        }
+      ]
+    },
+    {
+      "id": "caramel-frappuccino",
+      "name": "Caramel Frappuccino Blended Beverage",
+      "category": "Frappuccino & Refreshers",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 260,
+            "fat": 11,
+            "satFat": 7,
+            "cholesterol": 35,
+            "sodium": 160,
+            "carbs": 38,
+            "fiber": 0,
+            "sugar": 37,
+            "protein": 3,
+            "caffeine": 60
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 380,
+            "fat": 16,
+            "satFat": 10,
+            "cholesterol": 50,
+            "sodium": 230,
+            "carbs": 55,
+            "fiber": 0,
+            "sugar": 54,
+            "protein": 4,
+            "caffeine": 90
+          }
+        },
+        {
+          "label": "Venti 24 fl oz",
+          "n": {
+            "kcal": 470,
+            "fat": 17,
+            "satFat": 11,
+            "cholesterol": 55,
+            "sodium": 310,
+            "carbs": 73,
+            "fiber": 0,
+            "sugar": 72,
+            "protein": 6,
+            "caffeine": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "mocha-frappuccino",
+      "name": "Mocha Frappuccino Blended Beverage",
+      "category": "Frappuccino & Refreshers",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 250,
+            "fat": 10,
+            "satFat": 6,
+            "cholesterol": 30,
+            "sodium": 160,
+            "carbs": 36,
+            "fiber": 1,
+            "sugar": 35,
+            "protein": 4,
+            "caffeine": 70
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 370,
+            "fat": 15,
+            "satFat": 10,
+            "cholesterol": 45,
+            "sodium": 220,
+            "carbs": 54,
+            "fiber": 1,
+            "sugar": 51,
+            "protein": 5,
+            "caffeine": 100
+          }
+        },
+        {
+          "label": "Venti 24 fl oz",
+          "n": {
+            "kcal": 470,
+            "fat": 17,
+            "satFat": 11,
+            "cholesterol": 50,
+            "sodium": 300,
+            "carbs": 71,
+            "fiber": 2,
+            "sugar": 67,
+            "protein": 7,
+            "caffeine": 130
+          }
+        }
+      ]
+    },
+    {
+      "id": "strawberry-acai-refresher",
+      "name": "Strawberry Açaí Refresher",
+      "category": "Frappuccino & Refreshers",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 70,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 25,
+            "carbs": 18,
+            "fiber": 1,
+            "sugar": 16,
+            "protein": 0,
+            "caffeine": 25
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 90,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 40,
+            "carbs": 23,
+            "fiber": 1,
+            "sugar": 21,
+            "protein": 0,
+            "caffeine": 50
+          }
+        },
+        {
+          "label": "Venti 24 fl oz",
+          "n": {
+            "kcal": 130,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 55,
+            "carbs": 33,
+            "fiber": 1,
+            "sugar": 30,
+            "protein": 0,
+            "caffeine": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "pink-drink",
+      "name": "Pink Drink",
+      "category": "Frappuccino & Refreshers",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Tall 12 fl oz",
+          "n": {
+            "kcal": 110,
+            "fat": 2,
+            "satFat": 2,
+            "cholesterol": 0,
+            "sodium": 60,
+            "carbs": 22,
+            "fiber": 1,
+            "sugar": 19,
+            "protein": 0,
+            "caffeine": 25
+          }
+        },
+        {
+          "label": "Grande 16 fl oz",
+          "n": {
+            "kcal": 140,
+            "fat": 2.5,
+            "satFat": 2.5,
+            "cholesterol": 0,
+            "sodium": 85,
+            "carbs": 28,
+            "fiber": 1,
+            "sugar": 25,
+            "protein": 0,
+            "caffeine": 50
+          }
+        },
+        {
+          "label": "Venti 24 fl oz",
+          "n": {
+            "kcal": 200,
+            "fat": 4,
+            "satFat": 3.5,
+            "cholesterol": 0,
+            "sodium": 130,
+            "carbs": 40,
+            "fiber": 1,
+            "sugar": 36,
+            "protein": 1,
+            "caffeine": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "double-smoked-bacon-cheddar-egg-sandwich",
+      "name": "Double-Smoked Bacon, Cheddar & Egg Sandwich",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 148,
+          "n": {
+            "kcal": 500,
+            "fat": 27,
+            "satFat": 13,
+            "cholesterol": 225,
+            "sodium": 960,
+            "carbs": 43,
+            "fiber": 2,
+            "sugar": 8,
+            "protein": 21
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-gouda-egg-sandwich",
+      "name": "Bacon, Gouda & Egg Sandwich",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 120,
+          "n": {
+            "kcal": 360,
+            "fat": 18,
+            "satFat": 6,
+            "cholesterol": 155,
+            "sodium": 710,
+            "carbs": 35,
+            "fiber": 1,
+            "sugar": 2,
+            "protein": 18
+          }
+        }
+      ]
+    },
+    {
+      "id": "sausage-cheddar-egg-sandwich",
+      "name": "Sausage, Cheddar & Egg Sandwich",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 157,
+          "n": {
+            "kcal": 480,
+            "fat": 29,
+            "satFat": 10,
+            "cholesterol": 165,
+            "sodium": 890,
+            "carbs": 34,
+            "fiber": 1,
+            "sugar": 2,
+            "protein": 18
+          }
+        }
+      ]
+    },
+    {
+      "id": "turkey-bacon-cheddar-egg-white-sandwich",
+      "name": "Turkey Bacon, Cheddar & Egg White Sandwich",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 142,
+          "n": {
+            "kcal": 260,
+            "fat": 9,
+            "satFat": 3.5,
+            "cholesterol": 25,
+            "sodium": 600,
+            "carbs": 30,
+            "fiber": 2,
+            "sugar": 2,
+            "protein": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "spinach-feta-egg-white-wrap",
+      "name": "Spinach, Feta & Egg White Wrap",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 159,
+          "n": {
+            "kcal": 290,
+            "fat": 8,
+            "satFat": 3.5,
+            "cholesterol": 20,
+            "sodium": 840,
+            "carbs": 34,
+            "fiber": 3,
+            "sugar": 5,
+            "protein": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-gruyere-egg-bites",
+      "name": "Bacon & Gruyère Egg Bites",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 130,
+          "n": {
+            "kcal": 300,
+            "fat": 20,
+            "satFat": 12,
+            "cholesterol": 215,
+            "sodium": 680,
+            "carbs": 9,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "egg-white-roasted-red-pepper-egg-bites",
+      "name": "Egg White & Roasted Red Pepper Egg Bites",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 130,
+          "n": {
+            "kcal": 170,
+            "fat": 8,
+            "satFat": 5,
+            "cholesterol": 25,
+            "sodium": 470,
+            "carbs": 11,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "butter-croissant",
+      "name": "Butter Croissant",
+      "category": "Bakery",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 62,
+          "n": {
+            "kcal": 250,
+            "fat": 14,
+            "satFat": 8,
+            "cholesterol": 45,
+            "sodium": 300,
+            "carbs": 26,
+            "fiber": 1,
+            "sugar": 4,
+            "protein": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-croissant",
+      "name": "Chocolate Croissant",
+      "category": "Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 80,
+          "n": {
+            "kcal": 300,
+            "fat": 18,
+            "satFat": 10,
+            "cholesterol": 50,
+            "sodium": 300,
+            "carbs": 34,
+            "fiber": 2,
+            "sugar": 11,
+            "protein": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheese-danish",
+      "name": "Cheese Danish",
+      "category": "Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 80,
+          "n": {
+            "kcal": 290,
+            "fat": 14,
+            "satFat": 9,
+            "cholesterol": 45,
+            "sodium": 400,
+            "carbs": 33,
+            "fiber": 1,
+            "sugar": 11,
+            "protein": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "plain-bagel",
+      "name": "Plain Bagel",
+      "category": "Bakery",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 100,
+          "n": {
+            "kcal": 250,
+            "fat": 1,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 540,
+            "carbs": 51,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "banana-walnut-pecan-loaf",
+      "name": "Banana, Walnut & Pecan Loaf",
+      "category": "Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 113,
+          "n": {
+            "kcal": 380,
+            "fat": 20,
+            "satFat": 3,
+            "cholesterol": 50,
+            "sodium": 300,
+            "carbs": 46,
+            "fiber": 2,
+            "sugar": 26,
+            "protein": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "iced-lemon-loaf",
+      "name": "Iced Lemon Loaf",
+      "category": "Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 115,
+          "n": {
+            "kcal": 410,
+            "fat": 17,
+            "satFat": 8,
+            "cholesterol": 90,
+            "sodium": 270,
+            "carbs": 59,
+            "fiber": 1,
+            "sugar": 36,
+            "protein": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "blueberry-streusel-muffin",
+      "name": "Blueberry Streusel Muffin",
+      "category": "Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 105,
+          "n": {
+            "kcal": 370,
+            "fat": 18,
+            "satFat": 4,
+            "cholesterol": 50,
+            "sodium": 330,
+            "carbs": 47,
+            "fiber": 1,
+            "sugar": 27,
+            "protein": 5
+          }
+        }
+      ]
+    }
+  ]
+}

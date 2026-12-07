@@ -1,0 +1,1695 @@
+{
+  "id": "dairy-queen",
+  "name": "Dairy Queen",
+  "colors": [
+    "#EE3124",
+    "#007DC5"
+  ],
+  "sources": [
+    {
+      "url": "https://www.dairyqueen.com/en-us/nutrition/treats/",
+      "official": true,
+      "fetched": "2026-12-07",
+      "sourceDate": "2026-09-03"
+    },
+    {
+      "url": "https://www.dairyqueen.com/en-us/nutrition/food-treats/",
+      "official": true,
+      "fetched": "2026-12-07",
+      "sourceDate": "2024-08-26"
+    }
+  ],
+  "categories": [
+    "Burgers",
+    "Chicken & Hot Dogs",
+    "Sides",
+    "Blizzards",
+    "Cones & Sundaes",
+    "Shakes & Drinks",
+    "Sauces"
+  ],
+  "items": [
+    {
+      "id": "original-cheeseburger",
+      "name": "Original Cheeseburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Single",
+          "n": {
+            "kcal": 370,
+            "fat": 18,
+            "satFat": 8,
+            "carbs": 37,
+            "fiber": 1,
+            "sugar": 8,
+            "protein": 17,
+            "sodium": 1120,
+            "cholesterol": 50
+          }
+        },
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 570,
+            "fat": 34,
+            "satFat": 15,
+            "carbs": 38,
+            "fiber": 1,
+            "sugar": 8,
+            "protein": 29,
+            "sodium": 1530,
+            "cholesterol": 100
+          }
+        },
+        {
+          "label": "Triple",
+          "n": {
+            "kcal": 760,
+            "fat": 50,
+            "satFat": 23,
+            "carbs": 39,
+            "fiber": 1,
+            "sugar": 9,
+            "protein": 40,
+            "sodium": 1940,
+            "cholesterol": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "hamburger",
+      "name": "Hamburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Single",
+          "n": {
+            "kcal": 320,
+            "fat": 13,
+            "satFat": 5,
+            "carbs": 36,
+            "fiber": 1,
+            "sugar": 7,
+            "protein": 15,
+            "sodium": 870,
+            "cholesterol": 35
+          }
+        },
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 460,
+            "fat": 25,
+            "satFat": 10,
+            "carbs": 36,
+            "fiber": 1,
+            "sugar": 7,
+            "protein": 24,
+            "sodium": 1030,
+            "cholesterol": 70
+          }
+        },
+        {
+          "label": "Triple",
+          "n": {
+            "kcal": 610,
+            "fat": 37,
+            "satFat": 15,
+            "carbs": 36,
+            "fiber": 1,
+            "sugar": 7,
+            "protein": 33,
+            "sodium": 1190,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "two-cheese-deluxe-burger",
+      "name": "Two Cheese Deluxe Burger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 620,
+            "fat": 39,
+            "satFat": 16,
+            "carbs": 39,
+            "fiber": 2,
+            "sugar": 9,
+            "protein": 29,
+            "sodium": 1510,
+            "cholesterol": 105
+          }
+        },
+        {
+          "label": "Triple",
+          "n": {
+            "kcal": 820,
+            "fat": 55,
+            "satFat": 24,
+            "carbs": 40,
+            "fiber": 2,
+            "sugar": 9,
+            "protein": 41,
+            "sodium": 1930,
+            "cholesterol": 155
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-two-cheese-deluxe-burger",
+      "name": "Bacon Two Cheese Deluxe Burger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 720,
+            "fat": 47,
+            "satFat": 19,
+            "carbs": 39,
+            "fiber": 2,
+            "sugar": 9,
+            "protein": 37,
+            "sodium": 1890,
+            "cholesterol": 130
+          }
+        },
+        {
+          "label": "Triple",
+          "n": {
+            "kcal": 920,
+            "fat": 63,
+            "satFat": 26,
+            "carbs": 40,
+            "fiber": 2,
+            "sugar": 9,
+            "protein": 49,
+            "sodium": 2300,
+            "cholesterol": 180
+          }
+        }
+      ]
+    },
+    {
+      "id": "flamethrower-burger",
+      "name": "FlameThrower Burger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 720,
+            "fat": 49,
+            "satFat": 19,
+            "carbs": 37,
+            "fiber": 2,
+            "sugar": 7,
+            "protein": 34,
+            "sodium": 1430,
+            "cholesterol": 125
+          }
+        },
+        {
+          "label": "Triple",
+          "n": {
+            "kcal": 910,
+            "fat": 65,
+            "satFat": 27,
+            "carbs": 38,
+            "fiber": 2,
+            "sugar": 7,
+            "protein": 46,
+            "sodium": 1820,
+            "cholesterol": 170
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-strip-basket",
+      "name": "Chicken Strip Basket",
+      "category": "Chicken & Hot Dogs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "4 pc",
+          "n": {
+            "kcal": 1020,
+            "fat": 48,
+            "satFat": 8,
+            "carbs": 111,
+            "fiber": 6,
+            "sugar": 3,
+            "protein": 35,
+            "sodium": 2120,
+            "cholesterol": 60
+          }
+        },
+        {
+          "label": "6 pc",
+          "n": {
+            "kcal": 1300,
+            "fat": 61,
+            "satFat": 11,
+            "carbs": 139,
+            "fiber": 8,
+            "sugar": 5,
+            "protein": 48,
+            "sodium": 2750,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-strips",
+      "name": "Chicken Strips",
+      "category": "Chicken & Hot Dogs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "3 pc",
+          "n": {
+            "kcal": 430,
+            "fat": 20,
+            "satFat": 3.5,
+            "carbs": 41,
+            "fiber": 2,
+            "sugar": 2,
+            "protein": 19,
+            "sodium": 950,
+            "cholesterol": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "original-chicken-strip-sandwich",
+      "name": "Original Chicken Strip Sandwich",
+      "category": "Chicken & Hot Dogs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 550,
+            "fat": 26,
+            "satFat": 4.5,
+            "carbs": 62,
+            "fiber": 3,
+            "sugar": 6,
+            "protein": 18,
+            "sodium": 990,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "spicy-chicken-strip-sandwich",
+      "name": "Spicy Chicken Strip Sandwich",
+      "category": "Chicken & Hot Dogs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 530,
+            "fat": 23,
+            "satFat": 4,
+            "carbs": 63,
+            "fiber": 3,
+            "sugar": 8,
+            "protein": 18,
+            "sodium": 1060,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "hot-dog",
+      "name": "Hot Dog",
+      "category": "Chicken & Hot Dogs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 330,
+            "fat": 19,
+            "satFat": 8,
+            "carbs": 25,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 12,
+            "sodium": 820,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "chili-cheese-dog",
+      "name": "Chili Cheese Dog",
+      "category": "Chicken & Hot Dogs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 420,
+            "fat": 26,
+            "satFat": 11,
+            "carbs": 28,
+            "fiber": 1,
+            "sugar": 4,
+            "protein": 18,
+            "sodium": 1070,
+            "cholesterol": 55
+          }
+        }
+      ]
+    },
+    {
+      "id": "fries",
+      "name": "Fries",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 280,
+            "fat": 13,
+            "satFat": 2,
+            "carbs": 36,
+            "fiber": 3,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 590,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 450,
+            "fat": 21,
+            "satFat": 3,
+            "carbs": 59,
+            "fiber": 4,
+            "sugar": 0,
+            "protein": 8,
+            "sodium": 950,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "onion-rings",
+      "name": "Onion Rings",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 290,
+            "fat": 13,
+            "satFat": 2,
+            "carbs": 39,
+            "fiber": 2,
+            "sugar": 3,
+            "protein": 5,
+            "sodium": 680,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 450,
+            "fat": 20,
+            "satFat": 3,
+            "carbs": 60,
+            "fiber": 3,
+            "sugar": 4,
+            "protein": 7,
+            "sodium": 1050,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheese-curds",
+      "name": "Cheese Curds",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 500,
+            "fat": 34,
+            "satFat": 19,
+            "carbs": 26,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 24,
+            "sodium": 990,
+            "cholesterol": 85
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 1000,
+            "fat": 67,
+            "satFat": 38,
+            "carbs": 52,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 49,
+            "sodium": 1960,
+            "cholesterol": 165
+          }
+        }
+      ]
+    },
+    {
+      "id": "oreo-blizzard",
+      "name": "OREO Cookie Blizzard",
+      "category": "Blizzards",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Mini",
+          "n": {
+            "kcal": 330,
+            "fat": 12,
+            "satFat": 6,
+            "carbs": 48,
+            "fiber": 0,
+            "sugar": 39,
+            "protein": 7,
+            "sodium": 150,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 600,
+            "fat": 22,
+            "satFat": 12,
+            "carbs": 89,
+            "fiber": 1,
+            "sugar": 70,
+            "protein": 13,
+            "sodium": 280,
+            "cholesterol": 50
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 820,
+            "fat": 30,
+            "satFat": 16,
+            "carbs": 121,
+            "fiber": 1,
+            "sugar": 94,
+            "protein": 17,
+            "sodium": 390,
+            "cholesterol": 65
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 1050,
+            "fat": 39,
+            "satFat": 20,
+            "carbs": 156,
+            "fiber": 1,
+            "sugar": 121,
+            "protein": 22,
+            "sodium": 500,
+            "cholesterol": 80
+          }
+        }
+      ]
+    },
+    {
+      "id": "reeses-blizzard",
+      "name": "Reese's Peanut Butter Cups Blizzard",
+      "category": "Blizzards",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Mini",
+          "n": {
+            "kcal": 360,
+            "fat": 14,
+            "satFat": 7,
+            "carbs": 50,
+            "fiber": 1,
+            "sugar": 43,
+            "protein": 9,
+            "sodium": 170,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 610,
+            "fat": 24,
+            "satFat": 13,
+            "carbs": 84,
+            "fiber": 1,
+            "sugar": 72,
+            "protein": 16,
+            "sodium": 300,
+            "cholesterol": 50
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 820,
+            "fat": 34,
+            "satFat": 17,
+            "carbs": 113,
+            "fiber": 2,
+            "sugar": 97,
+            "protein": 21,
+            "sodium": 410,
+            "cholesterol": 65
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 1080,
+            "fat": 45,
+            "satFat": 23,
+            "carbs": 148,
+            "fiber": 3,
+            "sugar": 128,
+            "protein": 28,
+            "sodium": 550,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "cookie-dough-blizzard",
+      "name": "Chocolate Chip Cookie Dough Blizzard",
+      "category": "Blizzards",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Mini",
+          "n": {
+            "kcal": 410,
+            "fat": 16,
+            "satFat": 9,
+            "carbs": 60,
+            "fiber": 1,
+            "sugar": 46,
+            "protein": 8,
+            "sodium": 210,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 710,
+            "fat": 27,
+            "satFat": 16,
+            "carbs": 104,
+            "fiber": 1,
+            "sugar": 78,
+            "protein": 13,
+            "sodium": 380,
+            "cholesterol": 45
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 1030,
+            "fat": 40,
+            "satFat": 24,
+            "carbs": 151,
+            "fiber": 2,
+            "sugar": 113,
+            "protein": 18,
+            "sodium": 550,
+            "cholesterol": 60
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 1370,
+            "fat": 54,
+            "satFat": 33,
+            "carbs": 201,
+            "fiber": 3,
+            "sugar": 151,
+            "protein": 23,
+            "sodium": 740,
+            "cholesterol": 80
+          }
+        }
+      ]
+    },
+    {
+      "id": "mms-blizzard",
+      "name": "M&M's Chocolate Candy Blizzard",
+      "category": "Blizzards",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Mini",
+          "n": {
+            "kcal": 370,
+            "fat": 12,
+            "satFat": 8,
+            "carbs": 58,
+            "fiber": 1,
+            "sugar": 50,
+            "protein": 8,
+            "sodium": 125,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 660,
+            "fat": 21,
+            "satFat": 13,
+            "carbs": 103,
+            "fiber": 1,
+            "sugar": 89,
+            "protein": 14,
+            "sodium": 220,
+            "cholesterol": 50
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 880,
+            "fat": 29,
+            "satFat": 18,
+            "carbs": 135,
+            "fiber": 2,
+            "sugar": 117,
+            "protein": 18,
+            "sodium": 290,
+            "cholesterol": 65
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 1160,
+            "fat": 38,
+            "satFat": 24,
+            "carbs": 183,
+            "fiber": 3,
+            "sugar": 159,
+            "protein": 23,
+            "sodium": 380,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "butterfinger-blizzard",
+      "name": "Butterfinger Blizzard",
+      "category": "Blizzards",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Mini",
+          "n": {
+            "kcal": 350,
+            "fat": 12,
+            "satFat": 7,
+            "carbs": 52,
+            "fiber": 1,
+            "sugar": 41,
+            "protein": 9,
+            "sodium": 150,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 590,
+            "fat": 21,
+            "satFat": 12,
+            "carbs": 87,
+            "fiber": 1,
+            "sugar": 68,
+            "protein": 15,
+            "sodium": 270,
+            "cholesterol": 50
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 800,
+            "fat": 28,
+            "satFat": 17,
+            "carbs": 118,
+            "fiber": 2,
+            "sugar": 91,
+            "protein": 20,
+            "sodium": 360,
+            "cholesterol": 65
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 1060,
+            "fat": 37,
+            "satFat": 22,
+            "carbs": 155,
+            "fiber": 2,
+            "sugar": 119,
+            "protein": 27,
+            "sodium": 480,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "heath-blizzard",
+      "name": "Heath Blizzard",
+      "category": "Blizzards",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Mini",
+          "n": {
+            "kcal": 360,
+            "fat": 14,
+            "satFat": 9,
+            "carbs": 52,
+            "fiber": 0,
+            "sugar": 45,
+            "protein": 8,
+            "sodium": 170,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 640,
+            "fat": 26,
+            "satFat": 16,
+            "carbs": 91,
+            "fiber": 1,
+            "sugar": 79,
+            "protein": 13,
+            "sodium": 310,
+            "cholesterol": 55
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 880,
+            "fat": 37,
+            "satFat": 24,
+            "carbs": 124,
+            "fiber": 1,
+            "sugar": 110,
+            "protein": 17,
+            "sodium": 430,
+            "cholesterol": 70
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 1190,
+            "fat": 49,
+            "satFat": 32,
+            "carbs": 168,
+            "fiber": 2,
+            "sugar": 148,
+            "protein": 23,
+            "sodium": 590,
+            "cholesterol": 90
+          }
+        }
+      ]
+    },
+    {
+      "id": "snickers-blizzard",
+      "name": "Snickers Blizzard",
+      "category": "Blizzards",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Mini",
+          "n": {
+            "kcal": 350,
+            "fat": 12,
+            "satFat": 7,
+            "carbs": 53,
+            "fiber": 0,
+            "sugar": 45,
+            "protein": 8,
+            "sodium": 150,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 610,
+            "fat": 20,
+            "satFat": 11,
+            "carbs": 92,
+            "fiber": 1,
+            "sugar": 78,
+            "protein": 14,
+            "sodium": 260,
+            "cholesterol": 50
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 800,
+            "fat": 28,
+            "satFat": 15,
+            "carbs": 120,
+            "fiber": 1,
+            "sugar": 102,
+            "protein": 19,
+            "sodium": 340,
+            "cholesterol": 65
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 1060,
+            "fat": 36,
+            "satFat": 20,
+            "carbs": 162,
+            "fiber": 2,
+            "sugar": 138,
+            "protein": 24,
+            "sodium": 450,
+            "cholesterol": 80
+          }
+        }
+      ]
+    },
+    {
+      "id": "choco-brownie-extreme-blizzard",
+      "name": "Choco Brownie Extreme Blizzard",
+      "category": "Blizzards",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Mini",
+          "n": {
+            "kcal": 420,
+            "fat": 18,
+            "satFat": 10,
+            "carbs": 58,
+            "fiber": 2,
+            "sugar": 46,
+            "protein": 9,
+            "sodium": 190,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 740,
+            "fat": 33,
+            "satFat": 18,
+            "carbs": 103,
+            "fiber": 4,
+            "sugar": 81,
+            "protein": 15,
+            "sodium": 340,
+            "cholesterol": 50
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 980,
+            "fat": 43,
+            "satFat": 25,
+            "carbs": 137,
+            "fiber": 5,
+            "sugar": 106,
+            "protein": 20,
+            "sodium": 460,
+            "cholesterol": 70
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 1330,
+            "fat": 60,
+            "satFat": 33,
+            "carbs": 184,
+            "fiber": 7,
+            "sugar": 142,
+            "protein": 26,
+            "sodium": 620,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "turtle-pecan-cluster-blizzard",
+      "name": "Turtle Pecan Cluster Blizzard",
+      "category": "Blizzards",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Mini",
+          "n": {
+            "kcal": 430,
+            "fat": 22,
+            "satFat": 14,
+            "carbs": 51,
+            "fiber": 1,
+            "sugar": 42,
+            "protein": 8,
+            "sodium": 160,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 680,
+            "fat": 34,
+            "satFat": 18,
+            "carbs": 84,
+            "fiber": 2,
+            "sugar": 68,
+            "protein": 14,
+            "sodium": 270,
+            "cholesterol": 50
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 1020,
+            "fat": 52,
+            "satFat": 29,
+            "carbs": 123,
+            "fiber": 3,
+            "sugar": 99,
+            "protein": 18,
+            "sodium": 390,
+            "cholesterol": 65
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 1370,
+            "fat": 71,
+            "satFat": 41,
+            "carbs": 165,
+            "fiber": 4,
+            "sugar": 132,
+            "protein": 24,
+            "sodium": 510,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "vanilla-cone",
+      "name": "Vanilla Cone",
+      "category": "Cones & Sundaes",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Kids'",
+          "n": {
+            "kcal": 160,
+            "fat": 4.5,
+            "satFat": 3,
+            "carbs": 25,
+            "fiber": 0,
+            "sugar": 18,
+            "protein": 4,
+            "sodium": 65,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 220,
+            "fat": 7,
+            "satFat": 4.5,
+            "carbs": 34,
+            "fiber": 0,
+            "sugar": 26,
+            "protein": 6,
+            "sodium": 90,
+            "cholesterol": 25
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 320,
+            "fat": 10,
+            "satFat": 6,
+            "carbs": 50,
+            "fiber": 0,
+            "sugar": 36,
+            "protein": 8,
+            "sodium": 130,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 450,
+            "fat": 14,
+            "satFat": 9,
+            "carbs": 71,
+            "fiber": 0,
+            "sugar": 52,
+            "protein": 12,
+            "sodium": 180,
+            "cholesterol": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-cone",
+      "name": "Chocolate Cone",
+      "category": "Cones & Sundaes",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Kids'",
+          "n": {
+            "kcal": 160,
+            "fat": 5,
+            "satFat": 3,
+            "carbs": 25,
+            "fiber": 0,
+            "sugar": 17,
+            "protein": 4,
+            "sodium": 60,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 240,
+            "fat": 7,
+            "satFat": 4.5,
+            "carbs": 36,
+            "fiber": 0,
+            "sugar": 25,
+            "protein": 6,
+            "sodium": 90,
+            "cholesterol": 25
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 340,
+            "fat": 10,
+            "satFat": 6,
+            "carbs": 52,
+            "fiber": 0,
+            "sugar": 35,
+            "protein": 8,
+            "sodium": 130,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 480,
+            "fat": 15,
+            "satFat": 9,
+            "carbs": 73,
+            "fiber": 0,
+            "sugar": 50,
+            "protein": 12,
+            "sodium": 190,
+            "cholesterol": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-dipped-cone",
+      "name": "Dipped Cone, Chocolate",
+      "category": "Cones & Sundaes",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Kids'",
+          "n": {
+            "kcal": 200,
+            "fat": 9,
+            "satFat": 7,
+            "carbs": 28,
+            "fiber": 0,
+            "sugar": 20,
+            "protein": 4,
+            "sodium": 65,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 320,
+            "fat": 15,
+            "satFat": 12,
+            "carbs": 40,
+            "fiber": 1,
+            "sugar": 30,
+            "protein": 6,
+            "sodium": 95,
+            "cholesterol": 25
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 460,
+            "fat": 22,
+            "satFat": 17,
+            "carbs": 58,
+            "fiber": 1,
+            "sugar": 43,
+            "protein": 9,
+            "sodium": 140,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 640,
+            "fat": 30,
+            "satFat": 23,
+            "carbs": 81,
+            "fiber": 1,
+            "sugar": 60,
+            "protein": 13,
+            "sodium": 200,
+            "cholesterol": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "hot-fudge-sundae",
+      "name": "Hot Fudge Sundae",
+      "category": "Cones & Sundaes",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 300,
+            "fat": 10,
+            "satFat": 8,
+            "carbs": 46,
+            "fiber": 0,
+            "sugar": 36,
+            "protein": 6,
+            "sodium": 125,
+            "cholesterol": 25
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 430,
+            "fat": 15,
+            "satFat": 11,
+            "carbs": 66,
+            "fiber": 1,
+            "sugar": 52,
+            "protein": 9,
+            "sodium": 190,
+            "cholesterol": 35
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 610,
+            "fat": 21,
+            "satFat": 16,
+            "carbs": 93,
+            "fiber": 1,
+            "sugar": 73,
+            "protein": 13,
+            "sodium": 260,
+            "cholesterol": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "peanut-buster-parfait",
+      "name": "Peanut Buster Parfait",
+      "category": "Cones & Sundaes",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 710,
+            "fat": 31,
+            "satFat": 18,
+            "carbs": 95,
+            "fiber": 3,
+            "sugar": 68,
+            "protein": 17,
+            "sodium": 340,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "banana-split",
+      "name": "Banana Split",
+      "category": "Cones & Sundaes",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 520,
+            "fat": 14,
+            "satFat": 9,
+            "carbs": 94,
+            "fiber": 4,
+            "sugar": 74,
+            "protein": 9,
+            "sodium": 150,
+            "cholesterol": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-shake",
+      "name": "Chocolate Shake",
+      "category": "Shakes & Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 530,
+            "fat": 19,
+            "satFat": 14,
+            "carbs": 77,
+            "fiber": 1,
+            "sugar": 67,
+            "protein": 13,
+            "sodium": 220,
+            "cholesterol": 45
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 710,
+            "fat": 23,
+            "satFat": 16,
+            "carbs": 110,
+            "fiber": 1,
+            "sugar": 96,
+            "protein": 16,
+            "sodium": 290,
+            "cholesterol": 60
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 920,
+            "fat": 28,
+            "satFat": 19,
+            "carbs": 147,
+            "fiber": 2,
+            "sugar": 128,
+            "protein": 21,
+            "sodium": 390,
+            "cholesterol": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "vanilla-shake",
+      "name": "Vanilla Shake",
+      "category": "Shakes & Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 520,
+            "fat": 19,
+            "satFat": 14,
+            "carbs": 73,
+            "fiber": 0,
+            "sugar": 65,
+            "protein": 13,
+            "sodium": 200,
+            "cholesterol": 50
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 660,
+            "fat": 23,
+            "satFat": 16,
+            "carbs": 97,
+            "fiber": 0,
+            "sugar": 85,
+            "protein": 16,
+            "sodium": 260,
+            "cholesterol": 60
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 860,
+            "fat": 29,
+            "satFat": 20,
+            "carbs": 127,
+            "fiber": 0,
+            "sugar": 112,
+            "protein": 22,
+            "sodium": 340,
+            "cholesterol": 80
+          }
+        }
+      ]
+    },
+    {
+      "id": "strawberry-shake",
+      "name": "Strawberry Shake",
+      "category": "Shakes & Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 490,
+            "fat": 19,
+            "satFat": 14,
+            "carbs": 68,
+            "fiber": 0,
+            "sugar": 59,
+            "protein": 13,
+            "sodium": 200,
+            "cholesterol": 45
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 630,
+            "fat": 23,
+            "satFat": 16,
+            "carbs": 92,
+            "fiber": 1,
+            "sugar": 80,
+            "protein": 16,
+            "sodium": 260,
+            "cholesterol": 60
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 800,
+            "fat": 27,
+            "satFat": 19,
+            "carbs": 120,
+            "fiber": 1,
+            "sugar": 105,
+            "protein": 21,
+            "sodium": 340,
+            "cholesterol": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "misty-slush",
+      "name": "Misty Slush",
+      "category": "Shakes & Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 200,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 50,
+            "fiber": 0,
+            "sugar": 50,
+            "protein": 0,
+            "sodium": 35,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 65,
+            "fiber": 0,
+            "sugar": 64,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 340,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 86,
+            "fiber": 0,
+            "sugar": 85,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "orange-julius",
+      "name": "Orange Julius",
+      "category": "Shakes & Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 200,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 50,
+            "fiber": 0,
+            "sugar": 48,
+            "protein": 1,
+            "sodium": 35,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 65,
+            "fiber": 0,
+            "sugar": 62,
+            "protein": 1,
+            "sodium": 45,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 400,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 99,
+            "fiber": 0,
+            "sugar": 95,
+            "protein": 2,
+            "sodium": 70,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ranch-dipping-sauce",
+      "name": "House Made Hidden Valley Ranch Dipping Sauce Cup",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 cup",
+          "n": {
+            "kcal": 220,
+            "fat": 22,
+            "satFat": 4,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 1,
+            "sodium": 370,
+            "cholesterol": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "country-gravy",
+      "name": "Country Gravy Dipping Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 cup",
+          "n": {
+            "kcal": 70,
+            "fat": 4.5,
+            "satFat": 1.5,
+            "carbs": 6,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 360,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "honey-mustard-dipping-sauce",
+      "name": "Honey Mustard Dipping Sauce Cup",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 cup",
+          "n": {
+            "kcal": 240,
+            "fat": 20,
+            "satFat": 3,
+            "carbs": 15,
+            "fiber": 0,
+            "sugar": 14,
+            "protein": 1,
+            "sodium": 450,
+            "cholesterol": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "bbq-dipping-sauce",
+      "name": "BBQ Dipping Sauce Cup",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 cup",
+          "n": {
+            "kcal": 90,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 21,
+            "fiber": 1,
+            "sugar": 16,
+            "protein": 1,
+            "sodium": 430,
+            "cholesterol": 0
+          }
+        }
+      ]
+    }
+  ]
+}

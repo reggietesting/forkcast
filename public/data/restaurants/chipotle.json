@@ -1,0 +1,962 @@
+{
+  "id": "chipotle",
+  "name": "Chipotle",
+  "colors": [
+    "#A81612",
+    "#451400"
+  ],
+  "sources": [
+    {
+      "url": "https://www.chipotle.com/content/dam/chipotle/menu/nutrition/US-Nutrition-Facts-Paper-Menu-3-2025.pdf",
+      "official": true,
+      "fetched": "2026-12-07",
+      "sourceDate": "2024-10"
+    }
+  ],
+  "categories": [
+    "Proteins",
+    "Tortillas",
+    "Rice & Beans",
+    "Toppings",
+    "Sides",
+    "Drinks"
+  ],
+  "items": [
+    {
+      "id": "chicken",
+      "name": "Chicken",
+      "category": "Proteins",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Standard (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 180,
+            "fat": 7,
+            "satFat": 3,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 32,
+            "sodium": 310,
+            "cholesterol": 125
+          }
+        }
+      ]
+    },
+    {
+      "id": "steak",
+      "name": "Steak",
+      "category": "Proteins",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Standard (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 150,
+            "fat": 6,
+            "satFat": 2.5,
+            "carbs": 1,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 21,
+            "sodium": 330,
+            "cholesterol": 80
+          }
+        }
+      ]
+    },
+    {
+      "id": "barbacoa",
+      "name": "Barbacoa",
+      "category": "Proteins",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Standard (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 170,
+            "fat": 7,
+            "satFat": 2.5,
+            "carbs": 2,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 24,
+            "sodium": 530,
+            "cholesterol": 65
+          }
+        }
+      ]
+    },
+    {
+      "id": "carnitas",
+      "name": "Carnitas",
+      "category": "Proteins",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Standard (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 210,
+            "fat": 12,
+            "satFat": 7,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 23,
+            "sodium": 450,
+            "cholesterol": 65
+          }
+        }
+      ]
+    },
+    {
+      "id": "sofritas",
+      "name": "Sofritas",
+      "category": "Proteins",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Standard (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 150,
+            "fat": 10,
+            "satFat": 1.5,
+            "carbs": 9,
+            "fiber": 3,
+            "sugar": 5,
+            "protein": 8,
+            "sodium": 560,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "flour-tortilla-burrito",
+      "name": "Flour Tortilla (burrito)",
+      "category": "Tortillas",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 tortilla",
+          "n": {
+            "kcal": 320,
+            "fat": 9,
+            "satFat": 0.5,
+            "carbs": 50,
+            "fiber": 3,
+            "sugar": 0,
+            "protein": 8,
+            "sodium": 600,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "flour-tortilla-taco",
+      "name": "Flour Tortilla (taco)",
+      "category": "Tortillas",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 tortilla",
+          "n": {
+            "kcal": 80,
+            "fat": 2.5,
+            "satFat": 0,
+            "carbs": 13,
+            "fiber": 0.5,
+            "sugar": 0,
+            "protein": 2,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "crispy-corn-tortilla",
+      "name": "Crispy Corn Tortilla",
+      "category": "Tortillas",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 tortilla",
+          "n": {
+            "kcal": 70,
+            "fat": 3,
+            "satFat": 0,
+            "carbs": 10,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "white-rice",
+      "name": "Cilantro-Lime White Rice",
+      "category": "Rice & Beans",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 210,
+            "fat": 4,
+            "satFat": 1,
+            "carbs": 40,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 350,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "brown-rice",
+      "name": "Cilantro-Lime Brown Rice",
+      "category": "Rice & Beans",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 210,
+            "fat": 6,
+            "satFat": 0,
+            "carbs": 36,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 190,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-beans",
+      "name": "Black Beans",
+      "category": "Rice & Beans",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 130,
+            "fat": 1.5,
+            "satFat": 0,
+            "carbs": 22,
+            "fiber": 7,
+            "sugar": 2,
+            "protein": 8,
+            "sodium": 210,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pinto-beans",
+      "name": "Pinto Beans",
+      "category": "Rice & Beans",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 130,
+            "fat": 1.5,
+            "satFat": 0,
+            "carbs": 21,
+            "fiber": 8,
+            "sugar": 1,
+            "protein": 8,
+            "sodium": 210,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "fajita-vegetables",
+      "name": "Fajita Vegetables",
+      "category": "Toppings",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (2 oz)",
+          "grams": 57,
+          "n": {
+            "kcal": 20,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 1,
+            "sugar": 2,
+            "protein": 1,
+            "sodium": 150,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "fresh-tomato-salsa",
+      "name": "Fresh Tomato Salsa",
+      "category": "Toppings",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 25,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 1,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 550,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "roasted-chili-corn-salsa",
+      "name": "Roasted Chili-Corn Salsa",
+      "category": "Toppings",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 80,
+            "fat": 1.5,
+            "satFat": 0,
+            "carbs": 16,
+            "fiber": 3,
+            "sugar": 4,
+            "protein": 3,
+            "sodium": 330,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "tomatillo-green-chili-salsa",
+      "name": "Tomatillo-Green Chili Salsa",
+      "category": "Toppings",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (2 fl oz)",
+          "ml": 59,
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "tomatillo-red-chili-salsa",
+      "name": "Tomatillo-Red Chili Salsa",
+      "category": "Toppings",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (2 fl oz)",
+          "ml": 59,
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 500,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese",
+      "category": "Toppings",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (1 oz)",
+          "grams": 28,
+          "n": {
+            "kcal": 110,
+            "fat": 8,
+            "satFat": 5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 6,
+            "sodium": 190,
+            "cholesterol": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sour-cream",
+      "name": "Sour Cream",
+      "category": "Toppings",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (2 oz)",
+          "grams": 57,
+          "n": {
+            "kcal": 110,
+            "fat": 9,
+            "satFat": 7,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 2,
+            "sodium": 30,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "guacamole",
+      "name": "Guacamole",
+      "category": "Toppings",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Topping or side (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 230,
+            "fat": 22,
+            "satFat": 3.5,
+            "carbs": 8,
+            "fiber": 6,
+            "sugar": 1,
+            "protein": 2,
+            "sodium": 370,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (8 oz)",
+          "grams": 227,
+          "n": {
+            "kcal": 460,
+            "fat": 44,
+            "satFat": 7,
+            "carbs": 16,
+            "fiber": 12,
+            "sugar": 2,
+            "protein": 4,
+            "sodium": 740,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "queso-blanco",
+      "name": "Queso Blanco",
+      "category": "Toppings",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Entree (2 oz)",
+          "grams": 57,
+          "n": {
+            "kcal": 120,
+            "fat": 9,
+            "satFat": 6,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 5,
+            "sodium": 250,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Side (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 240,
+            "fat": 18,
+            "satFat": 12,
+            "carbs": 7,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 10,
+            "sodium": 490,
+            "cholesterol": 60
+          }
+        },
+        {
+          "label": "Large (8 oz)",
+          "grams": 227,
+          "n": {
+            "kcal": 480,
+            "fat": 37,
+            "satFat": 23,
+            "carbs": 14,
+            "fiber": 0.5,
+            "sugar": 5,
+            "protein": 20,
+            "sodium": 980,
+            "cholesterol": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "romaine-lettuce",
+      "name": "Romaine Lettuce",
+      "category": "Toppings",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (1 oz)",
+          "grams": 28,
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "supergreens-salad-mix",
+      "name": "Supergreens Salad Mix",
+      "category": "Toppings",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (3 oz)",
+          "grams": 85,
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 2,
+            "sugar": 1,
+            "protein": 1,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chipotle-honey-vinaigrette",
+      "name": "Chipotle-Honey Vinaigrette",
+      "category": "Toppings",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Standard (2 fl oz)",
+          "ml": 59,
+          "n": {
+            "kcal": 220,
+            "fat": 16,
+            "satFat": 2.5,
+            "carbs": 18,
+            "fiber": 1,
+            "sugar": 12,
+            "protein": 1,
+            "sodium": 850,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "name": "Chips",
+      "category": "Sides",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Regular (4 oz)",
+          "grams": 113,
+          "n": {
+            "kcal": 540,
+            "fat": 25,
+            "satFat": 3.5,
+            "carbs": 73,
+            "fiber": 7,
+            "sugar": 1,
+            "protein": 7,
+            "sodium": 390,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (6 oz)",
+          "grams": 170,
+          "n": {
+            "kcal": 810,
+            "fat": 38,
+            "satFat": 5,
+            "carbs": 110,
+            "fiber": 11,
+            "sugar": 2,
+            "protein": 11,
+            "sodium": 590,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "coca-cola",
+      "name": "Coca-Cola",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular (22 fl oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 70,
+            "fiber": 0,
+            "sugar": 70,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (32 fl oz)",
+          "ml": 946,
+          "n": {
+            "kcal": 380,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 105,
+            "fiber": 0,
+            "sugar": 105,
+            "protein": 0,
+            "sodium": 120,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "diet-coke",
+      "name": "Diet Coke",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular (22 fl oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 75,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (32 fl oz)",
+          "ml": 946,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 115,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "coca-cola-zero",
+      "name": "Coca-Cola Zero",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular (22 fl oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 75,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (32 fl oz)",
+          "ml": 946,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 115,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular (22 fl oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 70,
+            "fiber": 0,
+            "sugar": 70,
+            "protein": 0,
+            "sodium": 120,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (32 fl oz)",
+          "ml": 946,
+          "n": {
+            "kcal": 380,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 105,
+            "fiber": 0,
+            "sugar": 105,
+            "protein": 0,
+            "sodium": 180,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-iced-tea",
+      "name": "Chipotle Sweet Iced Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular (22 fl oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 150,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 45,
+            "fiber": 0,
+            "sugar": 45,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (32 fl oz)",
+          "ml": 946,
+          "n": {
+            "kcal": 220,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 65,
+            "fiber": 0,
+            "sugar": 65,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iced-tea",
+      "name": "Chipotle Iced Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular (22 fl oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (32 fl oz)",
+          "ml": 946,
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "tractor-lemonade",
+      "name": "Tractor Lemonade",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular (22 fl oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 43,
+            "fiber": 0,
+            "sugar": 37,
+            "protein": 0,
+            "sodium": 10,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (32 fl oz)",
+          "ml": 946,
+          "n": {
+            "kcal": 250,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 62,
+            "fiber": 0,
+            "sugar": 53,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "minute-maid-lemonade",
+      "name": "Minute Maid Lemonade",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular (22 fl oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 280,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 75,
+            "fiber": 0,
+            "sugar": 75,
+            "protein": 0,
+            "sodium": 95,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (32 fl oz)",
+          "ml": 946,
+          "n": {
+            "kcal": 400,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 110,
+            "fiber": 0,
+            "sugar": 110,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        }
+      ]
+    }
+  ]
+}

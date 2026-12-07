@@ -1,0 +1,1174 @@
+{
+  "id": "panda-express",
+  "name": "Panda Express",
+  "colors": [
+    "#D02030",
+    "#000000"
+  ],
+  "sources": [
+    {
+      "url": "https://www.pandaexpress.com/nutritioninformation",
+      "official": true,
+      "fetched": "2026-12-07"
+    }
+  ],
+  "categories": [
+    "Entrees",
+    "Sides",
+    "Appetizers",
+    "Sauces",
+    "Drinks"
+  ],
+  "items": [
+    {
+      "id": "chow-mein",
+      "name": "Chow Mein",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Side (12 oz)",
+          "grams": 340,
+          "n": {
+            "kcal": 520,
+            "fat": 12,
+            "satFat": 2,
+            "carbs": 89,
+            "fiber": 5,
+            "sugar": 11,
+            "protein": 14,
+            "sodium": 1040,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "fried-rice",
+      "name": "Fried Rice",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Side (12 oz)",
+          "grams": 340,
+          "n": {
+            "kcal": 610,
+            "fat": 13,
+            "satFat": 3,
+            "carbs": 109,
+            "fiber": 3,
+            "sugar": 2,
+            "protein": 15,
+            "sodium": 810,
+            "cholesterol": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "white-steamed-rice",
+      "name": "White Steamed Rice",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Side (12 oz)",
+          "grams": 340,
+          "n": {
+            "kcal": 570,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 129,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 11,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chow-fun",
+      "name": "Chow Fun",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Side (12 oz)",
+          "grams": 340,
+          "n": {
+            "kcal": 580,
+            "fat": 13,
+            "satFat": 1,
+            "carbs": 103,
+            "fiber": 1,
+            "sugar": 8,
+            "protein": 13,
+            "sodium": 1570,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "super-greens",
+      "name": "Super Greens",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Side (10 oz)",
+          "grams": 283,
+          "n": {
+            "kcal": 180,
+            "fat": 9,
+            "satFat": 2,
+            "carbs": 17,
+            "fiber": 8,
+            "sugar": 8,
+            "protein": 8,
+            "sodium": 660,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Entree (3.5 oz)",
+          "grams": 99,
+          "n": {
+            "kcal": 45,
+            "fat": 2,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 3,
+            "sugar": 2,
+            "protein": 3,
+            "sodium": 130,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "orange-chicken",
+      "name": "The Original Orange Chicken",
+      "category": "Entrees",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Entree (6.2 oz)",
+          "grams": 176,
+          "n": {
+            "kcal": 560,
+            "fat": 25,
+            "satFat": 5,
+            "carbs": 63,
+            "fiber": 1,
+            "sugar": 24,
+            "protein": 19,
+            "sodium": 1000,
+            "cholesterol": 65
+          }
+        }
+      ]
+    },
+    {
+      "id": "beijing-beef",
+      "name": "Beijing Beef",
+      "category": "Entrees",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Entree (5.6 oz)",
+          "grams": 159,
+          "n": {
+            "kcal": 480,
+            "fat": 27,
+            "satFat": 5,
+            "carbs": 46,
+            "fiber": 2,
+            "sugar": 21,
+            "protein": 14,
+            "sodium": 600,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "broccoli-beef",
+      "name": "Broccoli Beef",
+      "category": "Entrees",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Entree (6.3 oz)",
+          "grams": 179,
+          "n": {
+            "kcal": 190,
+            "fat": 7,
+            "satFat": 2,
+            "carbs": 14,
+            "fiber": 2,
+            "sugar": 7,
+            "protein": 17,
+            "sodium": 600,
+            "cholesterol": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-pepper-chicken",
+      "name": "Black Pepper Chicken",
+      "category": "Entrees",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Entree (6.3 oz)",
+          "grams": 179,
+          "n": {
+            "kcal": 200,
+            "fat": 12,
+            "satFat": 2,
+            "carbs": 9,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 15,
+            "sodium": 1070,
+            "cholesterol": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "kung-pao-chicken",
+      "name": "Kung Pao Chicken",
+      "category": "Entrees",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Entree (6.7 oz)",
+          "grams": 190,
+          "n": {
+            "kcal": 270,
+            "fat": 14,
+            "satFat": 3,
+            "carbs": 16,
+            "fiber": 2,
+            "sugar": 7,
+            "protein": 20,
+            "sodium": 1300,
+            "cholesterol": 55
+          }
+        }
+      ]
+    },
+    {
+      "id": "grilled-teriyaki-chicken",
+      "name": "Grilled Teriyaki Chicken",
+      "category": "Entrees",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Entree (6.1 oz)",
+          "grams": 173,
+          "n": {
+            "kcal": 280,
+            "fat": 9,
+            "satFat": 3,
+            "carbs": 13,
+            "fiber": 0,
+            "sugar": 9,
+            "protein": 38,
+            "sodium": 610,
+            "cholesterol": 180
+          }
+        }
+      ]
+    },
+    {
+      "id": "mushroom-chicken",
+      "name": "Mushroom Chicken",
+      "category": "Entrees",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Entree (5.7 oz)",
+          "grams": 162,
+          "n": {
+            "kcal": 180,
+            "fat": 9,
+            "satFat": 2,
+            "carbs": 12,
+            "fiber": 1,
+            "sugar": 5,
+            "protein": 13,
+            "sodium": 820,
+            "cholesterol": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "honey-sesame-chicken-breast",
+      "name": "Honey Sesame Chicken Breast",
+      "category": "Entrees",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Entree (6.2 oz)",
+          "grams": 176,
+          "n": {
+            "kcal": 420,
+            "fat": 20,
+            "satFat": 5,
+            "carbs": 44,
+            "fiber": 2,
+            "sugar": 19,
+            "protein": 16,
+            "sodium": 540,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "string-bean-chicken-breast",
+      "name": "String Bean Chicken Breast",
+      "category": "Entrees",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Entree (5.6 oz)",
+          "grams": 159,
+          "n": {
+            "kcal": 210,
+            "fat": 10,
+            "satFat": 2,
+            "carbs": 15,
+            "fiber": 3,
+            "sugar": 7,
+            "protein": 15,
+            "sodium": 600,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweetfire-chicken-breast",
+      "name": "SweetFire Chicken Breast",
+      "category": "Entrees",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Entree (5.8 oz)",
+          "grams": 164,
+          "n": {
+            "kcal": 360,
+            "fat": 15,
+            "satFat": 3,
+            "carbs": 40,
+            "fiber": 2,
+            "sugar": 19,
+            "protein": 15,
+            "sodium": 370,
+            "cholesterol": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-pepper-sirloin-steak",
+      "name": "Black Pepper Sirloin Steak",
+      "category": "Entrees",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Entree (5.9 oz)",
+          "grams": 167,
+          "n": {
+            "kcal": 200,
+            "fat": 8,
+            "satFat": 2,
+            "carbs": 15,
+            "fiber": 1,
+            "sugar": 8,
+            "protein": 17,
+            "sodium": 560,
+            "cholesterol": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "honey-walnut-shrimp",
+      "name": "Honey Walnut Shrimp",
+      "category": "Entrees",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Entree (4.4 oz)",
+          "grams": 125,
+          "n": {
+            "kcal": 340,
+            "fat": 20,
+            "satFat": 3,
+            "carbs": 28,
+            "fiber": 1,
+            "sugar": 6,
+            "protein": 13,
+            "sodium": 790,
+            "cholesterol": 90
+          }
+        }
+      ]
+    },
+    {
+      "id": "eggplant-tofu",
+      "name": "Eggplant Tofu",
+      "category": "Entrees",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Entree (6.1 oz)",
+          "grams": 173,
+          "n": {
+            "kcal": 310,
+            "fat": 21,
+            "satFat": 4,
+            "carbs": 23,
+            "fiber": 4,
+            "sugar": 15,
+            "protein": 8,
+            "sodium": 350,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-egg-roll",
+      "name": "Chicken Egg Roll",
+      "category": "Appetizers",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "1 roll",
+          "grams": 78,
+          "n": {
+            "kcal": 200,
+            "fat": 10,
+            "satFat": 2,
+            "carbs": 20,
+            "fiber": 2,
+            "sugar": 2,
+            "protein": 6,
+            "sodium": 340,
+            "cholesterol": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-potstickers",
+      "name": "Chicken Potstickers",
+      "category": "Appetizers",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "3 pieces",
+          "grams": 94,
+          "n": {
+            "kcal": 160,
+            "fat": 6,
+            "satFat": 1.5,
+            "carbs": 20,
+            "fiber": 1,
+            "sugar": 2,
+            "protein": 6,
+            "sodium": 250,
+            "cholesterol": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "cream-cheese-rangoon",
+      "name": "Cream Cheese Rangoon",
+      "category": "Appetizers",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "3 pieces",
+          "grams": 68,
+          "n": {
+            "kcal": 190,
+            "fat": 8,
+            "satFat": 5,
+            "carbs": 24,
+            "fiber": 2,
+            "sugar": 1,
+            "protein": 5,
+            "sodium": 180,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "vegetable-spring-roll",
+      "name": "Vegetable Spring Roll",
+      "category": "Appetizers",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "2 rolls",
+          "grams": 99,
+          "n": {
+            "kcal": 240,
+            "fat": 14,
+            "satFat": 2,
+            "carbs": 24,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 560,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "hot-sour-soup",
+      "name": "Hot & Sour Soup",
+      "category": "Appetizers",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Cup",
+          "grams": 346,
+          "n": {
+            "kcal": 140,
+            "fat": 4,
+            "satFat": 1,
+            "carbs": 16,
+            "fiber": 1,
+            "sugar": 4,
+            "protein": 9,
+            "sodium": 1000,
+            "cholesterol": 65
+          }
+        },
+        {
+          "label": "Bowl",
+          "grams": 493,
+          "n": {
+            "kcal": 170,
+            "fat": 6,
+            "satFat": 1,
+            "carbs": 20,
+            "fiber": 1,
+            "sugar": 6,
+            "protein": 10,
+            "sodium": 1260,
+            "cholesterol": 90
+          }
+        }
+      ]
+    },
+    {
+      "id": "teriyaki-sauce",
+      "name": "Teriyaki Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 portion",
+          "grams": 51,
+          "n": {
+            "kcal": 70,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 16,
+            "fiber": 0,
+            "sugar": 14,
+            "protein": 0,
+            "sodium": 380,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-sour-sauce",
+      "name": "Sweet & Sour Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 portion",
+          "grams": 51,
+          "n": {
+            "kcal": 70,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 21,
+            "fiber": 0,
+            "sugar": 20,
+            "protein": 0,
+            "sodium": 120,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chili-sauce",
+      "name": "Chili Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 packet",
+          "grams": 7,
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 130,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "soy-sauce",
+      "name": "Soy Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 packet",
+          "grams": 6,
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 380,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "fortune-cookie",
+      "name": "Fortune Cookie",
+      "category": "Sauces",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 cookie",
+          "grams": 5,
+          "n": {
+            "kcal": 20,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "coca-cola",
+      "name": "Coca-Cola",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "12 fl oz",
+          "ml": 355,
+          "n": {
+            "kcal": 140,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 39,
+            "fiber": 1,
+            "sugar": 39,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "22 fl oz",
+          "ml": 651,
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 71,
+            "fiber": 1,
+            "sugar": 71,
+            "protein": 0,
+            "sodium": 75,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 360,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 97,
+            "fiber": 1,
+            "sugar": 97,
+            "protein": 0,
+            "sodium": 100,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "42 fl oz",
+          "ml": 1242,
+          "n": {
+            "kcal": 500,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 136,
+            "fiber": 1,
+            "sugar": 136,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "diet-coke",
+      "name": "Diet Coke",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "12 fl oz",
+          "ml": 355,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 115,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "22 fl oz",
+          "ml": 651,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 210,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 290,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "42 fl oz",
+          "ml": 1242,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 410,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "coca-cola-zero-sugar",
+      "name": "Coca-Cola Zero Sugar",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "12 fl oz",
+          "ml": 355,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "22 fl oz",
+          "ml": 651,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 75,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 100,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "42 fl oz",
+          "ml": 1242,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 115,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "12 fl oz",
+          "ml": 355,
+          "n": {
+            "kcal": 140,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 36,
+            "fiber": 1,
+            "sugar": 36,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "22 fl oz",
+          "ml": 651,
+          "n": {
+            "kcal": 250,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 67,
+            "fiber": 1,
+            "sugar": 67,
+            "protein": 0,
+            "sodium": 125,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 340,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 91,
+            "fiber": 1,
+            "sugar": 91,
+            "protein": 0,
+            "sodium": 170,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "42 fl oz",
+          "ml": 1242,
+          "n": {
+            "kcal": 480,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 128,
+            "fiber": 1,
+            "sugar": 128,
+            "protein": 0,
+            "sodium": 240,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "dr-pepper",
+      "name": "Dr Pepper",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "12 fl oz",
+          "ml": 355,
+          "n": {
+            "kcal": 140,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 39,
+            "fiber": 1,
+            "sugar": 38,
+            "protein": 0,
+            "sodium": 45,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "22 fl oz",
+          "ml": 651,
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 72,
+            "fiber": 1,
+            "sugar": 70,
+            "protein": 0,
+            "sodium": 80,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 360,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 98,
+            "fiber": 1,
+            "sugar": 98,
+            "protein": 0,
+            "sodium": 110,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "42 fl oz",
+          "ml": 1242,
+          "n": {
+            "kcal": 500,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 137,
+            "fiber": 1,
+            "sugar": 137,
+            "protein": 0,
+            "sodium": 150,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "minute-maid-lemonade",
+      "name": "Minute Maid Lemonade",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "12 fl oz",
+          "ml": 355,
+          "n": {
+            "kcal": 130,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 34,
+            "fiber": 1,
+            "sugar": 34,
+            "protein": 0,
+            "sodium": 100,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "22 fl oz",
+          "ml": 651,
+          "n": {
+            "kcal": 240,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 63,
+            "fiber": 1,
+            "sugar": 63,
+            "protein": 0,
+            "sodium": 180,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 330,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 86,
+            "fiber": 1,
+            "sugar": 86,
+            "protein": 0,
+            "sodium": 250,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "42 fl oz",
+          "ml": 1242,
+          "n": {
+            "kcal": 460,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 121,
+            "fiber": 1,
+            "sugar": 120,
+            "protein": 0,
+            "sodium": 340,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-tea",
+      "name": "Sweet Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "12 fl oz",
+          "ml": 355,
+          "n": {
+            "kcal": 150,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 39,
+            "fiber": 0,
+            "sugar": 38,
+            "protein": 0,
+            "sodium": 10,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "22 fl oz",
+          "ml": 651,
+          "n": {
+            "kcal": 280,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 71,
+            "fiber": 0,
+            "sugar": 69,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 410,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 103,
+            "fiber": 0,
+            "sugar": 101,
+            "protein": 0,
+            "sodium": 25,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "42 fl oz",
+          "ml": 1242,
+          "n": {
+            "kcal": 510,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 129,
+            "fiber": 0,
+            "sugar": 126,
+            "protein": 0,
+            "sodium": 30,
+            "cholesterol": 0
+          }
+        }
+      ]
+    }
+  ]
+}

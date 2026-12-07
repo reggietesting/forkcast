@@ -1,0 +1,1502 @@
+{
+  "id": "panera",
+  "name": "Panera Bread",
+  "colors": [
+    "#4B7A3A",
+    "#F2E6C9"
+  ],
+  "sources": [
+    {
+      "url": "https://www.panerabread.com/content/dam/panerabread/documents/c10-26-nutrition-guide.pdf",
+      "official": true,
+      "fetched": "2026-12-07",
+      "sourceDate": "2026-11-04"
+    }
+  ],
+  "categories": [
+    "Breakfast",
+    "Bagels & Pastries",
+    "Sandwiches",
+    "Salads",
+    "Soups & Mac",
+    "Sides",
+    "Sweets",
+    "Drinks"
+  ],
+  "items": [
+    {
+      "id": "bacon-egg-cheese-ciabatta",
+      "name": "Bacon, Egg & Cheese on Artisan Ciabatta",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 sandwich",
+          "n": {
+            "kcal": 470,
+            "fat": 20,
+            "satFat": 9,
+            "carbs": 51,
+            "fiber": 2,
+            "sugar": 2,
+            "protein": 23,
+            "sodium": 830,
+            "cholesterol": 295
+          }
+        }
+      ]
+    },
+    {
+      "id": "sausage-egg-cheese-ciabatta",
+      "name": "Sausage, Egg & Cheese on Artisan Ciabatta",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 sandwich",
+          "n": {
+            "kcal": 610,
+            "fat": 33,
+            "satFat": 14,
+            "carbs": 51,
+            "fiber": 2,
+            "sugar": 2,
+            "protein": 28,
+            "sodium": 1080,
+            "cholesterol": 320
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-egg-cheese-croissant",
+      "name": "Bacon, Egg & Cheese on Croissant",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 sandwich",
+          "n": {
+            "kcal": 480,
+            "fat": 29,
+            "satFat": 16,
+            "carbs": 33,
+            "fiber": 2,
+            "sugar": 7,
+            "protein": 22,
+            "sodium": 730,
+            "cholesterol": 325
+          }
+        }
+      ]
+    },
+    {
+      "id": "steak-wake-ciabatta",
+      "name": "Steak & Wake on Ciabatta",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 sandwich",
+          "n": {
+            "kcal": 520,
+            "fat": 20,
+            "satFat": 9,
+            "carbs": 53,
+            "fiber": 2,
+            "sugar": 2,
+            "protein": 32,
+            "sodium": 1000,
+            "cholesterol": 325
+          }
+        }
+      ]
+    },
+    {
+      "id": "souffle-four-cheese",
+      "name": "Four Cheese Souffle",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 souffle",
+          "n": {
+            "kcal": 470,
+            "fat": 30,
+            "satFat": 16,
+            "carbs": 36,
+            "fiber": 1,
+            "sugar": 8,
+            "protein": 14,
+            "sodium": 830,
+            "cholesterol": 185
+          }
+        }
+      ]
+    },
+    {
+      "id": "plain-bagel",
+      "name": "Plain Bagel",
+      "category": "Bagels & Pastries",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 bagel",
+          "n": {
+            "kcal": 280,
+            "fat": 1,
+            "satFat": 0,
+            "carbs": 59,
+            "fiber": 3,
+            "sugar": 8,
+            "protein": 7,
+            "sodium": 590,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "asiago-cheese-bagel",
+      "name": "Asiago Cheese Bagel",
+      "category": "Bagels & Pastries",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 bagel",
+          "n": {
+            "kcal": 350,
+            "fat": 9,
+            "satFat": 4,
+            "carbs": 55,
+            "fiber": 3,
+            "sugar": 5,
+            "protein": 14,
+            "sodium": 660,
+            "cholesterol": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-crunch-bagel",
+      "name": "Cinnamon Crunch Bagel",
+      "category": "Bagels & Pastries",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 bagel",
+          "n": {
+            "kcal": 430,
+            "fat": 7,
+            "satFat": 4,
+            "carbs": 78,
+            "fiber": 3,
+            "sugar": 25,
+            "protein": 13,
+            "sodium": 460,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "plain-cream-cheese",
+      "name": "Plain Cream Cheese Spread",
+      "category": "Bagels & Pastries",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1.5 oz container",
+          "n": {
+            "kcal": 110,
+            "fat": 10,
+            "satFat": 6,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 3,
+            "sodium": 150,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-bacon-rancher",
+      "name": "Chicken Bacon Rancher on Black Pepper Focaccia",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 510,
+            "fat": 26,
+            "satFat": 8,
+            "carbs": 44,
+            "fiber": 2,
+            "sugar": 3,
+            "protein": 26,
+            "sodium": 1220,
+            "cholesterol": 85
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 1010,
+            "fat": 51,
+            "satFat": 16,
+            "carbs": 87,
+            "fiber": 3,
+            "sugar": 6,
+            "protein": 52,
+            "sodium": 2440,
+            "cholesterol": 175
+          }
+        }
+      ]
+    },
+    {
+      "id": "toasted-italiano",
+      "name": "Toasted Italiano on Baguette",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 670,
+            "fat": 32,
+            "satFat": 10,
+            "carbs": 65,
+            "fiber": 3,
+            "sugar": 3,
+            "protein": 29,
+            "sodium": 2060,
+            "cholesterol": 80
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 1330,
+            "fat": 64,
+            "satFat": 20,
+            "carbs": 130,
+            "fiber": 5,
+            "sugar": 6,
+            "protein": 58,
+            "sodium": 4110,
+            "cholesterol": 160
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-turkey-bravo",
+      "name": "Bacon Turkey Bravo Sandwich on Tomato Basil",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 430,
+            "fat": 20,
+            "satFat": 7,
+            "carbs": 40,
+            "fiber": 3,
+            "sugar": 7,
+            "protein": 24,
+            "sodium": 1210,
+            "cholesterol": 70
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 860,
+            "fat": 39,
+            "satFat": 13,
+            "carbs": 80,
+            "fiber": 6,
+            "sugar": 14,
+            "protein": 47,
+            "sodium": 2430,
+            "cholesterol": 140
+          }
+        }
+      ]
+    },
+    {
+      "id": "chipotle-chicken-avo-melt",
+      "name": "Chipotle Chicken Avo Melt on Black Pepper Focaccia Round",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 500,
+            "fat": 26,
+            "satFat": 7,
+            "carbs": 45,
+            "fiber": 3,
+            "sugar": 3,
+            "protein": 21,
+            "sodium": 1270,
+            "cholesterol": 80
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 1000,
+            "fat": 52,
+            "satFat": 15,
+            "carbs": 90,
+            "fiber": 7,
+            "sugar": 6,
+            "protein": 43,
+            "sodium": 2550,
+            "cholesterol": 160
+          }
+        }
+      ]
+    },
+    {
+      "id": "ciabatta-cheesesteak",
+      "name": "Ciabatta Cheesesteak on Ciabatta",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 580,
+            "fat": 27,
+            "satFat": 8,
+            "carbs": 58,
+            "fiber": 3,
+            "sugar": 7,
+            "protein": 26,
+            "sodium": 1040,
+            "cholesterol": 70
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 1160,
+            "fat": 54,
+            "satFat": 16,
+            "carbs": 117,
+            "fiber": 5,
+            "sugar": 13,
+            "protein": 52,
+            "sodium": 2090,
+            "cholesterol": 145
+          }
+        }
+      ]
+    },
+    {
+      "id": "toasted-frontega-chicken",
+      "name": "Toasted Frontega Chicken on Black Pepper Focaccia",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 430,
+            "fat": 19,
+            "satFat": 5,
+            "carbs": 43,
+            "fiber": 2,
+            "sugar": 3,
+            "protein": 20,
+            "sodium": 1220,
+            "cholesterol": 70
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 860,
+            "fat": 39,
+            "satFat": 11,
+            "carbs": 87,
+            "fiber": 4,
+            "sugar": 7,
+            "protein": 40,
+            "sodium": 2430,
+            "cholesterol": 145
+          }
+        }
+      ]
+    },
+    {
+      "id": "grilled-chicken-avo-blt",
+      "name": "Grilled Chicken & Avo BLT on Country Rustic Sourdough",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 470,
+            "fat": 27,
+            "satFat": 8,
+            "carbs": 33,
+            "fiber": 3,
+            "sugar": 2,
+            "protein": 24,
+            "sodium": 870,
+            "cholesterol": 90
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 940,
+            "fat": 55,
+            "satFat": 16,
+            "carbs": 66,
+            "fiber": 7,
+            "sugar": 4,
+            "protein": 48,
+            "sodium": 1750,
+            "cholesterol": 185
+          }
+        }
+      ]
+    },
+    {
+      "id": "turkey-cheddar",
+      "name": "Turkey & Cheddar on Country Rustic Sourdough",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 420,
+            "fat": 24,
+            "satFat": 6,
+            "carbs": 31,
+            "fiber": 2,
+            "sugar": 3,
+            "protein": 20,
+            "sodium": 1060,
+            "cholesterol": 60
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 840,
+            "fat": 47,
+            "satFat": 12,
+            "carbs": 63,
+            "fiber": 3,
+            "sugar": 7,
+            "protein": 40,
+            "sodium": 2110,
+            "cholesterol": 125
+          }
+        }
+      ]
+    },
+    {
+      "id": "tuna-salad-sandwich",
+      "name": "Tuna Salad on Country Rustic Sourdough",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 300,
+            "fat": 14,
+            "satFat": 2.5,
+            "carbs": 30,
+            "fiber": 2,
+            "sugar": 2,
+            "protein": 12,
+            "sodium": 600,
+            "cholesterol": 25
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 590,
+            "fat": 29,
+            "satFat": 4.5,
+            "carbs": 60,
+            "fiber": 4,
+            "sugar": 5,
+            "protein": 24,
+            "sodium": 1200,
+            "cholesterol": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "grilled-cheese",
+      "name": "Grilled Cheese on Classic White Loaf",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 400,
+            "fat": 21,
+            "satFat": 13,
+            "carbs": 37,
+            "fiber": 3,
+            "sugar": 8,
+            "protein": 16,
+            "sodium": 1270,
+            "cholesterol": 60
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 810,
+            "fat": 42,
+            "satFat": 26,
+            "carbs": 74,
+            "fiber": 5,
+            "sugar": 16,
+            "protein": 32,
+            "sodium": 2540,
+            "cholesterol": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "caesar-salad-chicken",
+      "name": "Caesar Salad with Chicken",
+      "category": "Salads",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 340,
+            "fat": 23,
+            "satFat": 7,
+            "carbs": 14,
+            "fiber": 2,
+            "sugar": 4,
+            "protein": 18,
+            "sodium": 1310,
+            "cholesterol": 60
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 670,
+            "fat": 47,
+            "satFat": 13,
+            "carbs": 27,
+            "fiber": 4,
+            "sugar": 7,
+            "protein": 35,
+            "sodium": 2620,
+            "cholesterol": 125
+          }
+        }
+      ]
+    },
+    {
+      "id": "fuji-apple-chicken-salad",
+      "name": "Fuji Apple Chicken Salad",
+      "category": "Salads",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 350,
+            "fat": 22,
+            "satFat": 4,
+            "carbs": 24,
+            "fiber": 3,
+            "sugar": 16,
+            "protein": 14,
+            "sodium": 890,
+            "cholesterol": 40
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 710,
+            "fat": 44,
+            "satFat": 8,
+            "carbs": 49,
+            "fiber": 5,
+            "sugar": 32,
+            "protein": 28,
+            "sodium": 1770,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "greek-salad",
+      "name": "Greek Salad",
+      "category": "Salads",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 310,
+            "fat": 30,
+            "satFat": 6,
+            "carbs": 9,
+            "fiber": 2,
+            "sugar": 4,
+            "protein": 4,
+            "sodium": 700,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 630,
+            "fat": 59,
+            "satFat": 12,
+            "carbs": 17,
+            "fiber": 5,
+            "sugar": 7,
+            "protein": 8,
+            "sodium": 1400,
+            "cholesterol": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "asian-sesame-chicken-salad",
+      "name": "Asian Sesame Chicken Salad",
+      "category": "Salads",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 260,
+            "fat": 15,
+            "satFat": 2,
+            "carbs": 17,
+            "fiber": 3,
+            "sugar": 5,
+            "protein": 15,
+            "sodium": 950,
+            "cholesterol": 35
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 530,
+            "fat": 31,
+            "satFat": 4,
+            "carbs": 35,
+            "fiber": 6,
+            "sugar": 9,
+            "protein": 29,
+            "sodium": 1900,
+            "cholesterol": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "green-goddess-cobb-chicken",
+      "name": "Green Goddess Cobb Salad with Chicken",
+      "category": "Salads",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Half",
+          "n": {
+            "kcal": 290,
+            "fat": 17,
+            "satFat": 3.5,
+            "carbs": 15,
+            "fiber": 4,
+            "sugar": 8,
+            "protein": 20,
+            "sodium": 990,
+            "cholesterol": 140
+          }
+        },
+        {
+          "label": "Whole",
+          "n": {
+            "kcal": 580,
+            "fat": 34,
+            "satFat": 7,
+            "carbs": 30,
+            "fiber": 7,
+            "sugar": 15,
+            "protein": 40,
+            "sodium": 1980,
+            "cholesterol": 280
+          }
+        }
+      ]
+    },
+    {
+      "id": "broccoli-cheddar-soup",
+      "name": "Broccoli Cheddar Soup",
+      "category": "Soups & Mac",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Cup",
+          "n": {
+            "kcal": 280,
+            "fat": 20,
+            "satFat": 13,
+            "carbs": 17,
+            "fiber": 1,
+            "sugar": 6,
+            "protein": 8,
+            "sodium": 1010,
+            "cholesterol": 60
+          }
+        },
+        {
+          "label": "Bowl",
+          "n": {
+            "kcal": 420,
+            "fat": 31,
+            "satFat": 19,
+            "carbs": 25,
+            "fiber": 1,
+            "sugar": 9,
+            "protein": 12,
+            "sodium": 1520,
+            "cholesterol": 90
+          }
+        },
+        {
+          "label": "Bread Bowl",
+          "n": {
+            "kcal": 930,
+            "fat": 23,
+            "satFat": 13,
+            "carbs": 152,
+            "fiber": 6,
+            "sugar": 10,
+            "protein": 29,
+            "sodium": 2350,
+            "cholesterol": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "creamy-tomato-soup",
+      "name": "Vegetarian Creamy Tomato Soup with Croissant Croutons",
+      "category": "Soups & Mac",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Cup",
+          "n": {
+            "kcal": 240,
+            "fat": 16,
+            "satFat": 9,
+            "carbs": 21,
+            "fiber": 1,
+            "sugar": 11,
+            "protein": 3,
+            "sodium": 760,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Bowl",
+          "n": {
+            "kcal": 340,
+            "fat": 23,
+            "satFat": 14,
+            "carbs": 30,
+            "fiber": 1,
+            "sugar": 17,
+            "protein": 4,
+            "sodium": 1110,
+            "cholesterol": 40
+          }
+        },
+        {
+          "label": "Bread Bowl",
+          "n": {
+            "kcal": 880,
+            "fat": 18,
+            "satFat": 10,
+            "carbs": 157,
+            "fiber": 6,
+            "sugar": 15,
+            "protein": 24,
+            "sodium": 2100,
+            "cholesterol": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-noodle-soup",
+      "name": "Homestyle Chicken Noodle Soup",
+      "category": "Soups & Mac",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Cup",
+          "n": {
+            "kcal": 120,
+            "fat": 3,
+            "satFat": 1,
+            "carbs": 14,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 10,
+            "sodium": 1050,
+            "cholesterol": 35
+          }
+        },
+        {
+          "label": "Bowl",
+          "n": {
+            "kcal": 180,
+            "fat": 4.5,
+            "satFat": 1.5,
+            "carbs": 21,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 14,
+            "sodium": 1570,
+            "cholesterol": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "french-onion-soup",
+      "name": "Bistro French Onion Soup",
+      "category": "Soups & Mac",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Cup",
+          "n": {
+            "kcal": 200,
+            "fat": 10,
+            "satFat": 5,
+            "carbs": 22,
+            "fiber": 1,
+            "sugar": 11,
+            "protein": 6,
+            "sodium": 1210,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Bowl",
+          "n": {
+            "kcal": 300,
+            "fat": 14,
+            "satFat": 8,
+            "carbs": 33,
+            "fiber": 1,
+            "sugar": 16,
+            "protein": 10,
+            "sodium": 1820,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Bread Bowl",
+          "n": {
+            "kcal": 850,
+            "fat": 12,
+            "satFat": 6,
+            "carbs": 158,
+            "fiber": 5,
+            "sugar": 15,
+            "protein": 27,
+            "sodium": 2550,
+            "cholesterol": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "mac-cheese",
+      "name": "Mac & Cheese",
+      "category": "Soups & Mac",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Cup",
+          "n": {
+            "kcal": 490,
+            "fat": 32,
+            "satFat": 16,
+            "carbs": 34,
+            "fiber": 0,
+            "sugar": 7,
+            "protein": 16,
+            "sodium": 1150,
+            "cholesterol": 85
+          }
+        },
+        {
+          "label": "Bowl",
+          "n": {
+            "kcal": 980,
+            "fat": 64,
+            "satFat": 32,
+            "carbs": 68,
+            "fiber": 0,
+            "sugar": 15,
+            "protein": 32,
+            "sodium": 2300,
+            "cholesterol": 165
+          }
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "1 apple",
+          "n": {
+            "kcal": 80,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 22,
+            "fiber": 5,
+            "sugar": 16,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "baguette-side",
+      "name": "French Baguette (side)",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Side portion",
+          "n": {
+            "kcal": 190,
+            "fat": 0.5,
+            "satFat": 0,
+            "carbs": 41,
+            "fiber": 1,
+            "sugar": 1,
+            "protein": 6,
+            "sodium": 410,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-chipper-cookie",
+      "name": "Chocolate Chipper Cookie",
+      "category": "Sweets",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 cookie",
+          "n": {
+            "kcal": 390,
+            "fat": 18,
+            "satFat": 11,
+            "carbs": 52,
+            "fiber": 1,
+            "sugar": 31,
+            "protein": 4,
+            "sodium": 330,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "kitchen-sink-cookie",
+      "name": "Kitchen Sink Cookie",
+      "category": "Sweets",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 cookie",
+          "n": {
+            "kcal": 810,
+            "fat": 42,
+            "satFat": 26,
+            "carbs": 100,
+            "fiber": 3,
+            "sugar": 56,
+            "protein": 7,
+            "sodium": 840,
+            "cholesterol": 65
+          }
+        }
+      ]
+    },
+    {
+      "id": "brownie",
+      "name": "Brownie",
+      "category": "Sweets",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 brownie",
+          "n": {
+            "kcal": 520,
+            "fat": 24,
+            "satFat": 8,
+            "carbs": 70,
+            "fiber": 4,
+            "sugar": 50,
+            "protein": 7,
+            "sodium": 230,
+            "cholesterol": 115
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-roll",
+      "name": "Cinnamon Roll",
+      "category": "Sweets",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 roll",
+          "n": {
+            "kcal": 580,
+            "fat": 18,
+            "satFat": 10,
+            "carbs": 97,
+            "fiber": 2,
+            "sugar": 62,
+            "protein": 7,
+            "sodium": 420,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "blueberry-muffin",
+      "name": "Blueberry Muffin",
+      "category": "Sweets",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 muffin",
+          "n": {
+            "kcal": 530,
+            "fat": 22,
+            "satFat": 5,
+            "carbs": 75,
+            "fiber": 2,
+            "sugar": 42,
+            "protein": 7,
+            "sodium": 410,
+            "cholesterol": 55
+          }
+        }
+      ]
+    },
+    {
+      "id": "coke",
+      "name": "Coke",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 240,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 67,
+            "fiber": 0,
+            "sugar": 67,
+            "protein": 0,
+            "sodium": 65,
+            "cholesterol": 0,
+            "caffeine": 63
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 370,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 100,
+            "fiber": 0,
+            "sugar": 100,
+            "protein": 0,
+            "sodium": 95,
+            "cholesterol": 0,
+            "caffeine": 94
+          }
+        }
+      ]
+    },
+    {
+      "id": "diet-coke",
+      "name": "Diet Coke",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 80,
+            "cholesterol": 0,
+            "caffeine": 76
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 120,
+            "cholesterol": 0,
+            "caffeine": 114
+          }
+        }
+      ]
+    },
+    {
+      "id": "pepsi",
+      "name": "Pepsi",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 250,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 69,
+            "fiber": 0,
+            "sugar": 69,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0,
+            "caffeine": 63
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 380,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 103,
+            "fiber": 0,
+            "sugar": 103,
+            "protein": 0,
+            "sodium": 80,
+            "cholesterol": 0,
+            "caffeine": 94
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 230,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 61,
+            "fiber": 0,
+            "sugar": 61,
+            "protein": 0,
+            "sodium": 115,
+            "cholesterol": 0,
+            "caffeine": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 340,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 91,
+            "fiber": 0,
+            "sugar": 91,
+            "protein": 0,
+            "sodium": 170,
+            "cholesterol": 0,
+            "caffeine": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-iced-tea",
+      "name": "Sweet Iced Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 45,
+            "fiber": 0,
+            "sugar": 44,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0,
+            "caffeine": 111
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 68,
+            "fiber": 0,
+            "sugar": 65,
+            "protein": 0,
+            "sodium": 25,
+            "cholesterol": 0,
+            "caffeine": 166
+          }
+        }
+      ]
+    },
+    {
+      "id": "unsweetened-iced-tea",
+      "name": "Unsweetened Iced Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 20,
+            "cholesterol": 0,
+            "caffeine": 120
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 25,
+            "cholesterol": 0,
+            "caffeine": 180
+          }
+        }
+      ]
+    },
+    {
+      "id": "agave-lemonade",
+      "name": "Agave Lemonade",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 210,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 52,
+            "fiber": 0,
+            "sugar": 48,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0,
+            "caffeine": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 320,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 78,
+            "fiber": 0,
+            "sugar": 72,
+            "protein": 0,
+            "sodium": 20,
+            "cholesterol": 0,
+            "caffeine": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "light-roast-coffee",
+      "name": "Cafe Blend Light Roast Coffee",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "16 fl oz",
+          "ml": 473,
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 10,
+            "cholesterol": 0,
+            "caffeine": 189
+          }
+        },
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 10,
+            "cholesterol": 0,
+            "caffeine": 237
+          }
+        }
+      ]
+    },
+    {
+      "id": "caffe-latte",
+      "name": "Caffe Latte",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "16 fl oz",
+          "ml": 473,
+          "n": {
+            "kcal": 130,
+            "fat": 5,
+            "satFat": 3,
+            "carbs": 12,
+            "fiber": 0,
+            "sugar": 11,
+            "protein": 8,
+            "sodium": 110,
+            "cholesterol": 20,
+            "caffeine": 126
+          }
+        },
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 160,
+            "fat": 6,
+            "satFat": 4,
+            "carbs": 15,
+            "fiber": 0,
+            "sugar": 14,
+            "protein": 10,
+            "sodium": 135,
+            "cholesterol": 25,
+            "caffeine": 126
+          }
+        }
+      ]
+    }
+  ]
+}

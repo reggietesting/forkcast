@@ -1,0 +1,1440 @@
+{
+  "id": "whataburger",
+  "name": "Whataburger",
+  "colors": [
+    "#FF7500",
+    "#FFFFFF"
+  ],
+  "sources": [
+    {
+      "url": "https://wbimageserver.whataburger.com/Nutrition.pdf",
+      "official": true,
+      "fetched": "2026-12-07",
+      "sourceDate": "2021-03-29"
+    }
+  ],
+  "categories": [
+    "Burgers",
+    "Chicken",
+    "Sides",
+    "Breakfast",
+    "Drinks",
+    "Shakes & Desserts"
+  ],
+  "items": [
+    {
+      "id": "whataburger",
+      "name": "#1 Whataburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 590,
+            "fat": 25,
+            "satFat": 8,
+            "carbs": 62,
+            "fiber": 4,
+            "sugar": 12,
+            "protein": 29,
+            "sodium": 1220,
+            "cholesterol": 45
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Large American Cheese (1 slice)",
+          "n": {
+            "kcal": 90,
+            "fat": 7,
+            "satFat": 4,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 430,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (1 slice)",
+          "n": {
+            "kcal": 25,
+            "fat": 1.5,
+            "satFat": 0.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 2,
+            "sodium": 85,
+            "cholesterol": 5
+          }
+        },
+        {
+          "label": "Add Avocado",
+          "n": {
+            "kcal": 90,
+            "fat": 9,
+            "satFat": 1.5,
+            "carbs": 4,
+            "fiber": 3,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 20,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "double-meat-whataburger",
+      "name": "#2 Double Meat Whataburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 830,
+            "fat": 44,
+            "satFat": 14,
+            "carbs": 62,
+            "fiber": 4,
+            "sugar": 12,
+            "protein": 47,
+            "sodium": 1470,
+            "cholesterol": 85
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Large American Cheese (1 slice)",
+          "n": {
+            "kcal": 90,
+            "fat": 7,
+            "satFat": 4,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 430,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (1 slice)",
+          "n": {
+            "kcal": 25,
+            "fat": 1.5,
+            "satFat": 0.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 2,
+            "sodium": 85,
+            "cholesterol": 5
+          }
+        },
+        {
+          "label": "Add Avocado",
+          "n": {
+            "kcal": 90,
+            "fat": 9,
+            "satFat": 1.5,
+            "carbs": 4,
+            "fiber": 3,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 20,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "triple-meat-whataburger",
+      "name": "#3 Triple Meat Whataburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 1070,
+            "fat": 63,
+            "satFat": 21,
+            "carbs": 62,
+            "fiber": 4,
+            "sugar": 12,
+            "protein": 65,
+            "sodium": 1720,
+            "cholesterol": 130
+          }
+        }
+      ]
+    },
+    {
+      "id": "jalapeno-cheese-whataburger",
+      "name": "#4 Jalapeño & Cheese Whataburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 680,
+            "fat": 32,
+            "satFat": 12,
+            "carbs": 63,
+            "fiber": 4,
+            "sugar": 12,
+            "protein": 34,
+            "sodium": 1800,
+            "cholesterol": 65
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-cheese-whataburger",
+      "name": "#5 Bacon & Cheese Whataburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 750,
+            "fat": 37,
+            "satFat": 13,
+            "carbs": 62,
+            "fiber": 4,
+            "sugar": 12,
+            "protein": 39,
+            "sodium": 1910,
+            "cholesterol": 80
+          }
+        }
+      ]
+    },
+    {
+      "id": "avocado-bacon-burger",
+      "name": "#6 Avocado Bacon Burger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 820,
+            "fat": 52,
+            "satFat": 15,
+            "carbs": 52,
+            "fiber": 4,
+            "sugar": 7,
+            "protein": 37,
+            "sodium": 1600,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "whataburger-jr",
+      "name": "#7 Whataburger Jr.",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 310,
+            "fat": 11,
+            "satFat": 3,
+            "carbs": 37,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 14,
+            "sodium": 750,
+            "cholesterol": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "double-meat-whataburger-jr",
+      "name": "#8 Double Meat Whataburger Jr.",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 420,
+            "fat": 20,
+            "satFat": 6,
+            "carbs": 37,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 23,
+            "sodium": 870,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-cheese-whataburger-jr",
+      "name": "Bacon & Cheese Whataburger Jr.",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 400,
+            "fat": 18,
+            "satFat": 7,
+            "carbs": 37,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 21,
+            "sodium": 1140,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "whataburger-patty-melt",
+      "name": "Whataburger Patty Melt",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 940,
+            "fat": 61,
+            "satFat": 21,
+            "carbs": 45,
+            "fiber": 1,
+            "sugar": 6,
+            "protein": 49,
+            "sodium": 1760,
+            "cholesterol": 125
+          }
+        }
+      ]
+    },
+    {
+      "id": "mushroom-swiss-burger",
+      "name": "Mushroom Swiss Burger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 1110,
+            "fat": 70,
+            "satFat": 23,
+            "carbs": 61,
+            "fiber": 3,
+            "sugar": 11,
+            "protein": 56,
+            "sodium": 1890,
+            "cholesterol": 130
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatachickn-sandwich",
+      "name": "#10 Whatachick'n Sandwich with Whatasauce",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 540,
+            "fat": 22,
+            "satFat": 10,
+            "carbs": 54,
+            "fiber": 3,
+            "sugar": 10,
+            "protein": 32,
+            "sodium": 960,
+            "cholesterol": 80
+          }
+        }
+      ]
+    },
+    {
+      "id": "grilled-chicken-sandwich",
+      "name": "#11 Grilled Chicken Sandwich with Whatasauce",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 430,
+            "fat": 14,
+            "satFat": 3.5,
+            "carbs": 44,
+            "fiber": 4,
+            "sugar": 10,
+            "protein": 32,
+            "sodium": 1030,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "spicy-chicken-sandwich",
+      "name": "#12 Spicy Chicken Sandwich",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 550,
+            "fat": 26,
+            "satFat": 5,
+            "carbs": 50,
+            "fiber": 4,
+            "sugar": 9,
+            "protein": 31,
+            "sodium": 1490,
+            "cholesterol": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatachickn-strips",
+      "name": "#13 Whatachick'n Strips",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "3 strips",
+          "n": {
+            "kcal": 460,
+            "fat": 27,
+            "satFat": 4,
+            "carbs": 30,
+            "fiber": 1,
+            "sugar": 1,
+            "protein": 24,
+            "sodium": 1020,
+            "cholesterol": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "whatachickn-bites",
+      "name": "Whatachick'n Bites",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6 pc",
+          "n": {
+            "kcal": 390,
+            "fat": 19,
+            "satFat": 2.5,
+            "carbs": 25,
+            "fiber": 2,
+            "sugar": 1,
+            "protein": 30,
+            "sodium": 780,
+            "cholesterol": 75
+          }
+        },
+        {
+          "label": "9 pc",
+          "n": {
+            "kcal": 580,
+            "fat": 28,
+            "satFat": 4,
+            "carbs": 37,
+            "fiber": 3,
+            "sugar": 1,
+            "protein": 45,
+            "sodium": 1160,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-fajita-taco",
+      "name": "#16 Chicken Fajita Taco",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 340,
+            "fat": 11,
+            "satFat": 3.5,
+            "carbs": 31,
+            "fiber": 3,
+            "sugar": 1,
+            "protein": 29,
+            "sodium": 1200,
+            "cholesterol": 80
+          }
+        }
+      ]
+    },
+    {
+      "id": "honey-bbq-chicken-strip-sandwich",
+      "name": "Honey BBQ Chicken Strip Sandwich",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 890,
+            "fat": 42,
+            "satFat": 11,
+            "carbs": 87,
+            "fiber": 3,
+            "sugar": 17,
+            "protein": 38,
+            "sodium": 2430,
+            "cholesterol": 90
+          }
+        }
+      ]
+    },
+    {
+      "id": "texas-toast",
+      "name": "Texas Toast",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 160,
+            "fat": 7,
+            "satFat": 1,
+            "carbs": 21,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 3,
+            "sodium": 220,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "french-fries",
+      "name": "French Fries",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 270,
+            "fat": 14,
+            "satFat": 2,
+            "carbs": 34,
+            "fiber": 3,
+            "sugar": 0,
+            "protein": 3,
+            "sodium": 170,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 400,
+            "fat": 21,
+            "satFat": 3,
+            "carbs": 51,
+            "fiber": 4,
+            "sugar": 1,
+            "protein": 4,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 530,
+            "fat": 28,
+            "satFat": 3.5,
+            "carbs": 68,
+            "fiber": 6,
+            "sugar": 1,
+            "protein": 6,
+            "sodium": 350,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "onion-rings",
+      "name": "Onion Rings",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 300,
+            "fat": 17,
+            "satFat": 2.5,
+            "carbs": 33,
+            "fiber": 4,
+            "sugar": 2,
+            "protein": 4,
+            "sodium": 430,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 450,
+            "fat": 25,
+            "satFat": 3.5,
+            "carbs": 49,
+            "fiber": 6,
+            "sugar": 3,
+            "protein": 7,
+            "sodium": 650,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "apple-slices",
+      "name": "Apple Slices",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 8,
+            "fiber": 1,
+            "sugar": 6,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "taquito-cheese-bacon",
+      "name": "#20 Taquito with Cheese & Bacon",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 400,
+            "fat": 23,
+            "satFat": 9,
+            "carbs": 29,
+            "fiber": 1,
+            "sugar": 1,
+            "protein": 20,
+            "sodium": 1050,
+            "cholesterol": 345
+          }
+        }
+      ]
+    },
+    {
+      "id": "taquito-cheese-sausage",
+      "name": "#20 Taquito with Cheese & Sausage",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 420,
+            "fat": 26,
+            "satFat": 10,
+            "carbs": 28,
+            "fiber": 1,
+            "sugar": 1,
+            "protein": 19,
+            "sodium": 1050,
+            "cholesterol": 345
+          }
+        }
+      ]
+    },
+    {
+      "id": "breakfast-on-a-bun-bacon",
+      "name": "#21 Breakfast On A Bun with Bacon",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 360,
+            "fat": 16,
+            "satFat": 6,
+            "carbs": 35,
+            "fiber": 1,
+            "sugar": 5,
+            "protein": 18,
+            "sodium": 940,
+            "cholesterol": 230
+          }
+        }
+      ]
+    },
+    {
+      "id": "breakfast-on-a-bun-sausage",
+      "name": "#21 Breakfast On A Bun with Sausage",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 510,
+            "fat": 28,
+            "satFat": 11,
+            "carbs": 35,
+            "fiber": 1,
+            "sugar": 5,
+            "protein": 27,
+            "sodium": 1190,
+            "cholesterol": 265
+          }
+        }
+      ]
+    },
+    {
+      "id": "buttermilk-biscuit-sandwich-sausage",
+      "name": "#22 Buttermilk Biscuit Sandwich with Sausage",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 640,
+            "fat": 44,
+            "satFat": 20,
+            "carbs": 35,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 27,
+            "sodium": 1460,
+            "cholesterol": 265
+          }
+        }
+      ]
+    },
+    {
+      "id": "pancake-platter-sausage",
+      "name": "#23 Pancake Platter with Sausage",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 830,
+            "fat": 33,
+            "satFat": 12,
+            "carbs": 109,
+            "fiber": 3,
+            "sugar": 33,
+            "protein": 21,
+            "sodium": 1810,
+            "cholesterol": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "breakfast-platter-sausage",
+      "name": "#24 Breakfast Platter with Sausage",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 750,
+            "fat": 50,
+            "satFat": 21,
+            "carbs": 39,
+            "fiber": 1,
+            "sugar": 5,
+            "protein": 37,
+            "sodium": 1370,
+            "cholesterol": 690
+          }
+        }
+      ]
+    },
+    {
+      "id": "honey-butter-chicken-biscuit",
+      "name": "#25 Honey Butter Chicken Biscuit",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 580,
+            "fat": 36,
+            "satFat": 12,
+            "carbs": 52,
+            "fiber": 2,
+            "sugar": 10,
+            "protein": 13,
+            "sodium": 990,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "buttermilk-biscuit-gravy",
+      "name": "#26 Buttermilk Biscuit & Gravy",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 490,
+            "fat": 30,
+            "satFat": 14,
+            "carbs": 49,
+            "fiber": 1,
+            "sugar": 5,
+            "protein": 8,
+            "sodium": 1530,
+            "cholesterol": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "hashbrowns",
+      "name": "Hashbrowns",
+      "category": "Breakfast",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 190,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 21,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 2,
+            "sodium": 500,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-roll",
+      "name": "Cinnamon Roll (single)",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 580,
+            "fat": 16,
+            "satFat": 9,
+            "carbs": 103,
+            "fiber": 2,
+            "sugar": 59,
+            "protein": 8,
+            "sodium": 1330,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "coca-cola",
+      "name": "Coca-Cola Classic",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (20 fl oz)",
+          "n": {
+            "kcal": 250,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 67,
+            "fiber": 0,
+            "sugar": 67,
+            "protein": 0,
+            "sodium": 65,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (32 fl oz)",
+          "n": {
+            "kcal": 390,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 107,
+            "fiber": 0,
+            "sugar": 107,
+            "protein": 0,
+            "sodium": 105,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (44 fl oz)",
+          "n": {
+            "kcal": 540,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 147,
+            "fiber": 0,
+            "sugar": 147,
+            "protein": 0,
+            "sodium": 150,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "diet-coke",
+      "name": "Diet Coke",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (20 fl oz)",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 80,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (32 fl oz)",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 130,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (44 fl oz)",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 180,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (20 fl oz)",
+          "n": {
+            "kcal": 230,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 62,
+            "fiber": 0,
+            "sugar": 62,
+            "protein": 0,
+            "sodium": 120,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (32 fl oz)",
+          "n": {
+            "kcal": 370,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 99,
+            "fiber": 0,
+            "sugar": 99,
+            "protein": 0,
+            "sodium": 190,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (44 fl oz)",
+          "n": {
+            "kcal": 510,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 137,
+            "fiber": 0,
+            "sugar": 137,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "dr-pepper",
+      "name": "Dr Pepper",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (20 fl oz)",
+          "n": {
+            "kcal": 240,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 65,
+            "fiber": 0,
+            "sugar": 64,
+            "protein": 0,
+            "sodium": 25,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (32 fl oz)",
+          "n": {
+            "kcal": 380,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 104,
+            "fiber": 0,
+            "sugar": 102,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (44 fl oz)",
+          "n": {
+            "kcal": 530,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 143,
+            "fiber": 0,
+            "sugar": 140,
+            "protein": 0,
+            "sodium": 60,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-tea",
+      "name": "Sweet Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (20 fl oz)",
+          "n": {
+            "kcal": 280,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 72,
+            "fiber": 0,
+            "sugar": 70,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (32 fl oz)",
+          "n": {
+            "kcal": 440,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 115,
+            "fiber": 0,
+            "sugar": 113,
+            "protein": 0,
+            "sodium": 25,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (44 fl oz)",
+          "n": {
+            "kcal": 610,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 158,
+            "fiber": 0,
+            "sugar": 155,
+            "protein": 0,
+            "sodium": 35,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "unsweet-tea",
+      "name": "Unsweet Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (20 fl oz)",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 20,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (32 fl oz)",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 30,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (44 fl oz)",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (12 fl oz)",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 5,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (16 fl oz)",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 10,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (20 fl oz)",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 10,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-shake",
+      "name": "Chocolate Shake",
+      "category": "Shakes & Desserts",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (16 fl oz)",
+          "n": {
+            "kcal": 440,
+            "fat": 11,
+            "satFat": 6,
+            "carbs": 80,
+            "fiber": 0,
+            "sugar": 78,
+            "protein": 10,
+            "sodium": 390,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Medium (20 fl oz)",
+          "n": {
+            "kcal": 560,
+            "fat": 14,
+            "satFat": 8,
+            "carbs": 102,
+            "fiber": 0,
+            "sugar": 100,
+            "protein": 13,
+            "sodium": 490,
+            "cholesterol": 40
+          }
+        },
+        {
+          "label": "Large (32 fl oz)",
+          "n": {
+            "kcal": 890,
+            "fat": 23,
+            "satFat": 13,
+            "carbs": 159,
+            "fiber": 0,
+            "sugar": 159,
+            "protein": 20,
+            "sodium": 790,
+            "cholesterol": 65
+          }
+        }
+      ]
+    },
+    {
+      "id": "strawberry-shake",
+      "name": "Strawberry Shake",
+      "category": "Shakes & Desserts",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (16 fl oz)",
+          "n": {
+            "kcal": 450,
+            "fat": 11,
+            "satFat": 6,
+            "carbs": 80,
+            "fiber": 0,
+            "sugar": 80,
+            "protein": 9,
+            "sodium": 370,
+            "cholesterol": 30
+          }
+        },
+        {
+          "label": "Medium (20 fl oz)",
+          "n": {
+            "kcal": 560,
+            "fat": 14,
+            "satFat": 8,
+            "carbs": 103,
+            "fiber": 0,
+            "sugar": 103,
+            "protein": 12,
+            "sodium": 460,
+            "cholesterol": 40
+          }
+        },
+        {
+          "label": "Large (32 fl oz)",
+          "n": {
+            "kcal": 890,
+            "fat": 22,
+            "satFat": 13,
+            "carbs": 160,
+            "fiber": 0,
+            "sugar": 160,
+            "protein": 19,
+            "sodium": 750,
+            "cholesterol": 65
+          }
+        }
+      ]
+    },
+    {
+      "id": "vanilla-shake",
+      "name": "Vanilla Shake",
+      "category": "Shakes & Desserts",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (16 fl oz)",
+          "n": {
+            "kcal": 410,
+            "fat": 12,
+            "satFat": 7,
+            "carbs": 69,
+            "fiber": 0,
+            "sugar": 69,
+            "protein": 10,
+            "sodium": 390,
+            "cholesterol": 35
+          }
+        },
+        {
+          "label": "Medium (20 fl oz)",
+          "n": {
+            "kcal": 510,
+            "fat": 15,
+            "satFat": 9,
+            "carbs": 86,
+            "fiber": 0,
+            "sugar": 86,
+            "protein": 13,
+            "sodium": 490,
+            "cholesterol": 45
+          }
+        },
+        {
+          "label": "Large (32 fl oz)",
+          "n": {
+            "kcal": 820,
+            "fat": 24,
+            "satFat": 14,
+            "carbs": 137,
+            "fiber": 0,
+            "sugar": 137,
+            "protein": 21,
+            "sodium": 790,
+            "cholesterol": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "hot-apple-pie",
+      "name": "Hot Apple Pie",
+      "category": "Shakes & Desserts",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 270,
+            "fat": 14,
+            "satFat": 5,
+            "carbs": 34,
+            "fiber": 2,
+            "sugar": 7,
+            "protein": 3,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-chunk-cookie",
+      "name": "Chocolate Chunk Cookie",
+      "category": "Shakes & Desserts",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 230,
+            "fat": 11,
+            "satFat": 6,
+            "carbs": 32,
+            "fiber": 1,
+            "sugar": 18,
+            "protein": 2,
+            "sodium": 190,
+            "cholesterol": 15
+          }
+        }
+      ]
+    }
+  ]
+}

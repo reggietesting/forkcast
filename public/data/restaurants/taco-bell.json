@@ -1,0 +1,1218 @@
+{
+  "id": "taco-bell",
+  "name": "Taco Bell",
+  "colors": [
+    "#702082",
+    "#A77BCA"
+  ],
+  "sources": [
+    {
+      "url": "https://www.tacobell.com/nutrition/info",
+      "official": true,
+      "fetched": "2026-12-07"
+    },
+    {
+      "url": "https://www.nutritionix.com/taco-bell/menu/premium",
+      "official": true,
+      "fetched": "2026-12-07"
+    }
+  ],
+  "categories": [
+    "Tacos",
+    "Burritos",
+    "Specialties",
+    "Sides & Sweets",
+    "Breakfast",
+    "Drinks",
+    "Sauces"
+  ],
+  "items": [
+    {
+      "id": "crunchy-taco",
+      "name": "Crunchy Taco",
+      "category": "Tacos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 170,
+            "fat": 9,
+            "satFat": 4,
+            "carbs": 13,
+            "fiber": 3,
+            "sugar": 0,
+            "protein": 7,
+            "sodium": 310,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "crunchy-taco-supreme",
+      "name": "Crunchy Taco Supreme",
+      "category": "Tacos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 190,
+            "fat": 10,
+            "satFat": 4.5,
+            "carbs": 16,
+            "fiber": 3,
+            "sugar": 1,
+            "protein": 8,
+            "sodium": 320,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "soft-taco-beef",
+      "name": "Soft Taco - Beef",
+      "category": "Tacos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 180,
+            "fat": 8,
+            "satFat": 4,
+            "carbs": 18,
+            "fiber": 3,
+            "sugar": 1,
+            "protein": 9,
+            "sodium": 500,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "soft-taco-supreme-beef",
+      "name": "Soft Taco Supreme - Beef",
+      "category": "Tacos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 200,
+            "fat": 9,
+            "satFat": 5,
+            "carbs": 21,
+            "fiber": 3,
+            "sugar": 2,
+            "protein": 9,
+            "sodium": 520,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "doritos-locos-taco",
+      "name": "Nacho Cheese Doritos Locos Taco",
+      "category": "Tacos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 170,
+            "fat": 10,
+            "satFat": 4,
+            "carbs": 13,
+            "fiber": 3,
+            "sugar": 0.5,
+            "protein": 7,
+            "sodium": 370,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "chalupa-supreme-beef",
+      "name": "Chalupa Supreme - Beef",
+      "category": "Tacos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 350,
+            "fat": 20,
+            "satFat": 5,
+            "carbs": 32,
+            "fiber": 4,
+            "sugar": 3,
+            "protein": 12,
+            "sodium": 570,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "chalupa-supreme-chicken",
+      "name": "Chalupa Supreme - Chicken",
+      "category": "Tacos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 330,
+            "fat": 17,
+            "satFat": 3.5,
+            "carbs": 30,
+            "fiber": 3,
+            "sugar": 3,
+            "protein": 15,
+            "sodium": 580,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "chalupa-supreme-steak",
+      "name": "Chalupa Supreme - Steak",
+      "category": "Tacos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 340,
+            "fat": 18,
+            "satFat": 4.5,
+            "carbs": 30,
+            "fiber": 3,
+            "sugar": 4,
+            "protein": 15,
+            "sodium": 590,
+            "cholesterol": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheesy-gordita-crunch",
+      "name": "Cheesy Gordita Crunch",
+      "category": "Tacos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 480,
+            "fat": 26,
+            "satFat": 10,
+            "carbs": 44,
+            "fiber": 6,
+            "sugar": 4,
+            "protein": 20,
+            "sodium": 830,
+            "cholesterol": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "double-stacked-taco",
+      "name": "Double Stacked Taco",
+      "category": "Tacos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 320,
+            "fat": 16,
+            "satFat": 5,
+            "carbs": 34,
+            "fiber": 4,
+            "sugar": 2,
+            "protein": 10,
+            "sodium": 610,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "spicy-potato-soft-taco",
+      "name": "Spicy Potato Soft Taco",
+      "category": "Tacos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 240,
+            "fat": 11,
+            "satFat": 3,
+            "carbs": 28,
+            "fiber": 2,
+            "sugar": 1,
+            "protein": 5,
+            "sodium": 470,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "bean-burrito",
+      "name": "Bean Burrito",
+      "category": "Burritos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 360,
+            "fat": 10,
+            "satFat": 4.5,
+            "carbs": 54,
+            "fiber": 8,
+            "sugar": 3,
+            "protein": 13,
+            "sodium": 1080,
+            "cholesterol": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "beefy-5-layer-burrito",
+      "name": "Beefy 5-Layer Burrito",
+      "category": "Burritos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 490,
+            "fat": 18,
+            "satFat": 8,
+            "carbs": 65,
+            "fiber": 7,
+            "sugar": 4,
+            "protein": 17,
+            "sodium": 1290,
+            "cholesterol": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "burrito-supreme-beef",
+      "name": "Burrito Supreme - Beef",
+      "category": "Burritos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 390,
+            "fat": 14,
+            "satFat": 6,
+            "carbs": 52,
+            "fiber": 8,
+            "sugar": 4,
+            "protein": 16,
+            "sodium": 1160,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "burrito-supreme-chicken",
+      "name": "Burrito Supreme - Chicken",
+      "category": "Burritos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 370,
+            "fat": 11,
+            "satFat": 5,
+            "carbs": 49,
+            "fiber": 6,
+            "sugar": 4,
+            "protein": 19,
+            "sodium": 1170,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheesy-bean-rice-burrito",
+      "name": "Cheesy Bean & Rice Burrito",
+      "category": "Burritos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 400,
+            "fat": 16,
+            "satFat": 3.5,
+            "carbs": 56,
+            "fiber": 6,
+            "sugar": 3,
+            "protein": 9,
+            "sodium": 950
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheesy-double-beef-burrito",
+      "name": "Cheesy Double Beef Burrito",
+      "category": "Burritos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 560,
+            "fat": 25,
+            "satFat": 9,
+            "carbs": 64,
+            "fiber": 7,
+            "sugar": 3,
+            "protein": 20,
+            "sodium": 1340,
+            "cholesterol": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-enchilada-burrito",
+      "name": "Chicken Enchilada Burrito",
+      "category": "Burritos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 370,
+            "fat": 11,
+            "satFat": 5,
+            "carbs": 50,
+            "fiber": 4,
+            "sugar": 3,
+            "protein": 18,
+            "sodium": 1150,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "grilled-cheese-burrito",
+      "name": "Grilled Cheese Burrito",
+      "category": "Burritos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 690,
+            "fat": 36,
+            "satFat": 15,
+            "carbs": 68,
+            "fiber": 7,
+            "sugar": 4,
+            "protein": 25,
+            "sodium": 1480,
+            "cholesterol": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "grilled-cheese-burrito-chicken",
+      "name": "Grilled Cheese Burrito - Chicken",
+      "category": "Burritos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 670,
+            "fat": 33,
+            "satFat": 13,
+            "carbs": 66,
+            "fiber": 6,
+            "sugar": 4,
+            "protein": 28,
+            "sodium": 1490,
+            "cholesterol": 80
+          }
+        }
+      ]
+    },
+    {
+      "id": "crunchwrap-supreme",
+      "name": "Crunchwrap Supreme",
+      "category": "Specialties",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 530,
+            "fat": 20,
+            "satFat": 7,
+            "carbs": 74,
+            "fiber": 6,
+            "sugar": 6,
+            "protein": 15,
+            "sodium": 1210,
+            "cholesterol": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "mexican-pizza",
+      "name": "Mexican Pizza",
+      "category": "Specialties",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 530,
+            "fat": 27,
+            "satFat": 8,
+            "carbs": 51,
+            "fiber": 8,
+            "sugar": 3,
+            "protein": 19,
+            "sodium": 1000,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "quesadilla-cheese",
+      "name": "Quesadilla - Cheese",
+      "category": "Specialties",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 440,
+            "fat": 22,
+            "satFat": 11,
+            "carbs": 43,
+            "fiber": 4,
+            "sugar": 3,
+            "protein": 18,
+            "sodium": 980,
+            "cholesterol": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "quesadilla-chicken",
+      "name": "Quesadilla - Chicken",
+      "category": "Specialties",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 490,
+            "fat": 23,
+            "satFat": 11,
+            "carbs": 44,
+            "fiber": 4,
+            "sugar": 3,
+            "protein": 26,
+            "sodium": 1240,
+            "cholesterol": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "nachos-bellgrande-beef",
+      "name": "Nachos BellGrande - Beef",
+      "category": "Specialties",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 730,
+            "fat": 38,
+            "satFat": 6,
+            "carbs": 81,
+            "fiber": 13,
+            "sugar": 4,
+            "protein": 17,
+            "sodium": 1180,
+            "cholesterol": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "cantina-chicken-bowl",
+      "name": "Cantina Chicken Bowl",
+      "category": "Specialties",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 580,
+            "fat": 29,
+            "satFat": 8,
+            "carbs": 55,
+            "fiber": 11,
+            "sugar": 4,
+            "protein": 26,
+            "sodium": 1320,
+            "cholesterol": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheesy-roll-up",
+      "name": "Cheesy Roll Up",
+      "category": "Sides & Sweets",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 170,
+            "fat": 8,
+            "satFat": 5,
+            "carbs": 18,
+            "fiber": 1,
+            "sugar": 1,
+            "protein": 8,
+            "sodium": 420,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "chips-nacho-cheese",
+      "name": "Chips and Nacho Cheese Sauce",
+      "category": "Sides & Sweets",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 220,
+            "fat": 13,
+            "satFat": 1.5,
+            "carbs": 24,
+            "fiber": 2,
+            "sugar": 1,
+            "protein": 3,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-beans-rice",
+      "name": "Black Beans & Rice",
+      "category": "Sides & Sweets",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 160,
+            "fat": 4.5,
+            "satFat": 0,
+            "carbs": 25,
+            "fiber": 5,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 370,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheesy-fiesta-potatoes",
+      "name": "Cheesy Fiesta Potatoes",
+      "category": "Sides & Sweets",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 240,
+            "fat": 12,
+            "satFat": 1.5,
+            "carbs": 29,
+            "fiber": 3,
+            "sugar": 1,
+            "protein": 3,
+            "sodium": 520
+          }
+        }
+      ]
+    },
+    {
+      "id": "pintos-n-cheese",
+      "name": "Pintos N Cheese",
+      "category": "Sides & Sweets",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 170,
+            "fat": 6,
+            "satFat": 3,
+            "carbs": 19,
+            "fiber": 7,
+            "sugar": 1,
+            "protein": 9,
+            "sodium": 680,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "nacho-fries",
+      "name": "Nacho Fries",
+      "category": "Sides & Sweets",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 350,
+            "fat": 21,
+            "satFat": 2,
+            "carbs": 36,
+            "fiber": 3,
+            "sugar": 1,
+            "protein": 4,
+            "sodium": 790,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 500,
+            "fat": 29,
+            "satFat": 2.5,
+            "carbs": 52,
+            "fiber": 5,
+            "sugar": 1,
+            "protein": 6,
+            "sodium": 1090,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-twists",
+      "name": "Cinnamon Twists",
+      "category": "Sides & Sweets",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 170,
+            "fat": 6,
+            "satFat": 0,
+            "carbs": 27,
+            "fiber": 0.5,
+            "sugar": 11,
+            "protein": 2,
+            "sodium": 150,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnabon-delights",
+      "name": "Cinnabon Delights",
+      "category": "Sides & Sweets",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "2 Pack",
+          "n": {
+            "kcal": 170,
+            "fat": 11,
+            "satFat": 3.5,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 9,
+            "protein": 2,
+            "sodium": 70,
+            "cholesterol": 5
+          }
+        },
+        {
+          "label": "12 Pack",
+          "n": {
+            "kcal": 1010,
+            "fat": 68,
+            "satFat": 22,
+            "carbs": 88,
+            "fiber": 5,
+            "sugar": 52,
+            "protein": 11,
+            "sodium": 430,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "breakfast-crunchwrap-bacon",
+      "name": "Breakfast Crunchwrap - Bacon",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 660,
+            "fat": 40,
+            "satFat": 13,
+            "carbs": 54,
+            "fiber": 5,
+            "sugar": 3,
+            "protein": 21,
+            "sodium": 1370,
+            "cholesterol": 140
+          }
+        }
+      ]
+    },
+    {
+      "id": "breakfast-crunchwrap-sausage",
+      "name": "Breakfast Crunchwrap - Sausage Patty",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 740,
+            "fat": 49,
+            "satFat": 16,
+            "carbs": 55,
+            "fiber": 5,
+            "sugar": 4,
+            "protein": 21,
+            "sodium": 1270,
+            "cholesterol": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheesy-toasted-breakfast-burrito-bacon",
+      "name": "Cheesy Toasted Breakfast Burrito - Bacon",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 350,
+            "fat": 16,
+            "satFat": 5,
+            "carbs": 38,
+            "fiber": 2,
+            "sugar": 3,
+            "protein": 13,
+            "sodium": 900,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "hash-brown",
+      "name": "Hash Brown",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 170,
+            "fat": 11,
+            "satFat": 1,
+            "carbs": 14,
+            "fiber": 2,
+            "sugar": 0.5,
+            "protein": 2,
+            "sodium": 330,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pepsi",
+      "name": "Pepsi",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "16 fl oz",
+          "ml": 473,
+          "n": {
+            "kcal": 200,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 55,
+            "fiber": 0,
+            "sugar": 55,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 250,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 69,
+            "fiber": 0,
+            "sugar": 69,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 380,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 103,
+            "fiber": 0,
+            "sugar": 103,
+            "protein": 0,
+            "sodium": 80,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "diet-pepsi",
+      "name": "Diet Pepsi",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "16 fl oz",
+          "ml": 473,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 75,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 95,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pepsi-zero-sugar",
+      "name": "Pepsi Zero Sugar",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "16 fl oz",
+          "ml": 473,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 105,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "mtn-dew-baja-blast",
+      "name": "Mtn Dew Baja Blast",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "16 fl oz",
+          "ml": 473,
+          "n": {
+            "kcal": 220,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 59,
+            "fiber": 0,
+            "sugar": 59,
+            "protein": 0,
+            "sodium": 65,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 280,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 74,
+            "fiber": 0,
+            "sugar": 74,
+            "protein": 0,
+            "sodium": 80,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 420,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 111,
+            "fiber": 0,
+            "sugar": 111,
+            "protein": 0,
+            "sodium": 120,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "mtn-dew",
+      "name": "Mtn Dew",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "16 fl oz",
+          "ml": 473,
+          "n": {
+            "kcal": 220,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 59,
+            "fiber": 0,
+            "sugar": 58,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 280,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 73,
+            "fiber": 0,
+            "sugar": 73,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "30 fl oz",
+          "ml": 887,
+          "n": {
+            "kcal": 420,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 110,
+            "fiber": 0,
+            "sugar": 110,
+            "protein": 0,
+            "sodium": 130,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "baja-blast-freeze",
+      "name": "Mtn Dew Baja Blast Freeze",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "16 fl oz",
+          "ml": 473,
+          "n": {
+            "kcal": 150,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 41,
+            "fiber": 0,
+            "sugar": 41,
+            "protein": 0,
+            "sodium": 45,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "20 fl oz",
+          "ml": 591,
+          "n": {
+            "kcal": 190,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 51,
+            "fiber": 0,
+            "sugar": 51,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "fire-sauce",
+      "name": "Fire Sauce Packet",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        }
+      ]
+    }
+  ]
+}

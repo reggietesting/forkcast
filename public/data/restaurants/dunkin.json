@@ -1,0 +1,1493 @@
+{
+  "id": "dunkin",
+  "name": "Dunkin'",
+  "colors": [
+    "#FF671F",
+    "#DA1884"
+  ],
+  "sources": [
+    {
+      "url": "https://assets.ctfassets.net/ubkcphxhphh0/6eWteuQMjRtyQjxnYls5a1/978d4208c77de257455362434eb59b90/DD_W9_nutrition_guide.pdf",
+      "official": true,
+      "fetched": "2026-12-07",
+      "sourceDate": "2026-11-19"
+    }
+  ],
+  "categories": [
+    "Coffee & Espresso",
+    "Frozen & Refreshers",
+    "Other Drinks",
+    "Donuts & Bakery",
+    "Breakfast"
+  ],
+  "items": [
+    {
+      "id": "hot-coffee",
+      "name": "Hot Coffee",
+      "category": "Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1
+          }
+        },
+        {
+          "label": "XL",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 15,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "hot-coffee-cream-sugar",
+      "name": "Hot Coffee with Cream and Sugar",
+      "category": "Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 130,
+            "fat": 6,
+            "satFat": 3,
+            "cholesterol": 20,
+            "sodium": 30,
+            "carbs": 18,
+            "fiber": 0,
+            "sugar": 18,
+            "protein": 1
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 190,
+            "fat": 9,
+            "satFat": 4.5,
+            "cholesterol": 25,
+            "sodium": 40,
+            "carbs": 27,
+            "fiber": 0,
+            "sugar": 27,
+            "protein": 2
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 260,
+            "fat": 12,
+            "satFat": 6,
+            "cholesterol": 35,
+            "sodium": 55,
+            "carbs": 37,
+            "fiber": 0,
+            "sugar": 36,
+            "protein": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "iced-coffee",
+      "name": "Iced Coffee",
+      "category": "Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 15,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 20,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "iced-coffee-cream-sugar",
+      "name": "Iced Coffee with Cream and Sugar",
+      "category": "Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 130,
+            "fat": 6,
+            "satFat": 3,
+            "cholesterol": 20,
+            "sodium": 30,
+            "carbs": 18,
+            "fiber": 0,
+            "sugar": 18,
+            "protein": 1
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 190,
+            "fat": 9,
+            "satFat": 4.5,
+            "cholesterol": 25,
+            "sodium": 45,
+            "carbs": 27,
+            "fiber": 0,
+            "sugar": 27,
+            "protein": 2
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 260,
+            "fat": 12,
+            "satFat": 6,
+            "cholesterol": 35,
+            "sodium": 65,
+            "carbs": 37,
+            "fiber": 0,
+            "sugar": 36,
+            "protein": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "cold-brew",
+      "name": "Cold Brew Coffee",
+      "category": "Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 15,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 20,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "hot-latte",
+      "name": "Hot Latte with Whole Milk",
+      "category": "Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 120,
+            "fat": 6,
+            "satFat": 3.5,
+            "cholesterol": 20,
+            "sodium": 85,
+            "carbs": 9,
+            "fiber": 0,
+            "sugar": 9,
+            "protein": 6
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 170,
+            "fat": 9,
+            "satFat": 5,
+            "cholesterol": 25,
+            "sodium": 125,
+            "carbs": 14,
+            "fiber": 0,
+            "sugar": 13,
+            "protein": 9
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 230,
+            "fat": 12,
+            "satFat": 7,
+            "cholesterol": 35,
+            "sodium": 170,
+            "carbs": 19,
+            "fiber": 0,
+            "sugar": 18,
+            "protein": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "iced-latte",
+      "name": "Iced Latte with Whole Milk",
+      "category": "Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 120,
+            "fat": 6,
+            "satFat": 3.5,
+            "cholesterol": 20,
+            "sodium": 90,
+            "carbs": 9,
+            "fiber": 0,
+            "sugar": 9,
+            "protein": 6
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 170,
+            "fat": 9,
+            "satFat": 5,
+            "cholesterol": 25,
+            "sodium": 135,
+            "carbs": 14,
+            "fiber": 0,
+            "sugar": 13,
+            "protein": 9
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 230,
+            "fat": 12,
+            "satFat": 7,
+            "cholesterol": 35,
+            "sodium": 180,
+            "carbs": 19,
+            "fiber": 0,
+            "sugar": 18,
+            "protein": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "cappuccino",
+      "name": "Cappuccino with Whole Milk",
+      "category": "Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 80,
+            "fat": 4,
+            "satFat": 2.5,
+            "cholesterol": 10,
+            "sodium": 60,
+            "carbs": 7,
+            "fiber": 0,
+            "sugar": 6,
+            "protein": 4
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 120,
+            "fat": 6,
+            "satFat": 3.5,
+            "cholesterol": 20,
+            "sodium": 85,
+            "carbs": 10,
+            "fiber": 0,
+            "sugar": 9,
+            "protein": 6
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 160,
+            "fat": 8,
+            "satFat": 4.5,
+            "cholesterol": 25,
+            "sodium": 115,
+            "carbs": 13,
+            "fiber": 0,
+            "sugar": 12,
+            "protein": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "americano",
+      "name": "Americano",
+      "category": "Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 15,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 25,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 30,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "iced-macchiato",
+      "name": "Iced Macchiato with Whole Milk",
+      "category": "Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 80,
+            "fat": 4,
+            "satFat": 2.5,
+            "cholesterol": 10,
+            "sodium": 70,
+            "carbs": 7,
+            "fiber": 0,
+            "sugar": 6,
+            "protein": 4
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 120,
+            "fat": 6,
+            "satFat": 3.5,
+            "cholesterol": 20,
+            "sodium": 105,
+            "carbs": 10,
+            "fiber": 0,
+            "sugar": 9,
+            "protein": 6
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 160,
+            "fat": 8,
+            "satFat": 4.5,
+            "cholesterol": 25,
+            "sodium": 135,
+            "carbs": 14,
+            "fiber": 0,
+            "sugar": 12,
+            "protein": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "caramel-craze-iced-latte",
+      "name": "Caramel Craze Signature Iced Latte with Whole Milk",
+      "category": "Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 300,
+            "fat": 11,
+            "satFat": 6,
+            "cholesterol": 35,
+            "sodium": 130,
+            "carbs": 43,
+            "fiber": 0,
+            "sugar": 39,
+            "protein": 8
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 410,
+            "fat": 14,
+            "satFat": 8,
+            "cholesterol": 45,
+            "sodium": 190,
+            "carbs": 61,
+            "fiber": 0,
+            "sugar": 57,
+            "protein": 11
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 530,
+            "fat": 17,
+            "satFat": 10,
+            "cholesterol": 60,
+            "sodium": 250,
+            "carbs": 79,
+            "fiber": 0,
+            "sugar": 74,
+            "protein": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "mocha-swirl-iced-latte",
+      "name": "Mocha Swirl Iced Latte with Whole Milk",
+      "category": "Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 220,
+            "fat": 6,
+            "satFat": 3.5,
+            "cholesterol": 20,
+            "sodium": 110,
+            "carbs": 35,
+            "fiber": 1,
+            "sugar": 32,
+            "protein": 7
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 330,
+            "fat": 10,
+            "satFat": 6,
+            "cholesterol": 25,
+            "sodium": 160,
+            "carbs": 52,
+            "fiber": 2,
+            "sugar": 47,
+            "protein": 10
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 440,
+            "fat": 13,
+            "satFat": 7,
+            "cholesterol": 35,
+            "sodium": 220,
+            "carbs": 69,
+            "fiber": 2,
+            "sugar": 63,
+            "protein": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "brown-sugar-shakin-espresso",
+      "name": "Brown Sugar Shakin' Espresso",
+      "category": "Coffee & Espresso",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 120,
+            "fat": 1.5,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 70,
+            "carbs": 26,
+            "fiber": 1,
+            "sugar": 18,
+            "protein": 1
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 180,
+            "fat": 2,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 105,
+            "carbs": 40,
+            "fiber": 2,
+            "sugar": 28,
+            "protein": 1
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 230,
+            "fat": 2.5,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 135,
+            "carbs": 51,
+            "fiber": 2,
+            "sugar": 37,
+            "protein": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "coffee-chiller",
+      "name": "Coffee Chiller",
+      "category": "Frozen & Refreshers",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 360,
+            "fat": 17,
+            "satFat": 9,
+            "cholesterol": 55,
+            "sodium": 100,
+            "carbs": 48,
+            "fiber": 0,
+            "sugar": 37,
+            "protein": 3
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 540,
+            "fat": 26,
+            "satFat": 14,
+            "cholesterol": 80,
+            "sodium": 150,
+            "carbs": 71,
+            "fiber": 0,
+            "sugar": 56,
+            "protein": 5
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 720,
+            "fat": 35,
+            "satFat": 18,
+            "cholesterol": 105,
+            "sodium": 200,
+            "carbs": 95,
+            "fiber": 0,
+            "sugar": 75,
+            "protein": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "frozen-chocolate",
+      "name": "Frozen Chocolate",
+      "category": "Frozen & Refreshers",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 490,
+            "fat": 11,
+            "satFat": 8,
+            "cholesterol": 25,
+            "sodium": 170,
+            "carbs": 94,
+            "fiber": 2,
+            "sugar": 84,
+            "protein": 5
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 690,
+            "fat": 15,
+            "satFat": 10,
+            "cholesterol": 30,
+            "sodium": 250,
+            "carbs": 134,
+            "fiber": 3,
+            "sugar": 121,
+            "protein": 7
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 890,
+            "fat": 18,
+            "satFat": 13,
+            "cholesterol": 35,
+            "sodium": 330,
+            "carbs": 175,
+            "fiber": 4,
+            "sugar": 158,
+            "protein": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "strawberry-dragonfruit-refresher",
+      "name": "Strawberry Dragonfruit Dunkin' Refresher",
+      "category": "Frozen & Refreshers",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 80,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 19,
+            "fiber": 0,
+            "sugar": 18,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 130,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 15,
+            "carbs": 29,
+            "fiber": 0,
+            "sugar": 27,
+            "protein": 1
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 20,
+            "carbs": 39,
+            "fiber": 0,
+            "sugar": 37,
+            "protein": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "mango-pineapple-refresher",
+      "name": "Mango Pineapple Dunkin' Refresher",
+      "category": "Frozen & Refreshers",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 90,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 10,
+            "carbs": 21,
+            "fiber": 0,
+            "sugar": 19,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 130,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 15,
+            "carbs": 32,
+            "fiber": 0,
+            "sugar": 29,
+            "protein": 1
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 25,
+            "carbs": 42,
+            "fiber": 0,
+            "sugar": 39,
+            "protein": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "strawberry-dragonfruit-lemonade-refresher",
+      "name": "Strawberry Dragonfruit Dunkin' Lemonade Refresher",
+      "category": "Frozen & Refreshers",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 160,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 15,
+            "carbs": 37,
+            "fiber": 0,
+            "sugar": 36,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 230,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 20,
+            "carbs": 56,
+            "fiber": 0,
+            "sugar": 54,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 310,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 25,
+            "carbs": 75,
+            "fiber": 0,
+            "sugar": 72,
+            "protein": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "original-hot-chocolate",
+      "name": "Original Hot Chocolate",
+      "category": "Other Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 220,
+            "fat": 7,
+            "satFat": 6,
+            "cholesterol": 0,
+            "sodium": 210,
+            "carbs": 40,
+            "fiber": 2,
+            "sugar": 32,
+            "protein": 2
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 330,
+            "fat": 10,
+            "satFat": 9,
+            "cholesterol": 0,
+            "sodium": 320,
+            "carbs": 59,
+            "fiber": 2,
+            "sugar": 46,
+            "protein": 3
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 460,
+            "fat": 14,
+            "satFat": 13,
+            "cholesterol": 0,
+            "sodium": 440,
+            "carbs": 82,
+            "fiber": 3,
+            "sugar": 65,
+            "protein": 4
+          }
+        },
+        {
+          "label": "XL",
+          "n": {
+            "kcal": 500,
+            "fat": 15,
+            "satFat": 14,
+            "cholesterol": 0,
+            "sodium": 480,
+            "carbs": 89,
+            "fiber": 3,
+            "sugar": 71,
+            "protein": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "iced-tea-sweetened",
+      "name": "Iced Tea Sweetened",
+      "category": "Other Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 70,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 15,
+            "carbs": 17,
+            "fiber": 0,
+            "sugar": 16,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 100,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 20,
+            "carbs": 26,
+            "fiber": 0,
+            "sugar": 25,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 140,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 25,
+            "carbs": 35,
+            "fiber": 0,
+            "sugar": 33,
+            "protein": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "glazed-donut",
+      "name": "Glazed Donut",
+      "category": "Donuts & Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 donut",
+          "n": {
+            "kcal": 240,
+            "fat": 11,
+            "satFat": 4.5,
+            "cholesterol": 0,
+            "sodium": 270,
+            "carbs": 33,
+            "fiber": 1,
+            "sugar": 13,
+            "protein": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "boston-kreme-donut",
+      "name": "Boston Kreme Donut",
+      "category": "Donuts & Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 donut",
+          "n": {
+            "kcal": 270,
+            "fat": 11,
+            "satFat": 4.5,
+            "cholesterol": 0,
+            "sodium": 320,
+            "carbs": 39,
+            "fiber": 1,
+            "sugar": 18,
+            "protein": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-frosted-donut",
+      "name": "Chocolate Frosted Donut",
+      "category": "Donuts & Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 donut",
+          "n": {
+            "kcal": 260,
+            "fat": 11,
+            "satFat": 4.5,
+            "cholesterol": 0,
+            "sodium": 290,
+            "carbs": 34,
+            "fiber": 1,
+            "sugar": 13,
+            "protein": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-frosted-sprinkles-donut",
+      "name": "Chocolate Frosted with Sprinkles Donut",
+      "category": "Donuts & Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 donut",
+          "n": {
+            "kcal": 270,
+            "fat": 12,
+            "satFat": 5,
+            "cholesterol": 0,
+            "sodium": 290,
+            "carbs": 36,
+            "fiber": 1,
+            "sugar": 15,
+            "protein": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "jelly-donut",
+      "name": "Jelly Donut",
+      "category": "Donuts & Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 donut",
+          "n": {
+            "kcal": 250,
+            "fat": 10,
+            "satFat": 4,
+            "cholesterol": 0,
+            "sodium": 290,
+            "carbs": 36,
+            "fiber": 1,
+            "sugar": 13,
+            "protein": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "old-fashioned-donut",
+      "name": "Old Fashioned Donut",
+      "category": "Donuts & Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 donut",
+          "n": {
+            "kcal": 310,
+            "fat": 19,
+            "satFat": 9,
+            "cholesterol": 20,
+            "sodium": 320,
+            "carbs": 30,
+            "fiber": 1,
+            "sugar": 10,
+            "protein": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "glazed-chocolate-donut",
+      "name": "Glazed Chocolate Donut",
+      "category": "Donuts & Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 donut",
+          "n": {
+            "kcal": 370,
+            "fat": 23,
+            "satFat": 10,
+            "cholesterol": 0,
+            "sodium": 420,
+            "carbs": 41,
+            "fiber": 1,
+            "sugar": 21,
+            "protein": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "double-chocolate-donut",
+      "name": "Double Chocolate Donut",
+      "category": "Donuts & Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 donut",
+          "n": {
+            "kcal": 380,
+            "fat": 23,
+            "satFat": 11,
+            "cholesterol": 0,
+            "sodium": 430,
+            "carbs": 41,
+            "fiber": 1,
+            "sugar": 22,
+            "protein": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "glazed-munchkins",
+      "name": "Glazed Munchkins",
+      "category": "Donuts & Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 donut hole",
+          "n": {
+            "kcal": 60,
+            "fat": 3,
+            "satFat": 1.5,
+            "cholesterol": 0,
+            "sodium": 60,
+            "carbs": 7,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "blueberry-muffin",
+      "name": "Blueberry Muffin",
+      "category": "Donuts & Bakery",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 muffin",
+          "n": {
+            "kcal": 460,
+            "fat": 15,
+            "satFat": 3,
+            "cholesterol": 60,
+            "sodium": 390,
+            "carbs": 77,
+            "fiber": 1,
+            "sugar": 44,
+            "protein": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "everything-bagel",
+      "name": "Everything Bagel",
+      "category": "Donuts & Bakery",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 bagel",
+          "n": {
+            "kcal": 340,
+            "fat": 3,
+            "satFat": 0.5,
+            "cholesterol": 0,
+            "sodium": 630,
+            "carbs": 67,
+            "fiber": 5,
+            "sugar": 8,
+            "protein": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "plain-cream-cheese",
+      "name": "Classic Plain Cream Cheese Spread",
+      "category": "Donuts & Bakery",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "n": {
+            "kcal": 120,
+            "fat": 12,
+            "satFat": 8,
+            "cholesterol": 40,
+            "sodium": 200,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-egg-cheese-croissant",
+      "name": "Bacon, Egg and Cheese on Croissant",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 sandwich",
+          "n": {
+            "kcal": 520,
+            "fat": 34,
+            "satFat": 16,
+            "cholesterol": 235,
+            "sodium": 870,
+            "carbs": 34,
+            "fiber": 1,
+            "sugar": 5,
+            "protein": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-egg-cheese-english-muffin",
+      "name": "Bacon, Egg and Cheese on English Muffin",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 sandwich",
+          "n": {
+            "kcal": 420,
+            "fat": 21,
+            "satFat": 7,
+            "cholesterol": 195,
+            "sodium": 900,
+            "carbs": 39,
+            "fiber": 1,
+            "sugar": 4,
+            "protein": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "sausage-egg-cheese-english-muffin",
+      "name": "Sausage, Egg and Cheese on English Muffin",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 sandwich",
+          "n": {
+            "kcal": 560,
+            "fat": 35,
+            "satFat": 12,
+            "cholesterol": 220,
+            "sodium": 1140,
+            "carbs": 40,
+            "fiber": 2,
+            "sugar": 4,
+            "protein": 21
+          }
+        }
+      ]
+    },
+    {
+      "id": "sourdough-breakfast-sandwich",
+      "name": "Sourdough Breakfast Sandwich",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 sandwich",
+          "n": {
+            "kcal": 630,
+            "fat": 31,
+            "satFat": 10,
+            "cholesterol": 360,
+            "sodium": 1300,
+            "carbs": 58,
+            "fiber": 3,
+            "sugar": 2,
+            "protein": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-egg-cheese-wake-up-wrap",
+      "name": "Bacon, Egg and Cheese Wake-Up Wrap",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 wrap",
+          "n": {
+            "kcal": 220,
+            "fat": 13,
+            "satFat": 5,
+            "cholesterol": 105,
+            "sodium": 590,
+            "carbs": 15,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sausage-egg-cheese-wake-up-wrap",
+      "name": "Sausage, Egg and Cheese Wake-Up Wrap",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 wrap",
+          "n": {
+            "kcal": 280,
+            "fat": 20,
+            "satFat": 7,
+            "cholesterol": 115,
+            "sodium": 690,
+            "carbs": 15,
+            "fiber": 1,
+            "sugar": 1,
+            "protein": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "hash-browns",
+      "name": "Hash Browns",
+      "category": "Breakfast",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "6 pieces",
+          "n": {
+            "kcal": 110,
+            "fat": 6,
+            "satFat": 1.5,
+            "cholesterol": 0,
+            "sodium": 360,
+            "carbs": 13,
+            "fiber": 1,
+            "sugar": 1,
+            "protein": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "avocado-toast",
+      "name": "Avocado Toast",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "1 piece",
+          "n": {
+            "kcal": 240,
+            "fat": 11,
+            "satFat": 1.5,
+            "cholesterol": 0,
+            "sodium": 530,
+            "carbs": 34,
+            "fiber": 6,
+            "sugar": 1,
+            "protein": 6
+          }
+        }
+      ]
+    }
+  ]
+}

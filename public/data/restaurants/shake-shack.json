@@ -1,0 +1,2525 @@
+{
+  "id": "shake-shack",
+  "name": "Shake Shack",
+  "colors": [
+    "#6CB33F",
+    "#000000"
+  ],
+  "sources": [
+    {
+      "url": "https://shakeshack.com/document/2451",
+      "official": true,
+      "fetched": "2026-12-07"
+    }
+  ],
+  "categories": [
+    "Burgers",
+    "Chicken",
+    "Flat-Top Dogs",
+    "Fries & Sides",
+    "Shakes & Custard",
+    "Drinks",
+    "Sauces"
+  ],
+  "items": [
+    {
+      "id": "shackburger",
+      "name": "ShackBurger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Single",
+          "n": {
+            "kcal": 500,
+            "fat": 30,
+            "satFat": 12,
+            "carbs": 26,
+            "fiber": 0,
+            "sugar": 6,
+            "protein": 29,
+            "sodium": 1250,
+            "cholesterol": 105
+          }
+        },
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 760,
+            "fat": 48,
+            "satFat": 20,
+            "carbs": 27,
+            "fiber": 0,
+            "sugar": 6,
+            "protein": 51,
+            "sodium": 2280,
+            "cholesterol": 185
+          }
+        },
+        {
+          "label": "Triple",
+          "n": {
+            "kcal": 1020,
+            "fat": 67,
+            "satFat": 28,
+            "carbs": 27,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 74,
+            "sodium": 3310,
+            "cholesterol": 265
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Lettuce wrap instead of bun",
+          "n": {
+            "kcal": -175,
+            "fat": -6,
+            "satFat": -3,
+            "carbs": -23,
+            "fiber": 1,
+            "sugar": -5,
+            "protein": -6,
+            "sodium": -155,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Gluten-free bun instead of potato roll",
+          "n": {
+            "kcal": -20,
+            "fat": -3,
+            "satFat": -3,
+            "carbs": 7,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": -4,
+            "sodium": 180,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Add Bacon (2 slices)",
+          "n": {
+            "kcal": 90,
+            "fat": 7,
+            "satFat": 3,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 6,
+            "sodium": 160,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add American Cheese",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 340,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Avocado",
+          "n": {
+            "kcal": 60,
+            "fat": 5,
+            "satFat": 0.5,
+            "carbs": 3,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 1,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Cherry Peppers",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 470,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "smokeshack",
+      "name": "SmokeShack",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Single",
+          "n": {
+            "kcal": 600,
+            "fat": 38,
+            "satFat": 15,
+            "carbs": 28,
+            "fiber": 2,
+            "sugar": 7,
+            "protein": 36,
+            "sodium": 1880,
+            "cholesterol": 120
+          }
+        },
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 860,
+            "fat": 56,
+            "satFat": 23,
+            "carbs": 28,
+            "fiber": 2,
+            "sugar": 8,
+            "protein": 58,
+            "sodium": 2910,
+            "cholesterol": 205
+          }
+        },
+        {
+          "label": "Triple",
+          "n": {
+            "kcal": 1120,
+            "fat": 74,
+            "satFat": 31,
+            "carbs": 29,
+            "fiber": 2,
+            "sugar": 8,
+            "protein": 80,
+            "sodium": 3930,
+            "cholesterol": 285
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Lettuce wrap instead of bun",
+          "n": {
+            "kcal": -175,
+            "fat": -6,
+            "satFat": -3,
+            "carbs": -23,
+            "fiber": 1,
+            "sugar": -5,
+            "protein": -6,
+            "sodium": -155,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Gluten-free bun instead of potato roll",
+          "n": {
+            "kcal": -20,
+            "fat": -3,
+            "satFat": -3,
+            "carbs": 7,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": -4,
+            "sodium": 180,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Add Bacon (2 slices)",
+          "n": {
+            "kcal": 90,
+            "fat": 7,
+            "satFat": 3,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 6,
+            "sodium": 160,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add American Cheese",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 340,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Avocado",
+          "n": {
+            "kcal": 60,
+            "fat": 5,
+            "satFat": 0.5,
+            "carbs": 3,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 1,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Cherry Peppers",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 470,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "hamburger",
+      "name": "Hamburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Single",
+          "n": {
+            "kcal": 370,
+            "fat": 18,
+            "satFat": 8,
+            "carbs": 24,
+            "fiber": 0,
+            "sugar": 5,
+            "protein": 25,
+            "sodium": 850,
+            "cholesterol": 75
+          }
+        },
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 560,
+            "fat": 30,
+            "satFat": 12,
+            "carbs": 24,
+            "fiber": 0,
+            "sugar": 5,
+            "protein": 44,
+            "sodium": 1540,
+            "cholesterol": 140
+          }
+        },
+        {
+          "label": "Triple",
+          "n": {
+            "kcal": 750,
+            "fat": 43,
+            "satFat": 17,
+            "carbs": 24,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 63,
+            "sodium": 2220,
+            "cholesterol": 205
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Lettuce wrap instead of bun",
+          "n": {
+            "kcal": -175,
+            "fat": -6,
+            "satFat": -3,
+            "carbs": -23,
+            "fiber": 1,
+            "sugar": -5,
+            "protein": -6,
+            "sodium": -155,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Gluten-free bun instead of potato roll",
+          "n": {
+            "kcal": -20,
+            "fat": -3,
+            "satFat": -3,
+            "carbs": 7,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": -4,
+            "sodium": 180,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Add Bacon (2 slices)",
+          "n": {
+            "kcal": 90,
+            "fat": 7,
+            "satFat": 3,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 6,
+            "sodium": 160,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add American Cheese",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 340,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Avocado",
+          "n": {
+            "kcal": 60,
+            "fat": 5,
+            "satFat": 0.5,
+            "carbs": 3,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 1,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Cherry Peppers",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 470,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheeseburger",
+      "name": "Cheeseburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Single",
+          "n": {
+            "kcal": 440,
+            "fat": 24,
+            "satFat": 11,
+            "carbs": 25,
+            "fiber": 0,
+            "sugar": 5,
+            "protein": 29,
+            "sodium": 1200,
+            "cholesterol": 95
+          }
+        },
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 700,
+            "fat": 42,
+            "satFat": 20,
+            "carbs": 25,
+            "fiber": 0,
+            "sugar": 5,
+            "protein": 51,
+            "sodium": 2220,
+            "cholesterol": 175
+          }
+        },
+        {
+          "label": "Triple",
+          "n": {
+            "kcal": 950,
+            "fat": 60,
+            "satFat": 28,
+            "carbs": 26,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 73,
+            "sodium": 3250,
+            "cholesterol": 255
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Lettuce wrap instead of bun",
+          "n": {
+            "kcal": -175,
+            "fat": -6,
+            "satFat": -3,
+            "carbs": -23,
+            "fiber": 1,
+            "sugar": -5,
+            "protein": -6,
+            "sodium": -155,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Gluten-free bun instead of potato roll",
+          "n": {
+            "kcal": -20,
+            "fat": -3,
+            "satFat": -3,
+            "carbs": 7,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": -4,
+            "sodium": 180,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Add Bacon (2 slices)",
+          "n": {
+            "kcal": 90,
+            "fat": 7,
+            "satFat": 3,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 6,
+            "sodium": 160,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add American Cheese",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 340,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Avocado",
+          "n": {
+            "kcal": 60,
+            "fat": 5,
+            "satFat": 0.5,
+            "carbs": 3,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 1,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Cherry Peppers",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 470,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-cheeseburger",
+      "name": "Bacon Cheeseburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Single",
+          "n": {
+            "kcal": 530,
+            "fat": 32,
+            "satFat": 14,
+            "carbs": 25,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 35,
+            "sodium": 1350,
+            "cholesterol": 110
+          }
+        },
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 790,
+            "fat": 50,
+            "satFat": 23,
+            "carbs": 26,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 58,
+            "sodium": 2380,
+            "cholesterol": 195
+          }
+        },
+        {
+          "label": "Triple",
+          "n": {
+            "kcal": 1050,
+            "fat": 68,
+            "satFat": 31,
+            "carbs": 26,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 80,
+            "sodium": 3410,
+            "cholesterol": 275
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Lettuce wrap instead of bun",
+          "n": {
+            "kcal": -175,
+            "fat": -6,
+            "satFat": -3,
+            "carbs": -23,
+            "fiber": 1,
+            "sugar": -5,
+            "protein": -6,
+            "sodium": -155,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Gluten-free bun instead of potato roll",
+          "n": {
+            "kcal": -20,
+            "fat": -3,
+            "satFat": -3,
+            "carbs": 7,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": -4,
+            "sodium": 180,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Add Bacon (2 slices)",
+          "n": {
+            "kcal": 90,
+            "fat": 7,
+            "satFat": 3,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 6,
+            "sodium": 160,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add American Cheese",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 340,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Avocado",
+          "n": {
+            "kcal": 60,
+            "fat": 5,
+            "satFat": 0.5,
+            "carbs": 3,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 1,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Cherry Peppers",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 470,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "avocado-bacon-burger",
+      "name": "Avocado Bacon Burger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Single",
+          "n": {
+            "kcal": 670,
+            "fat": 45,
+            "satFat": 16,
+            "carbs": 30,
+            "fiber": 5,
+            "sugar": 6,
+            "protein": 37,
+            "sodium": 1410,
+            "cholesterol": 120
+          }
+        },
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 920,
+            "fat": 63,
+            "satFat": 24,
+            "carbs": 31,
+            "fiber": 5,
+            "sugar": 6,
+            "protein": 59,
+            "sodium": 2440,
+            "cholesterol": 200
+          }
+        },
+        {
+          "label": "Triple",
+          "n": {
+            "kcal": 1180,
+            "fat": 81,
+            "satFat": 32,
+            "carbs": 31,
+            "fiber": 5,
+            "sugar": 6,
+            "protein": 81,
+            "sodium": 2840,
+            "cholesterol": 285
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Lettuce wrap instead of bun",
+          "n": {
+            "kcal": -175,
+            "fat": -6,
+            "satFat": -3,
+            "carbs": -23,
+            "fiber": 1,
+            "sugar": -5,
+            "protein": -6,
+            "sodium": -155,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Gluten-free bun instead of potato roll",
+          "n": {
+            "kcal": -20,
+            "fat": -3,
+            "satFat": -3,
+            "carbs": 7,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": -4,
+            "sodium": 180,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Add Bacon (2 slices)",
+          "n": {
+            "kcal": 90,
+            "fat": 7,
+            "satFat": 3,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 6,
+            "sodium": 160,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add American Cheese",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 340,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Avocado",
+          "n": {
+            "kcal": 60,
+            "fat": 5,
+            "satFat": 0.5,
+            "carbs": 3,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 1,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Cherry Peppers",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 470,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "big-shack",
+      "name": "Big Shack",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 900,
+            "fat": 56,
+            "satFat": 22,
+            "carbs": 42,
+            "fiber": 4,
+            "sugar": 9,
+            "protein": 56,
+            "sodium": 2860,
+            "cholesterol": 195
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Lettuce wrap instead of bun",
+          "n": {
+            "kcal": -175,
+            "fat": -6,
+            "satFat": -3,
+            "carbs": -23,
+            "fiber": 1,
+            "sugar": -5,
+            "protein": -6,
+            "sodium": -155,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Gluten-free bun instead of potato roll",
+          "n": {
+            "kcal": -20,
+            "fat": -3,
+            "satFat": -3,
+            "carbs": 7,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": -4,
+            "sodium": 180,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Add Bacon (2 slices)",
+          "n": {
+            "kcal": 90,
+            "fat": 7,
+            "satFat": 3,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 6,
+            "sodium": 160,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add American Cheese",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 340,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Avocado",
+          "n": {
+            "kcal": 60,
+            "fat": 5,
+            "satFat": 0.5,
+            "carbs": 3,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 1,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Cherry Peppers",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 470,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "shroom-burger",
+      "name": "'Shroom Burger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 510,
+            "fat": 27,
+            "satFat": 10,
+            "carbs": 49,
+            "fiber": 0,
+            "sugar": 7,
+            "protein": 18,
+            "sodium": 670,
+            "cholesterol": 45
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Lettuce wrap instead of bun",
+          "n": {
+            "kcal": -175,
+            "fat": -6,
+            "satFat": -3,
+            "carbs": -23,
+            "fiber": 1,
+            "sugar": -5,
+            "protein": -6,
+            "sodium": -155,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Gluten-free bun instead of potato roll",
+          "n": {
+            "kcal": -20,
+            "fat": -3,
+            "satFat": -3,
+            "carbs": 7,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": -4,
+            "sodium": 180,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Add Bacon (2 slices)",
+          "n": {
+            "kcal": 90,
+            "fat": 7,
+            "satFat": 3,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 6,
+            "sodium": 160,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add American Cheese",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 340,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Avocado",
+          "n": {
+            "kcal": 60,
+            "fat": 5,
+            "satFat": 0.5,
+            "carbs": 3,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 1,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Cherry Peppers",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 470,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "shack-stack",
+      "name": "Shack Stack",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 770,
+            "fat": 45,
+            "satFat": 18,
+            "carbs": 50,
+            "fiber": 0,
+            "sugar": 7,
+            "protein": 40,
+            "sodium": 1700,
+            "cholesterol": 125
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Lettuce wrap instead of bun",
+          "n": {
+            "kcal": -175,
+            "fat": -6,
+            "satFat": -3,
+            "carbs": -23,
+            "fiber": 1,
+            "sugar": -5,
+            "protein": -6,
+            "sodium": -155,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Gluten-free bun instead of potato roll",
+          "n": {
+            "kcal": -20,
+            "fat": -3,
+            "satFat": -3,
+            "carbs": 7,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": -4,
+            "sodium": 180,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Add Bacon (2 slices)",
+          "n": {
+            "kcal": 90,
+            "fat": 7,
+            "satFat": 3,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 6,
+            "sodium": 160,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add American Cheese",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 340,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Avocado",
+          "n": {
+            "kcal": 60,
+            "fat": 5,
+            "satFat": 0.5,
+            "carbs": 3,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 1,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Cherry Peppers",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 470,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "veggie-shack",
+      "name": "Veggie Shack",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Single",
+          "n": {
+            "kcal": 630,
+            "fat": 31,
+            "satFat": 16,
+            "carbs": 53,
+            "fiber": 2,
+            "sugar": 8,
+            "protein": 20,
+            "sodium": 1630,
+            "cholesterol": 40
+          }
+        },
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 910,
+            "fat": 41,
+            "satFat": 27,
+            "carbs": 73,
+            "fiber": 3,
+            "sugar": 10,
+            "protein": 31,
+            "sodium": 2730,
+            "cholesterol": 55
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Lettuce wrap instead of bun",
+          "n": {
+            "kcal": -175,
+            "fat": -6,
+            "satFat": -3,
+            "carbs": -23,
+            "fiber": 1,
+            "sugar": -5,
+            "protein": -6,
+            "sodium": -155,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Gluten-free bun instead of potato roll",
+          "n": {
+            "kcal": -20,
+            "fat": -3,
+            "satFat": -3,
+            "carbs": 7,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": -4,
+            "sodium": 180,
+            "cholesterol": -10
+          }
+        },
+        {
+          "label": "Add Bacon (2 slices)",
+          "n": {
+            "kcal": 90,
+            "fat": 7,
+            "satFat": 3,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 6,
+            "sodium": 160,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add American Cheese",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 4,
+            "sodium": 340,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Avocado",
+          "n": {
+            "kcal": 60,
+            "fat": 5,
+            "satFat": 0.5,
+            "carbs": 3,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 1,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 1,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Cherry Peppers",
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 470,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "grilled-cheese",
+      "name": "Grilled Cheese",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 320,
+            "fat": 18,
+            "satFat": 10,
+            "carbs": 25,
+            "fiber": 0,
+            "sugar": 5,
+            "protein": 14,
+            "sodium": 850,
+            "cholesterol": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "blt",
+      "name": "BLT",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 500,
+            "fat": 34,
+            "satFat": 10,
+            "carbs": 28,
+            "fiber": 3,
+            "sugar": 7,
+            "protein": 20,
+            "sodium": 610,
+            "cholesterol": 65
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-shack",
+      "name": "Chicken Shack",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 550,
+            "fat": 31,
+            "satFat": 7,
+            "carbs": 34,
+            "fiber": 0,
+            "sugar": 6,
+            "protein": 33,
+            "sodium": 1170,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "avocado-bacon-chicken",
+      "name": "Avocado Bacon Chicken",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 670,
+            "fat": 41,
+            "satFat": 10,
+            "carbs": 35,
+            "fiber": 3,
+            "sugar": 6,
+            "protein": 40,
+            "sodium": 1350,
+            "cholesterol": 130
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-bites",
+      "name": "Chicken Bites",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6 piece",
+          "n": {
+            "kcal": 350,
+            "fat": 18,
+            "satFat": 3.5,
+            "carbs": 28,
+            "fiber": 2,
+            "sugar": 1,
+            "protein": 18,
+            "sodium": 980,
+            "cholesterol": 45
+          }
+        },
+        {
+          "label": "10 piece",
+          "n": {
+            "kcal": 580,
+            "fat": 30,
+            "satFat": 6,
+            "carbs": 47,
+            "fiber": 3,
+            "sugar": 2,
+            "protein": 31,
+            "sodium": 1640,
+            "cholesterol": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "hot-dog",
+      "name": "Hot Dog",
+      "category": "Flat-Top Dogs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 350,
+            "fat": 22,
+            "satFat": 10,
+            "carbs": 25,
+            "fiber": 0,
+            "sugar": 6,
+            "protein": 16,
+            "sodium": 800,
+            "cholesterol": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheese-dog",
+      "name": "Cheese Dog",
+      "category": "Flat-Top Dogs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 450,
+            "fat": 31,
+            "satFat": 15,
+            "carbs": 25,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 19,
+            "sodium": 910,
+            "cholesterol": 85
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-cheese-dog",
+      "name": "Bacon Cheese Dog",
+      "category": "Flat-Top Dogs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 540,
+            "fat": 38,
+            "satFat": 18,
+            "carbs": 26,
+            "fiber": 2,
+            "sugar": 7,
+            "protein": 25,
+            "sodium": 1070,
+            "cholesterol": 105
+          }
+        }
+      ]
+    },
+    {
+      "id": "fries",
+      "name": "Fries",
+      "category": "Fries & Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 470,
+            "fat": 22,
+            "satFat": 4.5,
+            "carbs": 63,
+            "fiber": 7,
+            "sugar": 1,
+            "protein": 6,
+            "sodium": 740,
+            "cholesterol": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheese-fries",
+      "name": "Cheese Fries",
+      "category": "Fries & Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 710,
+            "fat": 44,
+            "satFat": 19,
+            "carbs": 64,
+            "fiber": 7,
+            "sugar": 1,
+            "protein": 12,
+            "sodium": 1020,
+            "cholesterol": 95
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-cheese-fries",
+      "name": "Bacon Cheese Fries",
+      "category": "Fries & Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 850,
+            "fat": 55,
+            "satFat": 23,
+            "carbs": 65,
+            "fiber": 6,
+            "sugar": 1,
+            "protein": 21,
+            "sodium": 1260,
+            "cholesterol": 125
+          }
+        }
+      ]
+    },
+    {
+      "id": "onion-rings",
+      "name": "Beer Battered Onion Rings",
+      "category": "Fries & Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 570,
+            "fat": 33,
+            "satFat": 6,
+            "carbs": 64,
+            "fiber": 4,
+            "sugar": 7,
+            "protein": 6,
+            "sodium": 670,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "vanilla-shake",
+      "name": "Vanilla Shake",
+      "category": "Shakes & Custard",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 680,
+            "fat": 36,
+            "satFat": 22,
+            "carbs": 72,
+            "fiber": 0,
+            "sugar": 71,
+            "protein": 18,
+            "sodium": 430,
+            "cholesterol": 235
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Whipped Cream",
+          "n": {
+            "kcal": 70,
+            "fat": 5,
+            "satFat": 3.5,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 1,
+            "sodium": 20,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Malt",
+          "n": {
+            "kcal": 90,
+            "fat": 1,
+            "satFat": 0.5,
+            "carbs": 19,
+            "fiber": 0,
+            "sugar": 16,
+            "protein": 2,
+            "sodium": 70,
+            "cholesterol": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-shake",
+      "name": "Chocolate Shake",
+      "category": "Shakes & Custard",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 750,
+            "fat": 45,
+            "satFat": 27,
+            "carbs": 76,
+            "fiber": 0,
+            "sugar": 69,
+            "protein": 16,
+            "sodium": 310,
+            "cholesterol": 255
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Whipped Cream",
+          "n": {
+            "kcal": 70,
+            "fat": 5,
+            "satFat": 3.5,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 1,
+            "sodium": 20,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Malt",
+          "n": {
+            "kcal": 90,
+            "fat": 1,
+            "satFat": 0.5,
+            "carbs": 19,
+            "fiber": 0,
+            "sugar": 16,
+            "protein": 2,
+            "sodium": 70,
+            "cholesterol": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-and-white-shake",
+      "name": "Black & White Shake",
+      "category": "Shakes & Custard",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 770,
+            "fat": 42,
+            "satFat": 26,
+            "carbs": 80,
+            "fiber": 0,
+            "sugar": 76,
+            "protein": 19,
+            "sodium": 460,
+            "cholesterol": 245
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Whipped Cream",
+          "n": {
+            "kcal": 70,
+            "fat": 5,
+            "satFat": 3.5,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 1,
+            "sodium": 20,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Malt",
+          "n": {
+            "kcal": 90,
+            "fat": 1,
+            "satFat": 0.5,
+            "carbs": 19,
+            "fiber": 0,
+            "sugar": 16,
+            "protein": 2,
+            "sodium": 70,
+            "cholesterol": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "strawberry-shake",
+      "name": "Strawberry Shake",
+      "category": "Shakes & Custard",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 690,
+            "fat": 35,
+            "satFat": 21,
+            "carbs": 77,
+            "fiber": 0,
+            "sugar": 75,
+            "protein": 17,
+            "sodium": 430,
+            "cholesterol": 230
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Whipped Cream",
+          "n": {
+            "kcal": 70,
+            "fat": 5,
+            "satFat": 3.5,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 1,
+            "sodium": 20,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Malt",
+          "n": {
+            "kcal": 90,
+            "fat": 1,
+            "satFat": 0.5,
+            "carbs": 19,
+            "fiber": 0,
+            "sugar": 16,
+            "protein": 2,
+            "sodium": 70,
+            "cholesterol": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "cookies-and-cream-shake",
+      "name": "Cookies & Cream Shake",
+      "category": "Shakes & Custard",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 850,
+            "fat": 44,
+            "satFat": 24,
+            "carbs": 98,
+            "fiber": 0,
+            "sugar": 86,
+            "protein": 19,
+            "sodium": 580,
+            "cholesterol": 235
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Whipped Cream",
+          "n": {
+            "kcal": 70,
+            "fat": 5,
+            "satFat": 3.5,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 1,
+            "sodium": 20,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Malt",
+          "n": {
+            "kcal": 90,
+            "fat": 1,
+            "satFat": 0.5,
+            "carbs": 19,
+            "fiber": 0,
+            "sugar": 16,
+            "protein": 2,
+            "sodium": 70,
+            "cholesterol": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "coffee-shake",
+      "name": "Coffee Shake",
+      "category": "Shakes & Custard",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 700,
+            "fat": 36,
+            "satFat": 22,
+            "carbs": 76,
+            "fiber": 0,
+            "sugar": 72,
+            "protein": 19,
+            "sodium": 430,
+            "cholesterol": 240,
+            "caffeine": 211.1
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Whipped Cream",
+          "n": {
+            "kcal": 70,
+            "fat": 5,
+            "satFat": 3.5,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 1,
+            "sodium": 20,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Malt",
+          "n": {
+            "kcal": 90,
+            "fat": 1,
+            "satFat": 0.5,
+            "carbs": 19,
+            "fiber": 0,
+            "sugar": 16,
+            "protein": 2,
+            "sodium": 70,
+            "cholesterol": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "root-beer-float",
+      "name": "Root Beer Float",
+      "category": "Shakes & Custard",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 470,
+            "fat": 15,
+            "satFat": 9,
+            "carbs": 75,
+            "fiber": 0,
+            "sugar": 75,
+            "protein": 7,
+            "sodium": 250,
+            "cholesterol": 105
+          }
+        }
+      ]
+    },
+    {
+      "id": "vanilla-custard-cup",
+      "name": "Vanilla Frozen Custard Cup",
+      "category": "Shakes & Custard",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Single",
+          "n": {
+            "kcal": 280,
+            "fat": 15,
+            "satFat": 9,
+            "carbs": 30,
+            "fiber": 0,
+            "sugar": 30,
+            "protein": 7,
+            "sodium": 180,
+            "cholesterol": 100
+          }
+        },
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 450,
+            "fat": 24,
+            "satFat": 14,
+            "carbs": 49,
+            "fiber": 0,
+            "sugar": 48,
+            "protein": 11,
+            "sodium": 280,
+            "cholesterol": 165
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-custard-cup",
+      "name": "Chocolate Frozen Custard Cup",
+      "category": "Shakes & Custard",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Single",
+          "n": {
+            "kcal": 310,
+            "fat": 19,
+            "satFat": 11,
+            "carbs": 32,
+            "fiber": 0,
+            "sugar": 29,
+            "protein": 6,
+            "sodium": 120,
+            "cholesterol": 110
+          }
+        },
+        {
+          "label": "Double",
+          "n": {
+            "kcal": 490,
+            "fat": 30,
+            "satFat": 18,
+            "carbs": 51,
+            "fiber": 0,
+            "sugar": 47,
+            "protein": 9,
+            "sodium": 190,
+            "cholesterol": 175
+          }
+        }
+      ]
+    },
+    {
+      "id": "lemonade",
+      "name": "Lemonade",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 160,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 43,
+            "fiber": 0,
+            "sugar": 40,
+            "protein": 0,
+            "sodium": 10,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 270,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 70,
+            "fiber": 0,
+            "sugar": 66,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "fifty-fifty",
+      "name": "Fifty-Fifty",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 80,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 22,
+            "fiber": 0,
+            "sugar": 20,
+            "protein": 0,
+            "sodium": 10,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 140,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 36,
+            "fiber": 0,
+            "sugar": 33,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweetened-iced-tea",
+      "name": "Sweetened Iced Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 110,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 28,
+            "fiber": 0,
+            "sugar": 27,
+            "protein": 0,
+            "sodium": 10,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 45,
+            "fiber": 0,
+            "sugar": 44,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "unsweetened-iced-tea",
+      "name": "Unsweetened Iced Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 10,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "coca-cola",
+      "name": "Coca-Cola",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 140,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 39,
+            "fiber": 0,
+            "sugar": 39,
+            "protein": 0,
+            "sodium": 45,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 210,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 58,
+            "fiber": 0,
+            "sugar": 58,
+            "protein": 0,
+            "sodium": 65,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "diet-coke",
+      "name": "Diet Coke",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 60,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "coke-zero",
+      "name": "Coke Zero",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 60,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 140,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 36,
+            "fiber": 0,
+            "sugar": 32,
+            "protein": 0,
+            "sodium": 30,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 240,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 60,
+            "fiber": 0,
+            "sugar": 53,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "dr-pepper",
+      "name": "Dr Pepper",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 150,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 40,
+            "fiber": 0,
+            "sugar": 38,
+            "protein": 0,
+            "sodium": 60,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 220,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 59,
+            "fiber": 0,
+            "sugar": 58,
+            "protein": 0,
+            "sodium": 90,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "shack-sauce",
+      "name": "Shack Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "n": {
+            "kcal": 60,
+            "fat": 6,
+            "satFat": 1,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 60,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ranch",
+      "name": "Ranch",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "n": {
+            "kcal": 140,
+            "fat": 14,
+            "satFat": 1.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 1,
+            "sodium": 250,
+            "cholesterol": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "honey-mustard",
+      "name": "Honey Mustard",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "n": {
+            "kcal": 180,
+            "fat": 19,
+            "satFat": 2.5,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 1,
+            "sodium": 230,
+            "cholesterol": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "bbq-sauce",
+      "name": "BBQ Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "n": {
+            "kcal": 70,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 16,
+            "fiber": 0,
+            "sugar": 14,
+            "protein": 1,
+            "sodium": 380,
+            "cholesterol": 0
+          }
+        }
+      ]
+    }
+  ]
+}

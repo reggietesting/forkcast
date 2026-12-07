@@ -31,7 +31,7 @@ export function defaultPortion(food: Food): Portion {
 }
 
 export function SourceBadge(props: { food: Food }) {
-  const map: Record<Food['source'], string> = { local: 'USDA', usda: 'USDA', off: 'OFF', custom: 'MINE', recipe: 'RECIPE', quick: 'QUICK' }
+  const map: Record<Food['source'], string> = { local: 'USDA', usda: 'USDA', off: 'OFF', custom: 'MINE', recipe: 'RECIPE', quick: 'QUICK', restaurant: 'MENU' }
   return <span className="badge-src">{map[props.food.source]}</span>
 }
 

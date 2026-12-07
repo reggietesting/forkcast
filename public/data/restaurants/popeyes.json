@@ -1,0 +1,1088 @@
+{
+  "id": "popeyes",
+  "name": "Popeyes",
+  "colors": [
+    "#FF7D00",
+    "#C8102E"
+  ],
+  "sources": [
+    {
+      "url": "https://plk-use1-prod.sites.rbictg.com/nutrition/PLK_Nutrition.pdf",
+      "official": true,
+      "fetched": "2026-12-07",
+      "sourceDate": "2026-11"
+    }
+  ],
+  "categories": [
+    "Signature Chicken",
+    "Tenders",
+    "Wings",
+    "Sandwiches & Wraps",
+    "Seafood",
+    "Sides",
+    "Breakfast",
+    "Sauces",
+    "Drinks",
+    "Desserts"
+  ],
+  "items": [
+    {
+      "id": "signature-chicken-breast",
+      "name": "Signature Chicken Breast (Classic or Spicy)",
+      "category": "Signature Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 piece",
+          "n": {
+            "kcal": 620,
+            "fat": 30,
+            "satFat": 16,
+            "carbs": 17,
+            "fiber": 2,
+            "sugar": 1,
+            "protein": 52,
+            "sodium": 1780,
+            "cholesterol": 180
+          }
+        }
+      ]
+    },
+    {
+      "id": "signature-chicken-thigh",
+      "name": "Signature Chicken Thigh (Classic or Spicy)",
+      "category": "Signature Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 piece",
+          "n": {
+            "kcal": 490,
+            "fat": 34,
+            "satFat": 15,
+            "carbs": 18,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 25,
+            "sodium": 1120,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "signature-chicken-leg",
+      "name": "Signature Chicken Leg (Classic or Spicy)",
+      "category": "Signature Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 piece",
+          "n": {
+            "kcal": 200,
+            "fat": 12,
+            "satFat": 6,
+            "carbs": 9,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 15,
+            "sodium": 540,
+            "cholesterol": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "signature-chicken-wing",
+      "name": "Signature Chicken Wing (Classic or Spicy)",
+      "category": "Signature Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 piece",
+          "n": {
+            "kcal": 220,
+            "fat": 15,
+            "satFat": 6,
+            "carbs": 11,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 14,
+            "sodium": 630,
+            "cholesterol": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "tenders",
+      "name": "Tenders (Classic or Spicy)",
+      "category": "Tenders",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "3 Pieces",
+          "n": {
+            "kcal": 390,
+            "fat": 19,
+            "satFat": 9,
+            "carbs": 25,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 35,
+            "sodium": 1700,
+            "cholesterol": 100
+          }
+        },
+        {
+          "label": "5 Pieces",
+          "n": {
+            "kcal": 650,
+            "fat": 32,
+            "satFat": 15,
+            "carbs": 41,
+            "fiber": 2,
+            "sugar": 1,
+            "protein": 58,
+            "sodium": 2840,
+            "cholesterol": 170
+          }
+        }
+      ]
+    },
+    {
+      "id": "blackened-tenders",
+      "name": "Blackened Tenders",
+      "category": "Tenders",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "3 Pieces",
+          "n": {
+            "kcal": 170,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 2,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 28,
+            "sodium": 860,
+            "cholesterol": 80
+          }
+        },
+        {
+          "label": "5 Pieces",
+          "n": {
+            "kcal": 280,
+            "fat": 9,
+            "satFat": 4,
+            "carbs": 4,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 47,
+            "sodium": 1430,
+            "cholesterol": 140
+          }
+        }
+      ]
+    },
+    {
+      "id": "classic-wings",
+      "name": "Classic Bone-In Wings",
+      "category": "Wings",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6 Pieces",
+          "n": {
+            "kcal": 640,
+            "fat": 38,
+            "satFat": 15,
+            "carbs": 40,
+            "fiber": 3,
+            "sugar": 1,
+            "protein": 35,
+            "sodium": 2430,
+            "cholesterol": 195
+          }
+        }
+      ]
+    },
+    {
+      "id": "ghost-pepper-wings",
+      "name": "Ghost Pepper Bone-In Wings",
+      "category": "Wings",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6 Pieces",
+          "n": {
+            "kcal": 650,
+            "fat": 38,
+            "satFat": 15,
+            "carbs": 42,
+            "fiber": 3,
+            "sugar": 1,
+            "protein": 35,
+            "sodium": 2930,
+            "cholesterol": 195
+          }
+        }
+      ]
+    },
+    {
+      "id": "honey-bbq-wings",
+      "name": "Honey BBQ Bone-In Wings",
+      "category": "Wings",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6 Pieces",
+          "n": {
+            "kcal": 850,
+            "fat": 38,
+            "satFat": 15,
+            "carbs": 90,
+            "fiber": 3,
+            "sugar": 48,
+            "protein": 36,
+            "sodium": 3510,
+            "cholesterol": 195
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-spicy-wings",
+      "name": "Sweet & Spicy Bone-In Wings",
+      "category": "Wings",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6 Pieces",
+          "n": {
+            "kcal": 870,
+            "fat": 38,
+            "satFat": 15,
+            "carbs": 96,
+            "fiber": 3,
+            "sugar": 50,
+            "protein": 36,
+            "sodium": 3810,
+            "cholesterol": 195
+          }
+        }
+      ]
+    },
+    {
+      "id": "classic-chicken-sandwich",
+      "name": "Classic Chicken Sandwich",
+      "category": "Sandwiches & Wraps",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 700,
+            "fat": 42,
+            "satFat": 14,
+            "carbs": 50,
+            "fiber": 2,
+            "sugar": 8,
+            "protein": 28,
+            "sodium": 1440,
+            "cholesterol": 90
+          }
+        }
+      ]
+    },
+    {
+      "id": "spicy-chicken-sandwich",
+      "name": "Spicy Chicken Sandwich",
+      "category": "Sandwiches & Wraps",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 700,
+            "fat": 42,
+            "satFat": 14,
+            "carbs": 50,
+            "fiber": 2,
+            "sugar": 8,
+            "protein": 28,
+            "sodium": 1470,
+            "cholesterol": 90
+          }
+        }
+      ]
+    },
+    {
+      "id": "classic-tender-wrap",
+      "name": "Classic Tender Wrap",
+      "category": "Sandwiches & Wraps",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 480,
+            "fat": 32,
+            "satFat": 10,
+            "carbs": 31,
+            "fiber": 2,
+            "sugar": 2,
+            "protein": 19,
+            "sodium": 1260,
+            "cholesterol": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "spicy-tender-wrap",
+      "name": "Spicy Tender Wrap",
+      "category": "Sandwiches & Wraps",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 480,
+            "fat": 31,
+            "satFat": 10,
+            "carbs": 32,
+            "fiber": 2,
+            "sugar": 2,
+            "protein": 19,
+            "sodium": 1320,
+            "cholesterol": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "blackened-ranch-wrap",
+      "name": "Classic Tender Blackened Ranch Wrap",
+      "category": "Sandwiches & Wraps",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 430,
+            "fat": 25,
+            "satFat": 9,
+            "carbs": 32,
+            "fiber": 2,
+            "sugar": 3,
+            "protein": 19,
+            "sodium": 1340,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "butterfly-shrimp",
+      "name": "Butterfly Shrimp",
+      "category": "Seafood",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "8 Pieces",
+          "n": {
+            "kcal": 360,
+            "fat": 21,
+            "satFat": 9,
+            "carbs": 30,
+            "fiber": 2,
+            "sugar": 1,
+            "protein": 14,
+            "sodium": 1140,
+            "cholesterol": 80
+          }
+        }
+      ]
+    },
+    {
+      "id": "cajun-fries",
+      "name": "Cajun Fries",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 270,
+            "fat": 15,
+            "satFat": 7,
+            "carbs": 31,
+            "fiber": 3,
+            "sugar": 0,
+            "protein": 3,
+            "sodium": 620,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 740,
+            "fat": 41,
+            "satFat": 18,
+            "carbs": 86,
+            "fiber": 8,
+            "sugar": 1,
+            "protein": 9,
+            "sodium": 1720,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "mac-and-cheese",
+      "name": "Homestyle Mac & Cheese",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 280,
+            "fat": 20,
+            "satFat": 10,
+            "carbs": 16,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 11,
+            "sodium": 510,
+            "cholesterol": 60
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 850,
+            "fat": 63,
+            "satFat": 36,
+            "carbs": 48,
+            "fiber": 1,
+            "sugar": 9,
+            "protein": 33,
+            "sodium": 1540,
+            "cholesterol": 180
+          }
+        }
+      ]
+    },
+    {
+      "id": "mashed-potatoes",
+      "name": "Mashed Potatoes with Cajun Gravy",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 110,
+            "fat": 6,
+            "satFat": 0,
+            "carbs": 13,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 3,
+            "sodium": 750,
+            "cholesterol": 5
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 310,
+            "fat": 14,
+            "satFat": 4,
+            "carbs": 39,
+            "fiber": 4,
+            "sugar": 2,
+            "protein": 7,
+            "sodium": 2190,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "red-beans-and-rice",
+      "name": "Red Beans & Rice",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 260,
+            "fat": 16,
+            "satFat": 4,
+            "carbs": 29,
+            "fiber": 6,
+            "sugar": 1,
+            "protein": 7,
+            "sodium": 580,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 640,
+            "fat": 40,
+            "satFat": 9,
+            "carbs": 73,
+            "fiber": 13,
+            "sugar": 2,
+            "protein": 18,
+            "sodium": 1420,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "coleslaw",
+      "name": "Coleslaw",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 160,
+            "fat": 12,
+            "satFat": 2,
+            "carbs": 12,
+            "fiber": 2,
+            "sugar": 10,
+            "protein": 1,
+            "sodium": 210,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 480,
+            "fat": 37,
+            "satFat": 6,
+            "carbs": 37,
+            "fiber": 6,
+            "sugar": 30,
+            "protein": 3,
+            "sodium": 620,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "cajun-rice",
+      "name": "Cajun Rice",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 230,
+            "fat": 10,
+            "satFat": 4,
+            "carbs": 27,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 9,
+            "sodium": 560,
+            "cholesterol": 35
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 780,
+            "fat": 26,
+            "satFat": 11,
+            "carbs": 107,
+            "fiber": 4,
+            "sugar": 1,
+            "protein": 31,
+            "sodium": 1650,
+            "cholesterol": 105
+          }
+        }
+      ]
+    },
+    {
+      "id": "biscuit",
+      "name": "Biscuit",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "1 biscuit",
+          "n": {
+            "kcal": 230,
+            "fat": 14,
+            "satFat": 6,
+            "carbs": 24,
+            "fiber": 1,
+            "sugar": 2,
+            "protein": 3,
+            "sodium": 520,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-biscuit",
+      "name": "Chicken Biscuit",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 490,
+            "fat": 26,
+            "satFat": 14,
+            "carbs": 47,
+            "fiber": 1,
+            "sugar": 2,
+            "protein": 17,
+            "sodium": 1280,
+            "cholesterol": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sausage-biscuit",
+      "name": "Sausage Biscuit",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 540,
+            "fat": 36,
+            "satFat": 18,
+            "carbs": 41,
+            "fiber": 1,
+            "sugar": 2,
+            "protein": 13,
+            "sodium": 1100,
+            "cholesterol": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "egg-sausage-biscuit",
+      "name": "Egg & Sausage Biscuit",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 690,
+            "fat": 45,
+            "satFat": 22,
+            "carbs": 43,
+            "fiber": 1,
+            "sugar": 2,
+            "protein": 20,
+            "sodium": 1520,
+            "cholesterol": 160
+          }
+        }
+      ]
+    },
+    {
+      "id": "hash-rounds",
+      "name": "Hash Rounds",
+      "category": "Breakfast",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 360,
+            "fat": 20,
+            "satFat": 9,
+            "carbs": 41,
+            "fiber": 4,
+            "sugar": 0,
+            "protein": 3,
+            "sodium": 450,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "bayou-buffalo",
+      "name": "Bayou Buffalo",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "n": {
+            "kcal": 50,
+            "fat": 5,
+            "satFat": 1,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "boldbq",
+      "name": "BoldBQ",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "n": {
+            "kcal": 60,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 14,
+            "fiber": 0,
+            "sugar": 11,
+            "protein": 0,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "blackened-ranch",
+      "name": "Blackened Ranch",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "n": {
+            "kcal": 110,
+            "fat": 11,
+            "satFat": 2,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 230,
+            "cholesterol": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "buttermilk-ranch",
+      "name": "Buttermilk Ranch",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "n": {
+            "kcal": 130,
+            "fat": 14,
+            "satFat": 2,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "mardi-gras-mustard",
+      "name": "Mardi Gras Mustard",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "n": {
+            "kcal": 90,
+            "fat": 8,
+            "satFat": 1,
+            "carbs": 4,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 1,
+            "sodium": 210,
+            "cholesterol": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-heat",
+      "name": "Sweet Heat",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "n": {
+            "kcal": 70,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 19,
+            "fiber": 0,
+            "sugar": 16,
+            "protein": 0,
+            "sodium": 290,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "wild-honey-mustard",
+      "name": "Wild Honey Mustard",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "n": {
+            "kcal": 110,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "coke",
+      "name": "Coca-Cola",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 240,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 65,
+            "fiber": 0,
+            "sugar": 65,
+            "protein": 0,
+            "sodium": 60,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "diet-coke",
+      "name": "Diet Coke",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 80,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 230,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 61,
+            "fiber": 0,
+            "sugar": 61,
+            "protein": 0,
+            "sodium": 115,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "dr-pepper",
+      "name": "Dr Pepper",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 240,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 65,
+            "fiber": 0,
+            "sugar": 64,
+            "protein": 0,
+            "sodium": 75,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-tea",
+      "name": "Sweet Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 180,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 45,
+            "fiber": 0,
+            "sugar": 45,
+            "protein": 0,
+            "sodium": 10,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "unsweetened-tea",
+      "name": "Unsweetened Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 10,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "minute-maid-lemonade",
+      "name": "Minute Maid Lemonade",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 270,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 71,
+            "fiber": 0,
+            "sugar": 68,
+            "protein": 0,
+            "sodium": 190,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-apple-pie",
+      "name": "Cinnamon Apple Pie",
+      "category": "Desserts",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 pie",
+          "n": {
+            "kcal": 280,
+            "fat": 14,
+            "satFat": 7,
+            "carbs": 35,
+            "fiber": 2,
+            "sugar": 14,
+            "protein": 3,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "strawberry-cream-cheese-pie",
+      "name": "Strawberry & Cream Cheese Pie",
+      "category": "Desserts",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 pie",
+          "n": {
+            "kcal": 300,
+            "fat": 17,
+            "satFat": 9,
+            "carbs": 34,
+            "fiber": 1,
+            "sugar": 11,
+            "protein": 4,
+            "sodium": 290,
+            "cholesterol": 10
+          }
+        }
+      ]
+    }
+  ]
+}

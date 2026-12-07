@@ -1,0 +1,4535 @@
+{
+  "id": "five-guys",
+  "name": "Five Guys",
+  "colors": [
+    "#D21033",
+    "#FFFFFF"
+  ],
+  "sources": [
+    {
+      "url": "https://www.fiveguys.com/wp-content/uploads/2026/09/Five-Guys-US-Nutrition-Allergen-Guide-English-September-2026.pdf",
+      "official": true,
+      "fetched": "2026-12-07",
+      "sourceDate": "2026-09-01"
+    },
+    {
+      "url": "https://www.fiveguys.com/menu/burgers",
+      "official": true,
+      "fetched": "2026-12-07"
+    },
+    {
+      "url": "https://www.fiveguys.com/menu/dogs",
+      "official": true,
+      "fetched": "2026-12-07"
+    },
+    {
+      "url": "https://www.fiveguys.com/menu/sandwiches",
+      "official": true,
+      "fetched": "2026-12-07"
+    }
+  ],
+  "categories": [
+    "Burgers",
+    "Hot Dogs",
+    "Sandwiches",
+    "Fries",
+    "Shakes",
+    "Drinks",
+    "Sauces"
+  ],
+  "items": [
+    {
+      "id": "hamburger",
+      "name": "Hamburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 840
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheeseburger",
+      "name": "Cheeseburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 980
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-burger",
+      "name": "Bacon Burger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 920
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-cheeseburger",
+      "name": "Bacon Cheeseburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 1060
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "little-hamburger",
+      "name": "Little Hamburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 540
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "little-cheeseburger",
+      "name": "Little Cheeseburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 610
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "little-bacon-burger",
+      "name": "Little Bacon Burger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 620
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "little-bacon-cheeseburger",
+      "name": "Little Bacon Cheeseburger",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 690
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "hot-dog",
+      "name": "Hot Dog",
+      "category": "Hot Dogs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 520
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheese-dog",
+      "name": "Cheese Dog",
+      "category": "Hot Dogs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 590
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-dog",
+      "name": "Bacon Dog",
+      "category": "Hot Dogs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 600
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-cheese-dog",
+      "name": "Bacon Cheese Dog",
+      "category": "Hot Dogs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 670
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "veggie-sandwich",
+      "name": "Veggie Sandwich",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 265
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheese-veggie-sandwich",
+      "name": "Cheese Veggie Sandwich",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 415
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "grilled-cheese",
+      "name": "Grilled Cheese",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 470
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "blt",
+      "name": "BLT",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "n": {
+            "kcal": 600
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Cheese (1 slice)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 3.5,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 4,
+            "sodium": 300,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Add Bacon (2 pieces)",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Mayo",
+          "n": {
+            "kcal": 111,
+            "fat": 11,
+            "satFat": 1.5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Add Ketchup",
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Mustard",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Relish",
+          "n": {
+            "kcal": 16,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Onions / Grilled Onions",
+          "n": {
+            "kcal": 11,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Lettuce",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Pickles",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 260,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Tomatoes",
+          "n": {
+            "kcal": 8,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 3,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Grilled Mushrooms",
+          "n": {
+            "kcal": 6,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Jalapeño Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Green Peppers",
+          "n": {
+            "kcal": 3,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0.5,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 1,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add A.1. Sauce",
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add BBQ Sauce",
+          "n": {
+            "kcal": 49,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 15,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 0.5,
+            "sodium": 400,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Hot Sauce",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "five-guys-style-fries",
+      "name": "Five Guys Style Fries",
+      "category": "Fries",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Little",
+          "grams": 227,
+          "n": {
+            "kcal": 526,
+            "fat": 23,
+            "satFat": 4,
+            "carbs": 72,
+            "fiber": 8,
+            "sugar": 2,
+            "protein": 8,
+            "sodium": 531,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "grams": 411,
+          "n": {
+            "kcal": 953,
+            "fat": 41,
+            "satFat": 7,
+            "carbs": 131,
+            "fiber": 15,
+            "sugar": 4,
+            "protein": 15,
+            "sodium": 962,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "grams": 567,
+          "n": {
+            "kcal": 1314,
+            "fat": 57,
+            "satFat": 10,
+            "carbs": 181,
+            "fiber": 21,
+            "sugar": 6,
+            "protein": 20,
+            "sodium": 1327,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cajun-style-fries",
+      "name": "Cajun Style Fries",
+      "category": "Fries",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Little",
+          "grams": 232,
+          "n": {
+            "kcal": 540,
+            "fat": 28,
+            "satFat": 4,
+            "carbs": 75,
+            "fiber": 8,
+            "sugar": 2,
+            "protein": 8,
+            "sodium": 862,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "grams": 416,
+          "n": {
+            "kcal": 967,
+            "fat": 41,
+            "satFat": 7,
+            "carbs": 134,
+            "fiber": 15,
+            "sugar": 4,
+            "protein": 15,
+            "sodium": 1293,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "grams": 572,
+          "n": {
+            "kcal": 1328,
+            "fat": 57,
+            "satFat": 10,
+            "carbs": 184,
+            "fiber": 21,
+            "sugar": 6,
+            "protein": 20,
+            "sodium": 1658,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "milkshake",
+      "name": "Milkshake (Vanilla base)",
+      "category": "Shakes",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 315,
+          "n": {
+            "kcal": 524,
+            "fat": 25,
+            "satFat": 16,
+            "carbs": 65,
+            "fiber": 0,
+            "sugar": 64,
+            "protein": 10,
+            "sodium": 317,
+            "cholesterol": 96
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Whipped Cream",
+          "n": {
+            "kcal": 7,
+            "fat": 1.5,
+            "satFat": 1,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 5
+          }
+        },
+        {
+          "label": "Add Bacon",
+          "n": {
+            "kcal": 70,
+            "fat": 6,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 210,
+            "cholesterol": 15
+          }
+        },
+        {
+          "label": "Add Banana",
+          "n": {
+            "kcal": 174,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 43,
+            "fiber": 2,
+            "sugar": 33,
+            "protein": 0.5,
+            "sodium": 31,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Chocolate",
+          "n": {
+            "kcal": 133,
+            "fat": 2,
+            "satFat": 2,
+            "carbs": 30,
+            "fiber": 2,
+            "sugar": 22,
+            "protein": 2,
+            "sodium": 30,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Coffee",
+          "n": {
+            "kcal": 27,
+            "fat": 0.5,
+            "satFat": 0,
+            "carbs": 7,
+            "fiber": 0.5,
+            "sugar": 1,
+            "protein": 0.5,
+            "sodium": 105,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Oreo Cookie Pieces",
+          "n": {
+            "kcal": 120,
+            "fat": 5,
+            "satFat": 1,
+            "carbs": 18,
+            "fiber": 0.5,
+            "sugar": 10,
+            "protein": 1,
+            "sodium": 86,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Oreo Crème",
+          "n": {
+            "kcal": 320,
+            "fat": 25,
+            "satFat": 7,
+            "carbs": 23,
+            "fiber": 0,
+            "sugar": 23,
+            "protein": 0,
+            "sodium": 48,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Peanut Butter",
+          "n": {
+            "kcal": 322,
+            "fat": 29,
+            "satFat": 5,
+            "carbs": 9,
+            "fiber": 3,
+            "sugar": 4,
+            "protein": 9,
+            "sodium": 218,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Reese's Peanut Butter Cup",
+          "n": {
+            "kcal": 150,
+            "fat": 8,
+            "satFat": 3,
+            "carbs": 15,
+            "fiber": 1,
+            "sugar": 14,
+            "protein": 3,
+            "sodium": 98,
+            "cholesterol": 2
+          }
+        },
+        {
+          "label": "Add Salted Caramel",
+          "n": {
+            "kcal": 155,
+            "fat": 0.5,
+            "satFat": 0.5,
+            "carbs": 37,
+            "fiber": 0,
+            "sugar": 28,
+            "protein": 0.5,
+            "sodium": 290,
+            "cholesterol": 2
+          }
+        },
+        {
+          "label": "Add Strawberry",
+          "n": {
+            "kcal": 107,
+            "fat": 0.5,
+            "satFat": 0,
+            "carbs": 28,
+            "fiber": 1,
+            "sugar": 24,
+            "protein": 0.5,
+            "sodium": 12,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Blackberry",
+          "n": {
+            "kcal": 80,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 20,
+            "fiber": 0.5,
+            "sugar": 18,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "mini-milkshake",
+      "name": "Mini Milkshake (Vanilla base)",
+      "category": "Shakes",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Mini",
+          "grams": 155,
+          "n": {
+            "kcal": 250,
+            "fat": 12,
+            "satFat": 8,
+            "carbs": 33,
+            "fiber": 0,
+            "sugar": 32,
+            "protein": 5,
+            "sodium": 157,
+            "cholesterol": 48
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Add Whipped Cream",
+          "n": {
+            "kcal": 4,
+            "fat": 0.5,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 2
+          }
+        },
+        {
+          "label": "Add Bacon",
+          "n": {
+            "kcal": 35,
+            "fat": 3,
+            "satFat": 1,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 2,
+            "sodium": 105,
+            "cholesterol": 7
+          }
+        },
+        {
+          "label": "Add Banana",
+          "n": {
+            "kcal": 87,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 21,
+            "fiber": 1,
+            "sugar": 16,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Chocolate",
+          "n": {
+            "kcal": 66,
+            "fat": 1,
+            "satFat": 1,
+            "carbs": 15,
+            "fiber": 1,
+            "sugar": 11,
+            "protein": 1,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Coffee",
+          "n": {
+            "kcal": 13,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 0.5,
+            "protein": 0,
+            "sodium": 52,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Oreo Cookie Pieces",
+          "n": {
+            "kcal": 60,
+            "fat": 2,
+            "satFat": 0.5,
+            "carbs": 9,
+            "fiber": 0,
+            "sugar": 5,
+            "protein": 0.5,
+            "sodium": 43,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Oreo Crème",
+          "n": {
+            "kcal": 160,
+            "fat": 12,
+            "satFat": 3,
+            "carbs": 11,
+            "fiber": 0,
+            "sugar": 11,
+            "protein": 0,
+            "sodium": 24,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Peanut Butter",
+          "n": {
+            "kcal": 161,
+            "fat": 14,
+            "satFat": 2,
+            "carbs": 4,
+            "fiber": 1,
+            "sugar": 2,
+            "protein": 4,
+            "sodium": 109,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Reese's Peanut Butter Cup",
+          "n": {
+            "kcal": 75,
+            "fat": 4,
+            "satFat": 1,
+            "carbs": 7,
+            "fiber": 0.5,
+            "sugar": 7,
+            "protein": 1,
+            "sodium": 49,
+            "cholesterol": 1
+          }
+        },
+        {
+          "label": "Add Salted Caramel",
+          "n": {
+            "kcal": 77,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 18,
+            "fiber": 0,
+            "sugar": 14,
+            "protein": 0,
+            "sodium": 145,
+            "cholesterol": 1
+          }
+        },
+        {
+          "label": "Add Strawberry",
+          "n": {
+            "kcal": 53,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 14,
+            "fiber": 0.5,
+            "sugar": 12,
+            "protein": 0,
+            "sodium": 6,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Add Blackberry",
+          "n": {
+            "kcal": 40,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 10,
+            "fiber": 0,
+            "sugar": 9,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-milk",
+      "name": "Chocolate Milk",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 245,
+          "n": {
+            "kcal": 150,
+            "fat": 2.5,
+            "satFat": 1.5,
+            "carbs": 23,
+            "fiber": 0,
+            "sugar": 22,
+            "protein": 8,
+            "sodium": 180,
+            "cholesterol": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "low-fat-milk",
+      "name": "Low Fat Milk",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 213,
+          "n": {
+            "kcal": 90,
+            "fat": 2,
+            "satFat": 1,
+            "carbs": 10,
+            "fiber": 0,
+            "sugar": 10,
+            "protein": 7,
+            "sodium": 90,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "apple-juice",
+      "name": "Apple Juice",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 177,
+          "n": {
+            "kcal": 35,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 9,
+            "fiber": 0,
+            "sugar": 8,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "orange-juice-blend",
+      "name": "Orange Juice Blend",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 300,
+          "n": {
+            "kcal": 140,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 34,
+            "fiber": 0,
+            "sugar": 33,
+            "protein": 1,
+            "sodium": 5,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheese-sauce",
+      "name": "Cheese Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 90,
+          "n": {
+            "kcal": 92,
+            "fat": 6,
+            "satFat": 3,
+            "carbs": 7,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 4,
+            "sodium": 622,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "five-guys-sauce",
+      "name": "Five Guys Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 35,
+          "n": {
+            "kcal": 169,
+            "fat": 15,
+            "satFat": 2.8,
+            "carbs": 4,
+            "fiber": 0.5,
+            "sugar": 3,
+            "protein": 0.5,
+            "sodium": 300,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "fry-sauce-pc",
+      "name": "Fry Sauce (packet)",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 35,
+          "n": {
+            "kcal": 100,
+            "fat": 9,
+            "satFat": 2,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 0,
+            "sodium": 240,
+            "cholesterol": 15
+          }
+        }
+      ]
+    }
+  ]
+}

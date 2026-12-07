@@ -22,7 +22,7 @@ export type Nutrients = Partial<Record<NutrientKey, number>>
 
 export type Serving = { label: string; grams: number }
 
-export type FoodSource = 'local' | 'usda' | 'off' | 'custom' | 'recipe' | 'quick'
+export type FoodSource = 'local' | 'usda' | 'off' | 'custom' | 'recipe' | 'quick' | 'restaurant'
 
 export type Food = {
   id: string
@@ -108,7 +108,7 @@ export type HealthDay = { steps?: number; activeKcal?: number; workoutMinutes?: 
 
 export type Fast = { start: number; end: number; targetHours: number }
 
-export type SavedMeal = { id: string; name: string; items: Portion[] }
+export type SavedMeal = { id: string; name: string; items: Portion[]; chain?: string }
 
 export type Recipe = {
   id: string

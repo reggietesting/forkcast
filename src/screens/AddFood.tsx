@@ -13,6 +13,8 @@ import { fmt, portionNutrients, describePortion, totalOf } from '../nutrients'
 import { logPortion, logPortions } from '../actions'
 import { openBarcodeScanner, openLabelScanner, openCustomFoodEditor } from '../features/scan/scan'
 import { openEatingOut } from '../features/plan/eatingOut'
+import { openRestaurants, openMenuItem } from '../features/restaurants/restaurants'
+import { searchMenus, itemKcal, type MenuHit } from '../features/restaurants/data'
 
 type Tab = 'search' | 'recent' | 'frequent' | 'favorites' | 'mine' | 'meals'
 
@@ -94,6 +96,7 @@ export function AddFood(props: { date: string; meal: Meal; onPick?: PickHandler;
   const abortRef = useRef<AbortController | null>(null)
 
   const [didYouMean, setDidYouMean] = useState<string[]>([])
+  const [menuHits, setMenuHits] = useState<MenuHit[]>([])
   const mine = useMemo(() => searchMine(s, q), [s, q])
 
   useEffect(() => {
@@ -103,10 +106,12 @@ export function AddFood(props: { date: string; meal: Meal; onPick?: PickHandler;
       setRemote([])
       setRemoteState('idle')
       setDidYouMean([])
+      setMenuHits([])
       return
     }
     const t1 = window.setTimeout(() => {
       searchLocal(query).then(setLocal)
+      searchMenus(query, 6).then(setMenuHits)
     }, 120)
     const t2 = window.setTimeout(() => {
       if (query.length < 3) return
@@ -196,6 +201,9 @@ export function AddFood(props: { date: string; meal: Meal; onPick?: PickHandler;
           <IconBolt /> Quick
         </button>
       </div>
+      <button className="btn block rs-entry" style={{ marginBottom: 14 }} onClick={() => openRestaurants(props.date, meal, props.onPick, props.pickLabel)}>
+        Fast food &amp; restaurant menus
+      </button>
 
       {!searching && (
         <div className="chips" style={{ marginBottom: 6 }}>
@@ -235,6 +243,24 @@ export function AddFood(props: { date: string; meal: Meal; onPick?: PickHandler;
               ))}
             </Card>
           )}
+          {menuHits.length > 0 && (
+            <Card title="Restaurant menus">
+              {menuHits.map((h) => (
+                <Row
+                  key={`${h.chain.id}:${h.item.id}`}
+                  onClick={() => openMenuItem(h.chain, h.item, props.date, meal, props.onPick, props.pickLabel)}
+                  title={
+                    <>
+                      {h.item.name}
+                      <span className="badge-src">MENU</span>
+                    </>
+                  }
+                  sub={`${h.chain.name}${h.item.sizes.length > 1 ? ` · ${h.item.sizes.length} sizes` : ''}`}
+                  right={<span className="num" style={{ fontWeight: 700 }}>{fmt(itemKcal(h.item))}</span>}
+                />
+              ))}
+            </Card>
+          )}
           <Card title="Common foods">
             {local.length ? local.slice(0, 25).map((f) => <FoodRow key={f.id} food={f} onClick={() => open(f)} />) : <div className="loading">No matches in the built-in list</div>}
           </Card>
@@ -256,7 +282,7 @@ export function AddFood(props: { date: string; meal: Meal; onPick?: PickHandler;
             </button>
             {!props.onPick && (
               <button className="btn" onClick={() => openEatingOut(props.date, meal)}>
-                Eating out
+                Other restaurants
               </button>
             )}
           </div>

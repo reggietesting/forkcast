@@ -1,0 +1,1508 @@
+{
+  "id": "subway",
+  "name": "Subway",
+  "colors": [
+    "#008938",
+    "#FFC20E"
+  ],
+  "sources": [
+    {
+      "url": "https://media.subway.com/dam/urn:aaid:aem:f20a4541-8c88-496b-940d-4aa8318cae26/original/as/us-nutrition-en.pdf",
+      "official": true,
+      "fetched": "2026-12-07",
+      "sourceDate": "2026-10"
+    }
+  ],
+  "categories": [
+    "6\" Subs",
+    "Breads",
+    "Cheese",
+    "Sauces",
+    "Cookies"
+  ],
+  "items": [
+    {
+      "id": "steak-philly",
+      "name": "Steak Philly",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 192,
+          "n": {
+            "kcal": 510,
+            "fat": 25,
+            "satFat": 9,
+            "carbs": 43,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 28,
+            "sodium": 1320,
+            "cholesterol": 85
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 384,
+          "n": {
+            "kcal": 1020,
+            "fat": 50,
+            "satFat": 18,
+            "carbs": 86,
+            "fiber": 4,
+            "sugar": 10,
+            "protein": 56,
+            "sodium": 2640,
+            "cholesterol": 170
+          }
+        }
+      ]
+    },
+    {
+      "id": "chipotle-philly",
+      "name": "Chipotle Philly",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 198,
+          "n": {
+            "kcal": 490,
+            "fat": 22,
+            "satFat": 9,
+            "carbs": 44,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 30,
+            "sodium": 1440,
+            "cholesterol": 90
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 396,
+          "n": {
+            "kcal": 980,
+            "fat": 44,
+            "satFat": 18,
+            "carbs": 88,
+            "fiber": 4,
+            "sugar": 10,
+            "protein": 60,
+            "sodium": 2880,
+            "cholesterol": 180
+          }
+        }
+      ]
+    },
+    {
+      "id": "steak-bacon",
+      "name": "Steak & Bacon",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 213,
+          "n": {
+            "kcal": 590,
+            "fat": 30,
+            "satFat": 11,
+            "carbs": 44,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 36,
+            "sodium": 1280,
+            "cholesterol": 105
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 426,
+          "n": {
+            "kcal": 1180,
+            "fat": 60,
+            "satFat": 22,
+            "carbs": 88,
+            "fiber": 4,
+            "sugar": 10,
+            "protein": 72,
+            "sodium": 2560,
+            "cholesterol": 210
+          }
+        }
+      ]
+    },
+    {
+      "id": "grilled-chicken",
+      "name": "Grilled Chicken",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 247,
+          "n": {
+            "kcal": 510,
+            "fat": 24,
+            "satFat": 8,
+            "carbs": 43,
+            "fiber": 3,
+            "sugar": 5,
+            "protein": 31,
+            "sodium": 830,
+            "cholesterol": 85
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 494,
+          "n": {
+            "kcal": 1020,
+            "fat": 48,
+            "satFat": 16,
+            "carbs": 86,
+            "fiber": 6,
+            "sugar": 10,
+            "protein": 62,
+            "sodium": 1660,
+            "cholesterol": 170
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-bacon-ranch",
+      "name": "Chicken & Bacon Ranch",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 262,
+          "n": {
+            "kcal": 580,
+            "fat": 29,
+            "satFat": 10,
+            "carbs": 44,
+            "fiber": 3,
+            "sugar": 5,
+            "protein": 35,
+            "sodium": 1230,
+            "cholesterol": 105
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 524,
+          "n": {
+            "kcal": 1160,
+            "fat": 58,
+            "satFat": 20,
+            "carbs": 88,
+            "fiber": 6,
+            "sugar": 10,
+            "protein": 70,
+            "sodium": 2460,
+            "cholesterol": 210
+          }
+        }
+      ]
+    },
+    {
+      "id": "honey-mustard-chicken",
+      "name": "Honey Mustard Chicken",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 259,
+          "n": {
+            "kcal": 480,
+            "fat": 20,
+            "satFat": 8,
+            "carbs": 47,
+            "fiber": 3,
+            "sugar": 8,
+            "protein": 30,
+            "sodium": 1240,
+            "cholesterol": 85
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 518,
+          "n": {
+            "kcal": 960,
+            "fat": 40,
+            "satFat": 16,
+            "carbs": 94,
+            "fiber": 6,
+            "sugar": 16,
+            "protein": 60,
+            "sodium": 2480,
+            "cholesterol": 170
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-onion-chicken-teriyaki",
+      "name": "Sweet Onion Chicken Teriyaki",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 256,
+          "n": {
+            "kcal": 430,
+            "fat": 11,
+            "satFat": 5,
+            "carbs": 55,
+            "fiber": 4,
+            "sugar": 20,
+            "protein": 29,
+            "sodium": 1250,
+            "cholesterol": 70
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 512,
+          "n": {
+            "kcal": 860,
+            "fat": 22,
+            "satFat": 10,
+            "carbs": 110,
+            "fiber": 8,
+            "sugar": 40,
+            "protein": 58,
+            "sodium": 2500,
+            "cholesterol": 140
+          }
+        }
+      ]
+    },
+    {
+      "id": "bmt",
+      "name": "B.M.T.",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 237,
+          "n": {
+            "kcal": 590,
+            "fat": 35,
+            "satFat": 12,
+            "carbs": 44,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 26,
+            "sodium": 1470,
+            "cholesterol": 80
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 474,
+          "n": {
+            "kcal": 1180,
+            "fat": 70,
+            "satFat": 24,
+            "carbs": 88,
+            "fiber": 4,
+            "sugar": 10,
+            "protein": 52,
+            "sodium": 2940,
+            "cholesterol": 160
+          }
+        }
+      ]
+    },
+    {
+      "id": "spicy-italian",
+      "name": "Spicy Italian",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 236,
+          "n": {
+            "kcal": 660,
+            "fat": 43,
+            "satFat": 15,
+            "carbs": 44,
+            "fiber": 3,
+            "sugar": 5,
+            "protein": 26,
+            "sodium": 1660,
+            "cholesterol": 90
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 472,
+          "n": {
+            "kcal": 1320,
+            "fat": 86,
+            "satFat": 30,
+            "carbs": 88,
+            "fiber": 6,
+            "sugar": 10,
+            "protein": 52,
+            "sodium": 3320,
+            "cholesterol": 180
+          }
+        }
+      ]
+    },
+    {
+      "id": "5-meat-italian",
+      "name": "5 Meat Italian",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 300,
+          "n": {
+            "kcal": 660,
+            "fat": 36,
+            "satFat": 12,
+            "carbs": 46,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 39,
+            "sodium": 1910,
+            "cholesterol": 110
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 600,
+          "n": {
+            "kcal": 1320,
+            "fat": 72,
+            "satFat": 24,
+            "carbs": 92,
+            "fiber": 4,
+            "sugar": 12,
+            "protein": 78,
+            "sodium": 3820,
+            "cholesterol": 220
+          }
+        }
+      ]
+    },
+    {
+      "id": "meatball-marinara",
+      "name": "Meatball Marinara",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 233,
+          "n": {
+            "kcal": 550,
+            "fat": 27,
+            "satFat": 12,
+            "carbs": 52,
+            "fiber": 4,
+            "sugar": 7,
+            "protein": 26,
+            "sodium": 1330,
+            "cholesterol": 55
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 466,
+          "n": {
+            "kcal": 1100,
+            "fat": 54,
+            "satFat": 24,
+            "carbs": 104,
+            "fiber": 8,
+            "sugar": 14,
+            "protein": 52,
+            "sodium": 2660,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "meatball-pepperoni",
+      "name": "Meatball Pepperoni",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 262,
+          "n": {
+            "kcal": 670,
+            "fat": 37,
+            "satFat": 16,
+            "carbs": 56,
+            "fiber": 4,
+            "sugar": 7,
+            "protein": 32,
+            "sodium": 1820,
+            "cholesterol": 85
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 524,
+          "n": {
+            "kcal": 1340,
+            "fat": 74,
+            "satFat": 32,
+            "carbs": 112,
+            "fiber": 8,
+            "sugar": 14,
+            "protein": 64,
+            "sodium": 3640,
+            "cholesterol": 170
+          }
+        }
+      ]
+    },
+    {
+      "id": "oven-roasted-turkey",
+      "name": "Oven-Roasted Turkey",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 229,
+          "n": {
+            "kcal": 470,
+            "fat": 22,
+            "satFat": 7,
+            "carbs": 42,
+            "fiber": 3,
+            "sugar": 5,
+            "protein": 25,
+            "sodium": 1120,
+            "cholesterol": 55
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 458,
+          "n": {
+            "kcal": 940,
+            "fat": 44,
+            "satFat": 14,
+            "carbs": 84,
+            "fiber": 6,
+            "sugar": 10,
+            "protein": 50,
+            "sodium": 2240,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-forest-ham",
+      "name": "Black Forest Ham",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 229,
+          "n": {
+            "kcal": 480,
+            "fat": 22,
+            "satFat": 7,
+            "carbs": 44,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 25,
+            "sodium": 1160,
+            "cholesterol": 55
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 458,
+          "n": {
+            "kcal": 960,
+            "fat": 44,
+            "satFat": 14,
+            "carbs": 88,
+            "fiber": 4,
+            "sugar": 10,
+            "protein": 50,
+            "sodium": 2320,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "roast-beef",
+      "name": "Roast Beef",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 244,
+          "n": {
+            "kcal": 490,
+            "fat": 22,
+            "satFat": 7,
+            "carbs": 44,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 30,
+            "sodium": 1100,
+            "cholesterol": 65
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 488,
+          "n": {
+            "kcal": 980,
+            "fat": 44,
+            "satFat": 14,
+            "carbs": 88,
+            "fiber": 4,
+            "sugar": 12,
+            "protein": 60,
+            "sodium": 2200,
+            "cholesterol": 130
+          }
+        }
+      ]
+    },
+    {
+      "id": "cold-cut-combo",
+      "name": "Cold Cut Combo",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 237,
+          "n": {
+            "kcal": 520,
+            "fat": 28,
+            "satFat": 8,
+            "carbs": 43,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 24,
+            "sodium": 1290,
+            "cholesterol": 75
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 474,
+          "n": {
+            "kcal": 1040,
+            "fat": 56,
+            "satFat": 16,
+            "carbs": 86,
+            "fiber": 4,
+            "sugar": 10,
+            "protein": 48,
+            "sodium": 2580,
+            "cholesterol": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "tuna",
+      "name": "Tuna",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 233,
+          "n": {
+            "kcal": 560,
+            "fat": 32,
+            "satFat": 9,
+            "carbs": 42,
+            "fiber": 2,
+            "sugar": 4,
+            "protein": 27,
+            "sodium": 920,
+            "cholesterol": 60
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 466,
+          "n": {
+            "kcal": 1120,
+            "fat": 64,
+            "satFat": 18,
+            "carbs": 84,
+            "fiber": 4,
+            "sugar": 8,
+            "protein": 54,
+            "sodium": 1840,
+            "cholesterol": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "veggie-delite",
+      "name": "Veggie Delite",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 188,
+          "n": {
+            "kcal": 310,
+            "fat": 10,
+            "satFat": 5,
+            "carbs": 40,
+            "fiber": 4,
+            "sugar": 6,
+            "protein": 16,
+            "sodium": 580,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 376,
+          "n": {
+            "kcal": 620,
+            "fat": 20,
+            "satFat": 10,
+            "carbs": 80,
+            "fiber": 8,
+            "sugar": 12,
+            "protein": 32,
+            "sodium": 1160,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "all-american-club",
+      "name": "All American Club",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 242,
+          "n": {
+            "kcal": 540,
+            "fat": 28,
+            "satFat": 10,
+            "carbs": 45,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 28,
+            "sodium": 1520,
+            "cholesterol": 75
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 484,
+          "n": {
+            "kcal": 1080,
+            "fat": 56,
+            "satFat": 20,
+            "carbs": 90,
+            "fiber": 4,
+            "sugar": 12,
+            "protein": 56,
+            "sodium": 3040,
+            "cholesterol": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "subway-club",
+      "name": "Subway Club",
+      "category": "6\" Subs",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 263,
+          "n": {
+            "kcal": 500,
+            "fat": 23,
+            "satFat": 8,
+            "carbs": 43,
+            "fiber": 4,
+            "sugar": 8,
+            "protein": 31,
+            "sodium": 1520,
+            "cholesterol": 75
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 526,
+          "n": {
+            "kcal": 1000,
+            "fat": 46,
+            "satFat": 16,
+            "carbs": 86,
+            "fiber": 8,
+            "sugar": 16,
+            "protein": 62,
+            "sodium": 3040,
+            "cholesterol": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "artisan-italian-bread",
+      "name": "Artisan Italian Bread",
+      "category": "Breads",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 71,
+          "n": {
+            "kcal": 210,
+            "fat": 2,
+            "satFat": 1,
+            "carbs": 39,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 8,
+            "sodium": 380,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 142,
+          "n": {
+            "kcal": 420,
+            "fat": 4,
+            "satFat": 2,
+            "carbs": 78,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 16,
+            "sodium": 760,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "hearty-multigrain-bread",
+      "name": "Hearty Multigrain Bread",
+      "category": "Breads",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 71,
+          "n": {
+            "kcal": 200,
+            "fat": 3,
+            "satFat": 0,
+            "carbs": 36,
+            "fiber": 3,
+            "sugar": 4,
+            "protein": 9,
+            "sodium": 350,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 142,
+          "n": {
+            "kcal": 400,
+            "fat": 6,
+            "satFat": 0,
+            "carbs": 72,
+            "fiber": 6,
+            "sugar": 8,
+            "protein": 18,
+            "sodium": 700,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "italian-herbs-cheese-bread",
+      "name": "Italian Herbs & Cheese Bread",
+      "category": "Breads",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 82,
+          "n": {
+            "kcal": 250,
+            "fat": 5,
+            "satFat": 2,
+            "carbs": 42,
+            "fiber": 2,
+            "sugar": 3,
+            "protein": 10,
+            "sodium": 580,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 164,
+          "n": {
+            "kcal": 500,
+            "fat": 10,
+            "satFat": 4,
+            "carbs": 84,
+            "fiber": 4,
+            "sugar": 6,
+            "protein": 20,
+            "sodium": 1160,
+            "cholesterol": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "artisan-flatbread",
+      "name": "Artisan Flatbread",
+      "category": "Breads",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\"",
+          "grams": 78,
+          "n": {
+            "kcal": 220,
+            "fat": 4,
+            "satFat": 1,
+            "carbs": 39,
+            "fiber": 1,
+            "sugar": 2,
+            "protein": 6,
+            "sodium": 380,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Footlong",
+          "grams": 156,
+          "n": {
+            "kcal": 440,
+            "fat": 8,
+            "satFat": 2,
+            "carbs": 78,
+            "fiber": 2,
+            "sugar": 4,
+            "protein": 12,
+            "sodium": 760,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrap-12",
+      "name": "12\" Wrap",
+      "category": "Breads",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 wrap",
+          "grams": 102,
+          "n": {
+            "kcal": 300,
+            "fat": 8,
+            "satFat": 1,
+            "carbs": 50,
+            "fiber": 2,
+            "sugar": 2,
+            "protein": 8,
+            "sodium": 580,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "american-cheese",
+      "name": "American Cheese",
+      "category": "Cheese",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\" portion",
+          "grams": 23,
+          "n": {
+            "kcal": 80,
+            "fat": 7,
+            "satFat": 5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 4,
+            "sodium": 420,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Footlong portion",
+          "grams": 46,
+          "n": {
+            "kcal": 160,
+            "fat": 14,
+            "satFat": 10,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 8,
+            "sodium": 840,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "monterey-cheddar",
+      "name": "Monterey Cheddar, Shredded",
+      "category": "Cheese",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\" portion",
+          "grams": 28,
+          "n": {
+            "kcal": 110,
+            "fat": 9,
+            "satFat": 5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 7,
+            "sodium": 170,
+            "cholesterol": 25
+          }
+        },
+        {
+          "label": "Footlong portion",
+          "grams": 56,
+          "n": {
+            "kcal": 220,
+            "fat": 18,
+            "satFat": 10,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 14,
+            "sodium": 340,
+            "cholesterol": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "pepperjack",
+      "name": "Pepperjack Cheese",
+      "category": "Cheese",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\" portion",
+          "grams": 28,
+          "n": {
+            "kcal": 100,
+            "fat": 8,
+            "satFat": 5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 480,
+            "cholesterol": 25
+          }
+        },
+        {
+          "label": "Footlong portion",
+          "grams": 56,
+          "n": {
+            "kcal": 200,
+            "fat": 16,
+            "satFat": 10,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 10,
+            "sodium": 960,
+            "cholesterol": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "provolone",
+      "name": "Provolone Cheese",
+      "category": "Cheese",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\" portion",
+          "grams": 25,
+          "n": {
+            "kcal": 90,
+            "fat": 7,
+            "satFat": 4,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 6,
+            "sodium": 220,
+            "cholesterol": 20
+          }
+        },
+        {
+          "label": "Footlong portion",
+          "grams": 50,
+          "n": {
+            "kcal": 180,
+            "fat": 14,
+            "satFat": 8,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 12,
+            "sodium": 440,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "baja-chipotle",
+      "name": "Baja Chipotle",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\" portion",
+          "grams": 14,
+          "n": {
+            "kcal": 70,
+            "fat": 7,
+            "satFat": 1,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 125,
+            "cholesterol": 5
+          }
+        },
+        {
+          "label": "Footlong portion",
+          "grams": 28,
+          "n": {
+            "kcal": 140,
+            "fat": 14,
+            "satFat": 2,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 250,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "mayonnaise",
+      "name": "Mayonnaise",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\" portion",
+          "grams": 14,
+          "n": {
+            "kcal": 100,
+            "fat": 11,
+            "satFat": 2,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 65,
+            "cholesterol": 10
+          }
+        },
+        {
+          "label": "Footlong portion",
+          "grams": 28,
+          "n": {
+            "kcal": 200,
+            "fat": 22,
+            "satFat": 4,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 130,
+            "cholesterol": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "peppercorn-ranch",
+      "name": "Peppercorn Ranch",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\" portion",
+          "grams": 14,
+          "n": {
+            "kcal": 80,
+            "fat": 8,
+            "satFat": 2,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 100,
+            "cholesterol": 5
+          }
+        },
+        {
+          "label": "Footlong portion",
+          "grams": 28,
+          "n": {
+            "kcal": 160,
+            "fat": 16,
+            "satFat": 4,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 200,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "mvp-parmesan-vinaigrette",
+      "name": "MVP Parmesan Vinaigrette",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\" portion",
+          "grams": 14,
+          "n": {
+            "kcal": 60,
+            "fat": 6,
+            "satFat": 1,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Footlong portion",
+          "grams": 28,
+          "n": {
+            "kcal": 120,
+            "fat": 12,
+            "satFat": 2,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0,
+            "sodium": 280,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "bbq-sauce",
+      "name": "BBQ Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\" portion",
+          "grams": 14,
+          "n": {
+            "kcal": 25,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 6,
+            "fiber": 0,
+            "sugar": 5,
+            "protein": 0,
+            "sodium": 115,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Footlong portion",
+          "grams": 28,
+          "n": {
+            "kcal": 50,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 12,
+            "fiber": 0,
+            "sugar": 10,
+            "protein": 0,
+            "sodium": 230,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "hot-honey-sauce",
+      "name": "Hot Honey Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\" portion",
+          "grams": 14,
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 8,
+            "fiber": 0,
+            "sugar": 8,
+            "protein": 0,
+            "sodium": 120,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Footlong portion",
+          "grams": 28,
+          "n": {
+            "kcal": 60,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 16,
+            "fiber": 0,
+            "sugar": 16,
+            "protein": 0,
+            "sodium": 240,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "yellow-mustard",
+      "name": "Mustard, Yellow",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\" portion",
+          "grams": 14,
+          "n": {
+            "kcal": 10,
+            "fat": 1,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 170,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Footlong portion",
+          "grams": 28,
+          "n": {
+            "kcal": 20,
+            "fat": 2,
+            "satFat": 0,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 340,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "olive-oil-vinegar",
+      "name": "Olive Oil Blend & Vinegar",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "6\" portion",
+          "grams": 9,
+          "n": {
+            "kcal": 45,
+            "fat": 5,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Footlong portion",
+          "grams": 18,
+          "n": {
+            "kcal": 90,
+            "fat": 10,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-chip-cookie",
+      "name": "Chocolate Chip Cookie",
+      "category": "Cookies",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 cookie",
+          "grams": 45,
+          "n": {
+            "kcal": 210,
+            "fat": 10,
+            "satFat": 5,
+            "carbs": 30,
+            "fiber": 0.5,
+            "sugar": 18,
+            "protein": 2,
+            "sodium": 120,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "double-chocolate-cookie",
+      "name": "Double Chocolate Cookie",
+      "category": "Cookies",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 cookie",
+          "grams": 45,
+          "n": {
+            "kcal": 210,
+            "fat": 9,
+            "satFat": 5,
+            "carbs": 29,
+            "fiber": 1,
+            "sugar": 20,
+            "protein": 2,
+            "sodium": 125,
+            "cholesterol": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "oatmeal-raisin-cookie",
+      "name": "Oatmeal Raisin Cookie",
+      "category": "Cookies",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 cookie",
+          "grams": 45,
+          "n": {
+            "kcal": 200,
+            "fat": 8,
+            "satFat": 4,
+            "carbs": 30,
+            "fiber": 1,
+            "sugar": 16,
+            "protein": 3,
+            "sodium": 110,
+            "cholesterol": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "white-chip-macadamia-cookie",
+      "name": "White Chip Macadamia Nut Cookie",
+      "category": "Cookies",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 cookie",
+          "grams": 45,
+          "n": {
+            "kcal": 210,
+            "fat": 10,
+            "satFat": 5,
+            "carbs": 28,
+            "fiber": 0.5,
+            "sugar": 17,
+            "protein": 2,
+            "sodium": 125,
+            "cholesterol": 15
+          }
+        }
+      ]
+    }
+  ]
+}

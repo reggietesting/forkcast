@@ -1,0 +1,1437 @@
+{
+  "id": "arbys",
+  "name": "Arby's",
+  "colors": [
+    "#D71920",
+    "#231F20"
+  ],
+  "sources": [
+    {
+      "url": "https://assets.ctfassets.net/30q5w5l98nbx/6CplhZeKpu7X9ts2pSE3Lg/624b24407875e1dbdf6f07f0da28897e/Arbys_Nutritional_and_Allergen_NOV_2026.pdf",
+      "official": true,
+      "fetched": "2026-12-07",
+      "sourceDate": "2026-11"
+    }
+  ],
+  "categories": [
+    "Roast Beef",
+    "Chicken",
+    "Sandwiches",
+    "Sides",
+    "Shakes & Desserts",
+    "Drinks",
+    "Breakfast",
+    "Sauces"
+  ],
+  "items": [
+    {
+      "id": "roast-beef",
+      "name": "Roast Beef",
+      "category": "Roast Beef",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Classic",
+          "grams": 154,
+          "n": {
+            "kcal": 360,
+            "fat": 14,
+            "satFat": 5,
+            "cholesterol": 50,
+            "sodium": 970,
+            "carbs": 37,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 23
+          }
+        },
+        {
+          "label": "Double",
+          "grams": 239,
+          "n": {
+            "kcal": 510,
+            "fat": 24,
+            "satFat": 9,
+            "cholesterol": 95,
+            "sodium": 1610,
+            "carbs": 38,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 38
+          }
+        },
+        {
+          "label": "Half Pound",
+          "grams": 295,
+          "n": {
+            "kcal": 610,
+            "fat": 30,
+            "satFat": 12,
+            "cholesterol": 130,
+            "sodium": 2040,
+            "carbs": 38,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 48
+          }
+        }
+      ]
+    },
+    {
+      "id": "beef-n-cheddar",
+      "name": "Beef 'n Cheddar",
+      "category": "Roast Beef",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Classic",
+          "grams": 195,
+          "n": {
+            "kcal": 450,
+            "fat": 20,
+            "satFat": 6,
+            "cholesterol": 50,
+            "sodium": 1280,
+            "carbs": 45,
+            "fiber": 2,
+            "sugar": 9,
+            "protein": 23
+          }
+        },
+        {
+          "label": "Double",
+          "grams": 301,
+          "n": {
+            "kcal": 630,
+            "fat": 32,
+            "satFat": 11,
+            "cholesterol": 100,
+            "sodium": 2100,
+            "carbs": 48,
+            "fiber": 2,
+            "sugar": 9,
+            "protein": 39
+          }
+        },
+        {
+          "label": "Half Pound",
+          "grams": 358,
+          "n": {
+            "kcal": 740,
+            "fat": 39,
+            "satFat": 14,
+            "cholesterol": 130,
+            "sodium": 2530,
+            "carbs": 48,
+            "fiber": 2,
+            "sugar": 9,
+            "protein": 49
+          }
+        }
+      ]
+    },
+    {
+      "id": "classic-french-dip-swiss",
+      "name": "Classic French Dip & Swiss/Au Jus",
+      "category": "Roast Beef",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 324,
+          "n": {
+            "kcal": 530,
+            "fat": 21,
+            "satFat": 10,
+            "cholesterol": 85,
+            "sodium": 2540,
+            "carbs": 50,
+            "fiber": 2,
+            "sugar": 3,
+            "protein": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "angus-cheesesteak",
+      "name": "Angus Cheesesteak",
+      "category": "Roast Beef",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 290,
+          "n": {
+            "kcal": 690,
+            "fat": 34,
+            "satFat": 16,
+            "cholesterol": 110,
+            "sodium": 2110,
+            "carbs": 61,
+            "fiber": 4,
+            "sugar": 8,
+            "protein": 38
+          }
+        },
+        {
+          "label": "Half Pound",
+          "grams": 489,
+          "n": {
+            "kcal": 1110,
+            "fat": 63,
+            "satFat": 31,
+            "cholesterol": 220,
+            "sodium": 3720,
+            "carbs": 72,
+            "fiber": 5,
+            "sugar": 13,
+            "protein": 66
+          }
+        }
+      ]
+    },
+    {
+      "id": "crispy-chicken",
+      "name": "Crispy Chicken",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 240,
+          "n": {
+            "kcal": 530,
+            "fat": 22,
+            "satFat": 4.5,
+            "cholesterol": 50,
+            "sodium": 1410,
+            "carbs": 59,
+            "fiber": 4,
+            "sugar": 13,
+            "protein": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "buffalo-chicken",
+      "name": "Buffalo Chicken",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 228,
+          "n": {
+            "kcal": 530,
+            "fat": 22,
+            "satFat": 4.5,
+            "cholesterol": 45,
+            "sodium": 2100,
+            "carbs": 59,
+            "fiber": 4,
+            "sugar": 12,
+            "protein": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-bacon-swiss",
+      "name": "Chicken Bacon Swiss",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 272,
+          "n": {
+            "kcal": 650,
+            "fat": 30,
+            "satFat": 9.5,
+            "cholesterol": 75,
+            "sodium": 1760,
+            "carbs": 61,
+            "fiber": 4,
+            "sugar": 14,
+            "protein": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-cordon-bleu",
+      "name": "Chicken Cordon Bleu",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 233,
+          "n": {
+            "kcal": 650,
+            "fat": 30,
+            "satFat": 9,
+            "cholesterol": 85,
+            "sodium": 1790,
+            "carbs": 59,
+            "fiber": 4,
+            "sugar": 11,
+            "protein": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-tenders",
+      "name": "Chicken Tenders",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "3 pc",
+          "grams": 129,
+          "n": {
+            "kcal": 370,
+            "fat": 18,
+            "satFat": 3,
+            "cholesterol": 60,
+            "sodium": 1190,
+            "carbs": 28,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 23
+          }
+        },
+        {
+          "label": "5 pc",
+          "grams": 215,
+          "n": {
+            "kcal": 610,
+            "fat": 30,
+            "satFat": 4.5,
+            "cholesterol": 100,
+            "sodium": 1990,
+            "carbs": 47,
+            "fiber": 3,
+            "sugar": 0,
+            "protein": 39
+          }
+        }
+      ]
+    },
+    {
+      "id": "greek-gyro",
+      "name": "Greek Gyro",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 273,
+          "n": {
+            "kcal": 700,
+            "fat": 44,
+            "satFat": 13,
+            "cholesterol": 75,
+            "sodium": 1370,
+            "carbs": 55,
+            "fiber": 4,
+            "sugar": 6,
+            "protein": 23
+          }
+        }
+      ]
+    },
+    {
+      "id": "reuben",
+      "name": "Reuben",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 308,
+          "n": {
+            "kcal": 680,
+            "fat": 31,
+            "satFat": 8,
+            "cholesterol": 80,
+            "sodium": 2420,
+            "carbs": 62,
+            "fiber": 4,
+            "sugar": 5,
+            "protein": 37
+          }
+        }
+      ]
+    },
+    {
+      "id": "turkey-ranch-bacon",
+      "name": "Turkey Ranch & Bacon Sandwich",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 360,
+          "n": {
+            "kcal": 800,
+            "fat": 34,
+            "satFat": 10,
+            "cholesterol": 70,
+            "sodium": 2480,
+            "carbs": 79,
+            "fiber": 5,
+            "sugar": 16,
+            "protein": 46
+          }
+        }
+      ]
+    },
+    {
+      "id": "ham-swiss-melt",
+      "name": "Ham & Swiss Melt",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 167,
+          "n": {
+            "kcal": 380,
+            "fat": 13,
+            "satFat": 5,
+            "cholesterol": 60,
+            "sodium": 1370,
+            "carbs": 40,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 26
+          }
+        }
+      ]
+    },
+    {
+      "id": "roast-beef-slider",
+      "name": "Roast Beef Slider",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 77,
+          "n": {
+            "kcal": 180,
+            "fat": 7,
+            "satFat": 3,
+            "cholesterol": 25,
+            "sodium": 520,
+            "carbs": 18,
+            "fiber": 1,
+            "sugar": 4,
+            "protein": 11
+          }
+        }
+      ]
+    },
+    {
+      "id": "curly-fries",
+      "name": "Curly Fries",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Small",
+          "grams": 77,
+          "n": {
+            "kcal": 250,
+            "fat": 13,
+            "satFat": 2,
+            "cholesterol": 0,
+            "sodium": 570,
+            "carbs": 29,
+            "fiber": 3,
+            "sugar": 0,
+            "protein": 3
+          }
+        },
+        {
+          "label": "Medium",
+          "grams": 128,
+          "n": {
+            "kcal": 410,
+            "fat": 22,
+            "satFat": 3,
+            "cholesterol": 0,
+            "sodium": 940,
+            "carbs": 49,
+            "fiber": 5,
+            "sugar": 0,
+            "protein": 5
+          }
+        },
+        {
+          "label": "Large",
+          "grams": 170,
+          "n": {
+            "kcal": 550,
+            "fat": 29,
+            "satFat": 4,
+            "cholesterol": 0,
+            "sodium": 1250,
+            "carbs": 65,
+            "fiber": 6,
+            "sugar": 0,
+            "protein": 6
+          }
+        },
+        {
+          "label": "XL",
+          "grams": 185,
+          "n": {
+            "kcal": 600,
+            "fat": 32,
+            "satFat": 4.5,
+            "cholesterol": 0,
+            "sodium": 1360,
+            "carbs": 71,
+            "fiber": 7,
+            "sugar": 0,
+            "protein": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "crinkle-fries",
+      "name": "Crinkle Fries",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Small",
+          "grams": 91,
+          "n": {
+            "kcal": 250,
+            "fat": 12,
+            "satFat": 1.5,
+            "cholesterol": 0,
+            "sodium": 300,
+            "carbs": 32,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 3
+          }
+        },
+        {
+          "label": "Medium",
+          "grams": 139,
+          "n": {
+            "kcal": 390,
+            "fat": 19,
+            "satFat": 2.5,
+            "cholesterol": 0,
+            "sodium": 460,
+            "carbs": 49,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 5
+          }
+        },
+        {
+          "label": "Large",
+          "grams": 190,
+          "n": {
+            "kcal": 530,
+            "fat": 26,
+            "satFat": 3.5,
+            "cholesterol": 0,
+            "sodium": 630,
+            "carbs": 68,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 7
+          }
+        },
+        {
+          "label": "XL",
+          "grams": 227,
+          "n": {
+            "kcal": 630,
+            "fat": 31,
+            "satFat": 4.5,
+            "cholesterol": 0,
+            "sodium": 750,
+            "carbs": 81,
+            "fiber": 7,
+            "sugar": 0,
+            "protein": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "potato-cakes",
+      "name": "Potato Cakes",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "3 pc",
+          "grams": 150,
+          "n": {
+            "kcal": 370,
+            "fat": 21,
+            "satFat": 3,
+            "cholesterol": 0,
+            "sodium": 650,
+            "carbs": 35,
+            "fiber": 4,
+            "sugar": 0,
+            "protein": 3
+          }
+        },
+        {
+          "label": "4 pc",
+          "grams": 200,
+          "n": {
+            "kcal": 490,
+            "fat": 28,
+            "satFat": 4.5,
+            "cholesterol": 0,
+            "sodium": 860,
+            "carbs": 46,
+            "fiber": 5,
+            "sugar": 0,
+            "protein": 4
+          }
+        },
+        {
+          "label": "5 pc",
+          "grams": 250,
+          "n": {
+            "kcal": 620,
+            "fat": 35,
+            "satFat": 5,
+            "cholesterol": 0,
+            "sodium": 1080,
+            "carbs": 58,
+            "fiber": 6,
+            "sugar": 0,
+            "protein": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "mozzarella-sticks",
+      "name": "Mozzarella Sticks",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "4 pc",
+          "grams": 137,
+          "n": {
+            "kcal": 440,
+            "fat": 23,
+            "satFat": 9,
+            "cholesterol": 35,
+            "sodium": 1410,
+            "carbs": 37,
+            "fiber": 2,
+            "sugar": 3,
+            "protein": 19
+          }
+        },
+        {
+          "label": "6 pc",
+          "grams": 206,
+          "n": {
+            "kcal": 650,
+            "fat": 35,
+            "satFat": 14,
+            "cholesterol": 55,
+            "sodium": 2110,
+            "carbs": 56,
+            "fiber": 3,
+            "sugar": 4,
+            "protein": 29
+          }
+        }
+      ]
+    },
+    {
+      "id": "jalapeno-bites",
+      "name": "Jalapeno Bites",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "5 pc",
+          "grams": 110,
+          "n": {
+            "kcal": 290,
+            "fat": 17,
+            "satFat": 6,
+            "cholesterol": 25,
+            "sodium": 660,
+            "carbs": 31,
+            "fiber": 2,
+            "sugar": 3,
+            "protein": 5
+          }
+        },
+        {
+          "label": "8 pc",
+          "grams": 176,
+          "n": {
+            "kcal": 470,
+            "fat": 27,
+            "satFat": 10,
+            "cholesterol": 40,
+            "sodium": 1060,
+            "carbs": 50,
+            "fiber": 3,
+            "sugar": 4,
+            "protein": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "white-cheddar-mac-n-cheese",
+      "name": "White Cheddar Mac 'n Cheese",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 227,
+          "n": {
+            "kcal": 470,
+            "fat": 27,
+            "satFat": 12,
+            "cholesterol": 55,
+            "sodium": 1310,
+            "carbs": 40,
+            "fiber": 1,
+            "sugar": 10,
+            "protein": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "jamocha-shake",
+      "name": "Jamocha Shake",
+      "category": "Shakes & Desserts",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "grams": 372,
+          "n": {
+            "kcal": 540,
+            "fat": 16,
+            "satFat": 10,
+            "cholesterol": 50,
+            "sodium": 320,
+            "carbs": 88,
+            "fiber": 1,
+            "sugar": 74,
+            "protein": 12
+          }
+        },
+        {
+          "label": "Medium",
+          "grams": 490,
+          "n": {
+            "kcal": 700,
+            "fat": 20,
+            "satFat": 13,
+            "cholesterol": 65,
+            "sodium": 420,
+            "carbs": 116,
+            "fiber": 1,
+            "sugar": 97,
+            "protein": 15
+          }
+        },
+        {
+          "label": "Large",
+          "grams": 687,
+          "n": {
+            "kcal": 980,
+            "fat": 28,
+            "satFat": 18,
+            "cholesterol": 90,
+            "sodium": 600,
+            "carbs": 161,
+            "fiber": 1,
+            "sugar": 136,
+            "protein": 22
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-shake",
+      "name": "Chocolate Shake",
+      "category": "Shakes & Desserts",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "grams": 372,
+          "n": {
+            "kcal": 540,
+            "fat": 17,
+            "satFat": 11,
+            "cholesterol": 50,
+            "sodium": 320,
+            "carbs": 86,
+            "fiber": 1,
+            "sugar": 76,
+            "protein": 12
+          }
+        },
+        {
+          "label": "Medium",
+          "grams": 490,
+          "n": {
+            "kcal": 700,
+            "fat": 21,
+            "satFat": 14,
+            "cholesterol": 65,
+            "sodium": 420,
+            "carbs": 113,
+            "fiber": 1,
+            "sugar": 99,
+            "protein": 16
+          }
+        },
+        {
+          "label": "Large",
+          "grams": 687,
+          "n": {
+            "kcal": 970,
+            "fat": 29,
+            "satFat": 19,
+            "cholesterol": 90,
+            "sodium": 590,
+            "carbs": 158,
+            "fiber": 2,
+            "sugar": 138,
+            "protein": 22
+          }
+        }
+      ]
+    },
+    {
+      "id": "vanilla-shake",
+      "name": "Vanilla Shake",
+      "category": "Shakes & Desserts",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "grams": 361,
+          "n": {
+            "kcal": 480,
+            "fat": 17,
+            "satFat": 11,
+            "cholesterol": 55,
+            "sodium": 300,
+            "carbs": 70,
+            "fiber": 0,
+            "sugar": 64,
+            "protein": 12
+          }
+        },
+        {
+          "label": "Medium",
+          "grams": 481,
+          "n": {
+            "kcal": 620,
+            "fat": 21,
+            "satFat": 14,
+            "cholesterol": 70,
+            "sodium": 400,
+            "carbs": 93,
+            "fiber": 0,
+            "sugar": 85,
+            "protein": 16
+          }
+        },
+        {
+          "label": "Large",
+          "grams": 672,
+          "n": {
+            "kcal": 870,
+            "fat": 29,
+            "satFat": 19,
+            "cholesterol": 95,
+            "sodium": 560,
+            "carbs": 129,
+            "fiber": 1,
+            "sugar": 119,
+            "protein": 23
+          }
+        }
+      ]
+    },
+    {
+      "id": "apple-turnover",
+      "name": "Apple Turnover",
+      "category": "Shakes & Desserts",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 128,
+          "n": {
+            "kcal": 430,
+            "fat": 18,
+            "satFat": 9,
+            "cholesterol": 0,
+            "sodium": 210,
+            "carbs": 65,
+            "fiber": 2,
+            "sugar": 39,
+            "protein": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "cherry-turnover",
+      "name": "Cherry Turnover",
+      "category": "Shakes & Desserts",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 128,
+          "n": {
+            "kcal": 390,
+            "fat": 13,
+            "satFat": 6,
+            "cholesterol": 0,
+            "sodium": 200,
+            "carbs": 65,
+            "fiber": 2,
+            "sugar": 40,
+            "protein": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "coca-cola",
+      "name": "Coca-Cola",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 120,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 35,
+            "carbs": 34,
+            "fiber": 1,
+            "sugar": 34,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 180,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 50,
+            "carbs": 48,
+            "fiber": 1,
+            "sugar": 48,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 75,
+            "carbs": 71,
+            "fiber": 1,
+            "sugar": 71,
+            "protein": 0
+          }
+        },
+        {
+          "label": "XL",
+          "n": {
+            "kcal": 350,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 95,
+            "carbs": 94,
+            "fiber": 1,
+            "sugar": 94,
+            "protein": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "diet-coke",
+      "name": "Diet Coke",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 40,
+            "carbs": 0,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 60,
+            "carbs": 0,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 90,
+            "carbs": 1,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0
+          }
+        },
+        {
+          "label": "XL",
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 115,
+            "carbs": 1,
+            "fiber": 1,
+            "sugar": 0,
+            "protein": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 120,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 60,
+            "carbs": 33,
+            "fiber": 1,
+            "sugar": 33,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 90,
+            "carbs": 46,
+            "fiber": 1,
+            "sugar": 46,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 250,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 130,
+            "carbs": 68,
+            "fiber": 1,
+            "sugar": 68,
+            "protein": 0
+          }
+        },
+        {
+          "label": "XL",
+          "n": {
+            "kcal": 250,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 130,
+            "carbs": 68,
+            "fiber": 1,
+            "sugar": 68,
+            "protein": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "dr-pepper",
+      "name": "Dr Pepper",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 130,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 40,
+            "carbs": 34,
+            "fiber": 0,
+            "sugar": 34,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 180,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 55,
+            "carbs": 49,
+            "fiber": 0,
+            "sugar": 48,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 80,
+            "carbs": 72,
+            "fiber": 0,
+            "sugar": 70,
+            "protein": 0
+          }
+        },
+        {
+          "label": "XL",
+          "n": {
+            "kcal": 350,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 105,
+            "carbs": 95,
+            "fiber": 0,
+            "sugar": 93,
+            "protein": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "brewed-sweet-tea",
+      "name": "Brewed Sweet Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small",
+          "n": {
+            "kcal": 60,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "carbs": 14,
+            "fiber": 0,
+            "sugar": 14,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Medium",
+          "n": {
+            "kcal": 70,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "carbs": 19,
+            "fiber": 0,
+            "sugar": 18,
+            "protein": 0
+          }
+        },
+        {
+          "label": "Large",
+          "n": {
+            "kcal": 120,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "carbs": 32,
+            "fiber": 0,
+            "sugar": 30,
+            "protein": 0
+          }
+        },
+        {
+          "label": "XL",
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 0,
+            "carbs": 42,
+            "fiber": 0,
+            "sugar": 41,
+            "protein": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sausage-egg-cheese-croissant",
+      "name": "Sausage, Egg & Cheese Croissant",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 172,
+          "n": {
+            "kcal": 580,
+            "fat": 43,
+            "satFat": 19,
+            "cholesterol": 205,
+            "sodium": 1200,
+            "carbs": 30,
+            "fiber": 1,
+            "sugar": 4,
+            "protein": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon-egg-cheese-croissant",
+      "name": "Bacon, Egg & Cheese Croissant",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 132,
+          "n": {
+            "kcal": 430,
+            "fat": 26,
+            "satFat": 13,
+            "cholesterol": 175,
+            "sodium": 1010,
+            "carbs": 29,
+            "fiber": 1,
+            "sugar": 4,
+            "protein": 18
+          }
+        }
+      ]
+    },
+    {
+      "id": "sausage-egg-cheese-biscuit",
+      "name": "Sausage, Egg & Cheese Biscuit",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 206,
+          "n": {
+            "kcal": 630,
+            "fat": 44,
+            "satFat": 20,
+            "cholesterol": 175,
+            "sodium": 1910,
+            "carbs": 39,
+            "fiber": 1,
+            "sugar": 4,
+            "protein": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "french-toast-sticks",
+      "name": "French Toast Sticks",
+      "category": "Breakfast",
+      "role": "breakfast",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 191,
+          "n": {
+            "kcal": 590,
+            "fat": 25,
+            "satFat": 4.5,
+            "cholesterol": 0,
+            "sodium": 540,
+            "carbs": 82,
+            "fiber": 3,
+            "sugar": 36,
+            "protein": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "arbys-sauce",
+      "name": "Arby's Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 14,
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "cholesterol": 0,
+            "sodium": 180,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "horsey-sauce",
+      "name": "Horsey Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 14,
+          "n": {
+            "kcal": 60,
+            "fat": 5,
+            "satFat": 1,
+            "cholesterol": 5,
+            "sodium": 150,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ranch-dipping-sauce",
+      "name": "Ranch Dipping Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 28,
+          "n": {
+            "kcal": 100,
+            "fat": 10,
+            "satFat": 2,
+            "cholesterol": 15,
+            "sodium": 135,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheddar-cheese-sauce",
+      "name": "Cheddar Cheese Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 serving",
+          "grams": 43,
+          "n": {
+            "kcal": 50,
+            "fat": 3.5,
+            "satFat": 0.5,
+            "cholesterol": 0,
+            "sodium": 370,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 1
+          }
+        }
+      ]
+    }
+  ]
+}

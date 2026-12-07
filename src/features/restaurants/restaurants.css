@@ -1,0 +1,233 @@
+.rs-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.rs-strip {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 2px 4px 10px;
+  scrollbar-width: none;
+}
+
+.rs-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.rs-tile {
+  position: relative;
+  isolation: isolate;
+  min-height: 82px;
+  padding: 12px 16px 10px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 2px;
+  text-align: left;
+  color: var(--brand-text);
+  animation: cascade 480ms var(--ease-pop) both;
+}
+
+.rs-tile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(118deg, var(--brand) 0 72%, var(--brand2) 72% 78%, var(--brand) 78%);
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+}
+
+.rs-tile::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: var(--accent2);
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+  transform: translate(5px, 5px);
+  transition: transform 180ms var(--ease-pop);
+}
+
+.rs-tile:active {
+  transform: translateX(3px);
+}
+
+.rs-tile:active::after {
+  transform: translate(1px, 1px);
+}
+
+.rs-tile.small {
+  flex: 0 0 132px;
+  min-height: 56px;
+}
+
+.rs-tile-name {
+  font-family: var(--font-display);
+  font-size: 25px;
+  line-height: 0.95;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.rs-tile.small .rs-tile-name {
+  font-size: 20px;
+}
+
+.rs-tile-kind {
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.rs-tile-fav {
+  position: absolute;
+  top: 6px;
+  right: 16px;
+  font-size: 14px;
+}
+
+.rs-hero {
+  position: relative;
+  isolation: isolate;
+  padding: 18px 22px 16px;
+  margin: 2px 0 16px;
+  color: var(--brand-text);
+}
+
+.rs-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(112deg, var(--brand) 0 66%, var(--brand2) 66% 71%, var(--brand) 71% 100%);
+  clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
+}
+
+.rs-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: var(--accent2);
+  clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
+  transform: translate(7px, 7px);
+}
+
+.rs-hero-name {
+  font-family: var(--font-display);
+  font-size: 52px;
+  line-height: 0.88;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  transform: skewX(-7deg);
+}
+
+.rs-hero.compact .rs-hero-name {
+  font-size: 38px;
+}
+
+.rs-hero-meta {
+  margin-top: 6px;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.rs-cats {
+  position: sticky;
+  top: -16px;
+  z-index: 2;
+  margin: 0 -16px 10px;
+  padding: 10px 16px 8px;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+}
+
+.rs-kcal {
+  font-family: var(--font-display);
+  font-size: 22px;
+  letter-spacing: 0.02em;
+}
+
+.rs-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rs-quick {
+  width: 34px;
+  height: 32px;
+  color: var(--accent);
+}
+
+.rs-chip-mini {
+  position: relative;
+  isolation: isolate;
+  display: inline-block;
+  padding: 0 8px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  color: var(--brand-text);
+  text-transform: uppercase;
+}
+
+.rs-chip-mini::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--brand);
+  clip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%);
+}
+
+.rs-item-head {
+  margin-bottom: 12px;
+}
+
+.rs-item-head .rs-chip-mini {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.rs-kcal-big {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.rs-kcal-big .big-num {
+  font-size: 64px;
+  transform: skewX(-6deg);
+  text-shadow: 4px 4px 0 var(--accent2);
+}
+
+.rs-stepper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+}
+
+.rs-stepper .big-num {
+  min-width: 60px;
+  text-align: center;
+}
+
+.rs-source {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 8px 4px 0;
+  font-size: 12.5px;
+}
+
+.rs-source a {
+  color: var(--muted);
+}

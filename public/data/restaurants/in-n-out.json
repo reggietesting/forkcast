@@ -1,0 +1,1512 @@
+{
+  "id": "in-n-out",
+  "name": "In-N-Out Burger",
+  "colors": [
+    "#E31837",
+    "#FFD200"
+  ],
+  "sources": [
+    {
+      "url": "https://www.in-n-out.com/docs/default-source/downloads/nutrition_info.pdf",
+      "official": true,
+      "fetched": "2026-12-07",
+      "sourceDate": "2026-01"
+    }
+  ],
+  "categories": [
+    "Burgers",
+    "Fries",
+    "Shakes",
+    "Drinks"
+  ],
+  "items": [
+    {
+      "id": "hamburger",
+      "name": "Hamburger (with onion)",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 209,
+          "n": {
+            "kcal": 360,
+            "fat": 16,
+            "satFat": 5,
+            "carbs": 38,
+            "fiber": 2,
+            "sugar": 8,
+            "protein": 16,
+            "sodium": 670,
+            "cholesterol": 35
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Protein Style (bun replaced with lettuce)",
+          "n": {
+            "kcal": -150,
+            "fat": -2,
+            "satFat": -0.5,
+            "carbs": -29,
+            "fiber": 0,
+            "sugar": -2,
+            "protein": -4,
+            "sodium": -280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Mustard & ketchup instead of spread",
+          "n": {
+            "kcal": -60,
+            "fat": -6,
+            "satFat": -1,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": -60,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheeseburger",
+      "name": "Cheeseburger (with onion)",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 229,
+          "n": {
+            "kcal": 430,
+            "fat": 21,
+            "satFat": 8,
+            "carbs": 40,
+            "fiber": 2,
+            "sugar": 9,
+            "protein": 20,
+            "sodium": 1080,
+            "cholesterol": 55
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Protein Style (bun replaced with lettuce)",
+          "n": {
+            "kcal": -150,
+            "fat": -2,
+            "satFat": 0,
+            "carbs": -29,
+            "fiber": 0,
+            "sugar": -2,
+            "protein": -4,
+            "sodium": -280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Mustard & ketchup instead of spread",
+          "n": {
+            "kcal": -50,
+            "fat": -6,
+            "satFat": -1,
+            "carbs": -1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": -60,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "double-double",
+      "name": "Double-Double (with onion)",
+      "category": "Burgers",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 287,
+          "n": {
+            "kcal": 610,
+            "fat": 34,
+            "satFat": 15,
+            "carbs": 42,
+            "fiber": 2,
+            "sugar": 9,
+            "protein": 34,
+            "sodium": 1670,
+            "cholesterol": 110
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Protein Style (bun replaced with lettuce)",
+          "n": {
+            "kcal": -150,
+            "fat": -2,
+            "satFat": 0,
+            "carbs": -30,
+            "fiber": 0,
+            "sugar": -2,
+            "protein": -4,
+            "sodium": -280,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Mustard & ketchup instead of spread",
+          "n": {
+            "kcal": -60,
+            "fat": -7,
+            "satFat": -1,
+            "carbs": -1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": -70,
+            "cholesterol": -5
+          }
+        }
+      ]
+    },
+    {
+      "id": "french-fries",
+      "name": "French Fries",
+      "category": "Fries",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 125,
+          "n": {
+            "kcal": 360,
+            "fat": 15,
+            "satFat": 1.5,
+            "carbs": 49,
+            "fiber": 6,
+            "sugar": 0,
+            "protein": 6,
+            "sodium": 150,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chocolate-shake",
+      "name": "Chocolate Shake",
+      "category": "Shakes",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "15 oz",
+          "ml": 444,
+          "n": {
+            "kcal": 610,
+            "fat": 30,
+            "satFat": 19,
+            "carbs": 74,
+            "fiber": 0,
+            "sugar": 61,
+            "protein": 16,
+            "sodium": 370,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "vanilla-shake",
+      "name": "Vanilla Shake",
+      "category": "Shakes",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "15 oz",
+          "ml": 444,
+          "n": {
+            "kcal": 590,
+            "fat": 31,
+            "satFat": 20,
+            "carbs": 66,
+            "fiber": 0,
+            "sugar": 55,
+            "protein": 16,
+            "sodium": 360,
+            "cholesterol": 115
+          }
+        }
+      ]
+    },
+    {
+      "id": "strawberry-shake",
+      "name": "Strawberry Shake",
+      "category": "Shakes",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "15 oz",
+          "ml": 444,
+          "n": {
+            "kcal": 610,
+            "fat": 30,
+            "satFat": 19,
+            "carbs": 74,
+            "fiber": 0,
+            "sugar": 63,
+            "protein": 15,
+            "sodium": 350,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "15 oz",
+          "ml": 444,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "milk",
+      "name": "Milk",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "10 oz",
+          "ml": 296,
+          "n": {
+            "kcal": 160,
+            "fat": 7,
+            "satFat": 4,
+            "carbs": 16,
+            "fiber": 0,
+            "sugar": 16,
+            "protein": 10,
+            "sodium": 160,
+            "cholesterol": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "hot-cocoa",
+      "name": "Hot Cocoa",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "8 oz",
+          "ml": 237,
+          "n": {
+            "kcal": 160,
+            "fat": 3,
+            "satFat": 2.5,
+            "carbs": 33,
+            "fiber": 2,
+            "sugar": 29,
+            "protein": 2,
+            "sodium": 240,
+            "cholesterol": 0
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "With Marshmallows",
+          "n": {
+            "kcal": 20,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 5,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "coca-cola",
+      "name": "Coca-Cola",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (11 oz)",
+          "ml": 325,
+          "n": {
+            "kcal": 130,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 37,
+            "fiber": 0,
+            "sugar": 37,
+            "protein": 0,
+            "sodium": 35,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (15 oz)",
+          "ml": 444,
+          "n": {
+            "kcal": 180,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 50,
+            "fiber": 0,
+            "sugar": 50,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (22 oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 270,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 74,
+            "fiber": 0,
+            "sugar": 74,
+            "protein": 0,
+            "sodium": 75,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large (29 oz)",
+          "ml": 858,
+          "n": {
+            "kcal": 360,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 97,
+            "fiber": 0,
+            "sugar": 97,
+            "protein": 0,
+            "sodium": 95,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Small, no ice (14 oz)",
+          "ml": 414,
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 47,
+            "fiber": 0,
+            "sugar": 47,
+            "protein": 0,
+            "sodium": 45,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium, no ice (20 oz)",
+          "ml": 591,
+          "n": {
+            "kcal": 240,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 67,
+            "fiber": 0,
+            "sugar": 67,
+            "protein": 0,
+            "sodium": 65,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large, no ice (30 oz)",
+          "ml": 887,
+          "n": {
+            "kcal": 370,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 101,
+            "fiber": 0,
+            "sugar": 101,
+            "protein": 0,
+            "sodium": 100,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large, no ice (42 oz)",
+          "ml": 1242,
+          "n": {
+            "kcal": 520,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 141,
+            "fiber": 0,
+            "sugar": 141,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "diet-coke",
+      "name": "Diet Coke",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (11 oz)",
+          "ml": 325,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 45,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (15 oz)",
+          "ml": 444,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 60,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (22 oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 90,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large (29 oz)",
+          "ml": 858,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 115,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Small, no ice (14 oz)",
+          "ml": 414,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium, no ice (20 oz)",
+          "ml": 591,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 80,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large, no ice (30 oz)",
+          "ml": 887,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0.5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 120,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large, no ice (42 oz)",
+          "ml": 1242,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 170,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "cherry-coke",
+      "name": "Cherry Coke",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (11 oz)",
+          "ml": 325,
+          "n": {
+            "kcal": 140,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 38,
+            "fiber": 0,
+            "sugar": 38,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (15 oz)",
+          "ml": 444,
+          "n": {
+            "kcal": 190,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 52,
+            "fiber": 0,
+            "sugar": 52,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (22 oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 280,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 77,
+            "fiber": 0,
+            "sugar": 77,
+            "protein": 0,
+            "sodium": 75,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large (29 oz)",
+          "ml": 858,
+          "n": {
+            "kcal": 370,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 101,
+            "fiber": 0,
+            "sugar": 101,
+            "protein": 0,
+            "sodium": 100,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Small, no ice (14 oz)",
+          "ml": 414,
+          "n": {
+            "kcal": 180,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 49,
+            "fiber": 0,
+            "sugar": 49,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium, no ice (20 oz)",
+          "ml": 591,
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 70,
+            "fiber": 0,
+            "sugar": 70,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large, no ice (30 oz)",
+          "ml": 887,
+          "n": {
+            "kcal": 380,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 105,
+            "fiber": 0,
+            "sugar": 105,
+            "protein": 0,
+            "sodium": 105,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large, no ice (42 oz)",
+          "ml": 1242,
+          "n": {
+            "kcal": 540,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 146,
+            "fiber": 0,
+            "sugar": 146,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "7up",
+      "name": "7UP",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (11 oz)",
+          "ml": 325,
+          "n": {
+            "kcal": 130,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 35,
+            "fiber": 0,
+            "sugar": 35,
+            "protein": 0,
+            "sodium": 45,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (15 oz)",
+          "ml": 444,
+          "n": {
+            "kcal": 180,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 48,
+            "fiber": 0,
+            "sugar": 48,
+            "protein": 0,
+            "sodium": 65,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (22 oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 71,
+            "fiber": 0,
+            "sugar": 70,
+            "protein": 0,
+            "sodium": 95,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large (29 oz)",
+          "ml": 858,
+          "n": {
+            "kcal": 350,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 93,
+            "fiber": 0,
+            "sugar": 92,
+            "protein": 0,
+            "sodium": 120,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Small, no ice (14 oz)",
+          "ml": 414,
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 45,
+            "fiber": 0,
+            "sugar": 44,
+            "protein": 0,
+            "sodium": 60,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium, no ice (20 oz)",
+          "ml": 591,
+          "n": {
+            "kcal": 240,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 64,
+            "fiber": 0,
+            "sugar": 63,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large, no ice (30 oz)",
+          "ml": 887,
+          "n": {
+            "kcal": 360,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 96,
+            "fiber": 0,
+            "sugar": 95,
+            "protein": 0,
+            "sodium": 125,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large, no ice (42 oz)",
+          "ml": 1242,
+          "n": {
+            "kcal": 510,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 135,
+            "fiber": 0,
+            "sugar": 133,
+            "protein": 0,
+            "sodium": 180,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "dr-pepper",
+      "name": "Dr Pepper",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (11 oz)",
+          "ml": 325,
+          "n": {
+            "kcal": 130,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 36,
+            "fiber": 0,
+            "sugar": 35,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (15 oz)",
+          "ml": 444,
+          "n": {
+            "kcal": 180,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 49,
+            "fiber": 0,
+            "sugar": 48,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (22 oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 72,
+            "fiber": 0,
+            "sugar": 70,
+            "protein": 0,
+            "sodium": 80,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large (29 oz)",
+          "ml": 858,
+          "n": {
+            "kcal": 350,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 94,
+            "fiber": 0,
+            "sugar": 93,
+            "protein": 0,
+            "sodium": 105,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Small, no ice (14 oz)",
+          "ml": 414,
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 46,
+            "fiber": 0,
+            "sugar": 45,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium, no ice (20 oz)",
+          "ml": 591,
+          "n": {
+            "kcal": 240,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 65,
+            "fiber": 0,
+            "sugar": 64,
+            "protein": 0,
+            "sodium": 75,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large, no ice (30 oz)",
+          "ml": 887,
+          "n": {
+            "kcal": 360,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 98,
+            "fiber": 0,
+            "sugar": 96,
+            "protein": 0,
+            "sodium": 110,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large, no ice (42 oz)",
+          "ml": 1242,
+          "n": {
+            "kcal": 500,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 137,
+            "fiber": 0,
+            "sugar": 134,
+            "protein": 0,
+            "sodium": 150,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "barqs-root-beer",
+      "name": "Barq's Root Beer",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (11 oz)",
+          "ml": 325,
+          "n": {
+            "kcal": 140,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 37,
+            "fiber": 0,
+            "sugar": 37,
+            "protein": 0,
+            "sodium": 65,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (15 oz)",
+          "ml": 444,
+          "n": {
+            "kcal": 190,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 50,
+            "fiber": 0,
+            "sugar": 50,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (22 oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 270,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 74,
+            "fiber": 0,
+            "sugar": 74,
+            "protein": 0,
+            "sodium": 125,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large (29 oz)",
+          "ml": 858,
+          "n": {
+            "kcal": 360,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 97,
+            "fiber": 0,
+            "sugar": 97,
+            "protein": 0,
+            "sodium": 170,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Small, no ice (14 oz)",
+          "ml": 414,
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 47,
+            "fiber": 0,
+            "sugar": 47,
+            "protein": 0,
+            "sodium": 80,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium, no ice (20 oz)",
+          "ml": 591,
+          "n": {
+            "kcal": 250,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 67,
+            "fiber": 0,
+            "sugar": 67,
+            "protein": 0,
+            "sodium": 115,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large, no ice (30 oz)",
+          "ml": 887,
+          "n": {
+            "kcal": 370,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 101,
+            "fiber": 0,
+            "sugar": 101,
+            "protein": 0,
+            "sodium": 170,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large, no ice (42 oz)",
+          "ml": 1242,
+          "n": {
+            "kcal": 520,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 141,
+            "fiber": 0,
+            "sugar": 141,
+            "protein": 0,
+            "sodium": 240,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "signature-pink-lemonade",
+      "name": "Signature Pink Lemonade",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (11 oz)",
+          "ml": 325,
+          "n": {
+            "kcal": 150,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 35,
+            "fiber": 0,
+            "sugar": 33,
+            "protein": 0,
+            "sodium": 25,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (15 oz)",
+          "ml": 444,
+          "n": {
+            "kcal": 200,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 48,
+            "fiber": 0,
+            "sugar": 45,
+            "protein": 0,
+            "sodium": 30,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (22 oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 300,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 70,
+            "fiber": 0,
+            "sugar": 66,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large (29 oz)",
+          "ml": 858,
+          "n": {
+            "kcal": 400,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 93,
+            "fiber": 0,
+            "sugar": 87,
+            "protein": 0,
+            "sodium": 65,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Small, no ice (14 oz)",
+          "ml": 414,
+          "n": {
+            "kcal": 190,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 45,
+            "fiber": 0,
+            "sugar": 42,
+            "protein": 0,
+            "sodium": 30,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium, no ice (20 oz)",
+          "ml": 591,
+          "n": {
+            "kcal": 270,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 64,
+            "fiber": 0,
+            "sugar": 60,
+            "protein": 0,
+            "sodium": 45,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large, no ice (30 oz)",
+          "ml": 887,
+          "n": {
+            "kcal": 410,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 96,
+            "fiber": 0,
+            "sugar": 90,
+            "protein": 0,
+            "sodium": 65,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large, no ice (42 oz)",
+          "ml": 1242,
+          "n": {
+            "kcal": 570,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 134,
+            "fiber": 0,
+            "sugar": 126,
+            "protein": 0,
+            "sodium": 90,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "lite-pink-lemonade",
+      "name": "Lite Pink Lemonade",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (11 oz)",
+          "ml": 325,
+          "n": {
+            "kcal": 5,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 25,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (15 oz)",
+          "ml": 444,
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 4,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 35,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (22 oz)",
+          "ml": 651,
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large (29 oz)",
+          "ml": 858,
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 7,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 65,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Small, no ice (14 oz)",
+          "ml": 414,
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 3,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 30,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium, no ice (20 oz)",
+          "ml": 591,
+          "n": {
+            "kcal": 10,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 5,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 45,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large, no ice (30 oz)",
+          "ml": 887,
+          "n": {
+            "kcal": 15,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 7,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 65,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large, no ice (42 oz)",
+          "ml": 1242,
+          "n": {
+            "kcal": 25,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 10,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 90,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "unsweetened-iced-tea",
+      "name": "Unsweetened Iced Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Small (6 oz)",
+          "ml": 177,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium (9 oz)",
+          "ml": 266,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large (14 oz)",
+          "ml": 414,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large (19 oz)",
+          "ml": 562,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Small, no ice (14 oz)",
+          "ml": 414,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Medium, no ice (20 oz)",
+          "ml": 591,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large, no ice (30 oz)",
+          "ml": 887,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Extra Large, no ice (42 oz)",
+          "ml": 1242,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 0,
+            "cholesterol": 0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1211 @@
+{
+  "id": "raising-canes",
+  "name": "Raising Cane's",
+  "colors": [
+    "#C8102E",
+    "#FFC72C"
+  ],
+  "sources": [
+    {
+      "url": "https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf",
+      "official": true,
+      "fetched": "2026-12-07",
+      "sourceDate": "2026-08"
+    }
+  ],
+  "categories": [
+    "Chicken",
+    "Combos",
+    "Sides",
+    "Sauces",
+    "Drinks"
+  ],
+  "items": [
+    {
+      "id": "chicken-fingers",
+      "name": "Chicken Fingers",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 Finger",
+          "grams": 55,
+          "n": {
+            "kcal": 130,
+            "fat": 6,
+            "satFat": 1,
+            "carbs": 5,
+            "fiber": 0.5,
+            "sugar": 0,
+            "protein": 12,
+            "sodium": 230,
+            "cholesterol": 35
+          }
+        },
+        {
+          "label": "3 Fingers",
+          "grams": 165,
+          "n": {
+            "kcal": 390,
+            "fat": 18,
+            "satFat": 3,
+            "carbs": 15,
+            "fiber": 1.5,
+            "sugar": 0,
+            "protein": 36,
+            "sodium": 690,
+            "cholesterol": 105
+          }
+        },
+        {
+          "label": "4 Fingers",
+          "grams": 220,
+          "n": {
+            "kcal": 520,
+            "fat": 24,
+            "satFat": 4,
+            "carbs": 20,
+            "fiber": 2,
+            "sugar": 0,
+            "protein": 48,
+            "sodium": 920,
+            "cholesterol": 140
+          }
+        },
+        {
+          "label": "6 Fingers",
+          "grams": 330,
+          "n": {
+            "kcal": 780,
+            "fat": 36,
+            "satFat": 6,
+            "carbs": 30,
+            "fiber": 3,
+            "sugar": 0,
+            "protein": 72,
+            "sodium": 1380,
+            "cholesterol": 210
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-sandwich",
+      "name": "Chicken Sandwich",
+      "category": "Chicken",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 297,
+          "n": {
+            "kcal": 810,
+            "fat": 40,
+            "satFat": 6,
+            "carbs": 68,
+            "fiber": 4,
+            "sugar": 13,
+            "protein": 45,
+            "sodium": 1650,
+            "cholesterol": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "three-finger-combo",
+      "name": "3 Finger Combo",
+      "category": "Combos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 Combo",
+          "n": {
+            "kcal": 1050,
+            "fat": 58,
+            "satFat": 9,
+            "carbs": 84,
+            "fiber": 9,
+            "sugar": 8,
+            "protein": 46,
+            "sodium": 1820,
+            "cholesterol": 125
+          }
+        }
+      ]
+    },
+    {
+      "id": "box-combo",
+      "name": "Box Combo",
+      "category": "Combos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 Combo",
+          "n": {
+            "kcal": 1270,
+            "fat": 70,
+            "satFat": 10,
+            "carbs": 99,
+            "fiber": 11,
+            "sugar": 16,
+            "protein": 60,
+            "sodium": 2360,
+            "cholesterol": 165
+          }
+        }
+      ]
+    },
+    {
+      "id": "box-combo-posty-way",
+      "name": "Box Combo - The Posty Way",
+      "category": "Combos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 Combo",
+          "grams": 1444,
+          "n": {
+            "kcal": 1730,
+            "fat": 88,
+            "satFat": 14,
+            "carbs": 174,
+            "fiber": 12,
+            "sugar": 70,
+            "protein": 64,
+            "sodium": 3190,
+            "cholesterol": 175
+          }
+        }
+      ]
+    },
+    {
+      "id": "caniac-combo",
+      "name": "Caniac Combo",
+      "category": "Combos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 Combo",
+          "n": {
+            "kcal": 1810,
+            "fat": 106,
+            "satFat": 15,
+            "carbs": 126,
+            "fiber": 15,
+            "sugar": 20,
+            "protein": 87,
+            "sodium": 3480,
+            "cholesterol": 250
+          }
+        }
+      ]
+    },
+    {
+      "id": "sandwich-combo",
+      "name": "Sandwich Combo",
+      "category": "Combos",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 Combo",
+          "n": {
+            "kcal": 1130,
+            "fat": 56,
+            "satFat": 7,
+            "carbs": 109,
+            "fiber": 9,
+            "sugar": 13,
+            "protein": 50,
+            "sodium": 1890,
+            "cholesterol": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "crinkle-cut-fries",
+      "name": "Crinkle-Cut Fries",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 144,
+          "n": {
+            "kcal": 420,
+            "fat": 21,
+            "satFat": 2,
+            "carbs": 53,
+            "fiber": 6,
+            "sugar": 0,
+            "protein": 5,
+            "sodium": 320,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "texas-toast",
+      "name": "Texas Toast",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "1 slice",
+          "grams": 47,
+          "n": {
+            "kcal": 150,
+            "fat": 4.5,
+            "satFat": 2,
+            "carbs": 23,
+            "fiber": 2,
+            "sugar": 4,
+            "protein": 4,
+            "sodium": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "coleslaw",
+      "name": "Coleslaw",
+      "category": "Sides",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "Regular",
+          "grams": 87,
+          "n": {
+            "kcal": 90,
+            "fat": 6,
+            "satFat": 1,
+            "carbs": 10,
+            "fiber": 2,
+            "sugar": 8,
+            "protein": 1,
+            "sodium": 310
+          }
+        }
+      ]
+    },
+    {
+      "id": "canes-sauce",
+      "name": "Cane's Sauce",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1.5 oz cup",
+          "grams": 43,
+          "n": {
+            "kcal": 190,
+            "fat": 18,
+            "satFat": 3,
+            "carbs": 6,
+            "fiber": 0.5,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 570,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "honey-mustard",
+      "name": "Honey Mustard",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1.7 oz cup",
+          "grams": 48,
+          "n": {
+            "kcal": 140,
+            "fat": 8,
+            "satFat": 2,
+            "carbs": 16,
+            "fiber": 0.5,
+            "sugar": 13,
+            "protein": 0.5,
+            "sodium": 240,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ketchup",
+      "name": "Ketchup (Dip N Squeeze Cup)",
+      "category": "Sauces",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 pack",
+          "grams": 27,
+          "n": {
+            "kcal": 35,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 8,
+            "fiber": 0,
+            "sugar": 6,
+            "protein": 0,
+            "sodium": 250,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-tea",
+      "name": "Sweet Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 130,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 33,
+            "fiber": 0,
+            "sugar": 33,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 230,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 60,
+            "fiber": 0,
+            "sugar": 60,
+            "protein": 0,
+            "sodium": 25,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 340,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 88,
+            "fiber": 0,
+            "sugar": 88,
+            "protein": 0,
+            "sodium": 35,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "unsweet-tea",
+      "name": "Unsweet Tea",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 25,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 35,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "lemonade",
+      "name": "Lemonade",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 160,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 41,
+            "fiber": 0,
+            "sugar": 40,
+            "protein": 0,
+            "sodium": 10,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 290,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 76,
+            "fiber": 0,
+            "sugar": 73,
+            "protein": 0,
+            "sodium": 20,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 420,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 111,
+            "fiber": 0,
+            "sugar": 107,
+            "protein": 0,
+            "sodium": 35,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "half-sweet-half-lemonade",
+      "name": "Half Sweet/Half Lemonade",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 140,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 37,
+            "fiber": 0,
+            "sugar": 37,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 68,
+            "fiber": 0,
+            "sugar": 67,
+            "protein": 0,
+            "sodium": 25,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 380,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 99,
+            "fiber": 0,
+            "sugar": 97,
+            "protein": 0,
+            "sodium": 35,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "half-unsweet-half-lemonade",
+      "name": "Half Unsweet/Half Lemonade",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 80,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 20,
+            "fiber": 0,
+            "sugar": 20,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 150,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 38,
+            "fiber": 0,
+            "sugar": 37,
+            "protein": 0,
+            "sodium": 25,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 210,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 55,
+            "fiber": 0,
+            "sugar": 53,
+            "protein": 0,
+            "sodium": 35,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "half-sweet-half-unsweet",
+      "name": "Half Sweet/Half Unsweet",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 60,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 16,
+            "fiber": 0,
+            "sugar": 16,
+            "protein": 0,
+            "sodium": 15,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 120,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 30,
+            "fiber": 0,
+            "sugar": 30,
+            "protein": 0,
+            "sodium": 25,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 44,
+            "fiber": 0,
+            "sugar": 44,
+            "protein": 0,
+            "sodium": 35,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "coca-cola",
+      "name": "Coca-Cola",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 150,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 42,
+            "fiber": 0,
+            "sugar": 42,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 280,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 77,
+            "fiber": 0,
+            "sugar": 77,
+            "protein": 0,
+            "sodium": 75,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 410,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 111,
+            "fiber": 0,
+            "sugar": 111,
+            "protein": 0,
+            "sodium": 105,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "diet-coke",
+      "name": "Diet Coke",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 90,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 135,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "coca-cola-zero",
+      "name": "Coca-Cola Zero",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 75,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 110,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 140,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 38,
+            "fiber": 0,
+            "sugar": 38,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 70,
+            "fiber": 0,
+            "sugar": 70,
+            "protein": 0,
+            "sodium": 130,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 380,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 101,
+            "fiber": 0,
+            "sugar": 101,
+            "protein": 0,
+            "sodium": 190,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "dr-pepper",
+      "name": "Dr Pepper",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 140,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 39,
+            "fiber": 0,
+            "sugar": 38,
+            "protein": 0,
+            "sodium": 45,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 260,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 72,
+            "fiber": 0,
+            "sugar": 70,
+            "protein": 0,
+            "sodium": 80,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 380,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 104,
+            "fiber": 0,
+            "sugar": 102,
+            "protein": 0,
+            "sodium": 115,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pepsi",
+      "name": "Pepsi",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 150,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 41,
+            "fiber": 0,
+            "sugar": 41,
+            "protein": 0,
+            "sodium": 30,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 280,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 76,
+            "fiber": 0,
+            "sugar": 76,
+            "protein": 0,
+            "sodium": 60,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 410,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 110,
+            "fiber": 0,
+            "sugar": 110,
+            "protein": 0,
+            "sodium": 85,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "diet-pepsi",
+      "name": "Diet Pepsi",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 55,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 105,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 0,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 150,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "mountain-dew",
+      "name": "Mountain Dew",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 170,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 44,
+            "fiber": 0,
+            "sugar": 44,
+            "protein": 0,
+            "sodium": 50,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 310,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 81,
+            "fiber": 0,
+            "sugar": 80,
+            "protein": 0,
+            "sodium": 95,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 450,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 117,
+            "fiber": 0,
+            "sugar": 117,
+            "protein": 0,
+            "sodium": 140,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "fanta-orange",
+      "name": "Fanta Orange",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 150,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 41,
+            "fiber": 0,
+            "sugar": 41,
+            "protein": 0,
+            "sodium": 40,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 280,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 76,
+            "fiber": 0,
+            "sugar": 76,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 410,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 111,
+            "fiber": 0,
+            "sugar": 110,
+            "protein": 0,
+            "sodium": 105,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "barqs-root-beer",
+      "name": "Barq's Root Beer",
+      "category": "Drinks",
+      "role": "drink",
+      "sizes": [
+        {
+          "label": "Kid's",
+          "ml": 355,
+          "n": {
+            "kcal": 150,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 42,
+            "fiber": 0,
+            "sugar": 42,
+            "protein": 0,
+            "sodium": 70,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Regular",
+          "ml": 651,
+          "n": {
+            "kcal": 280,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 77,
+            "fiber": 0,
+            "sugar": 77,
+            "protein": 0,
+            "sodium": 130,
+            "cholesterol": 0
+          }
+        },
+        {
+          "label": "Large",
+          "ml": 946,
+          "n": {
+            "kcal": 410,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 112,
+            "fiber": 0,
+            "sugar": 112,
+            "protein": 0,
+            "sodium": 190,
+            "cholesterol": 0
+          }
+        }
+      ]
+    }
+  ]
+}

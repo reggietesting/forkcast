@@ -1,0 +1,1052 @@
+{
+  "id": "dominos",
+  "name": "Domino's",
+  "colors": [
+    "#006491",
+    "#E31837"
+  ],
+  "sources": [
+    {
+      "url": "https://cache.dominos.com/olo/6_168_0/assets/build/market/US/_en/pdf/DominosNutritionGuide.pdf",
+      "official": true,
+      "fetched": "2026-12-07",
+      "sourceDate": "2025-11"
+    }
+  ],
+  "categories": [
+    "Pizzas",
+    "Specialty Pizzas",
+    "Chicken & Wings",
+    "Sandwiches",
+    "Pasta",
+    "Breads",
+    "Desserts",
+    "Dipping Cups"
+  ],
+  "items": [
+    {
+      "id": "cheese-pizza",
+      "name": "Cheese Pizza, Large 14\" Hand Tossed (1 slice)",
+      "category": "Pizzas",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 slice (1/8 of pizza)",
+          "n": {
+            "kcal": 285,
+            "fat": 10.5,
+            "satFat": 4.5,
+            "carbs": 34,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 11,
+            "sodium": 595,
+            "cholesterol": 25
+          }
+        }
+      ],
+      "mods": [
+        {
+          "label": "Light Cheese",
+          "n": {
+            "kcal": -20,
+            "fat": -1,
+            "satFat": -1,
+            "carbs": -1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": -2,
+            "sodium": -80,
+            "cholesterol": -5
+          }
+        },
+        {
+          "label": "Extra Cheese",
+          "n": {
+            "kcal": 40,
+            "fat": 3,
+            "satFat": 1.5,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 2,
+            "sodium": 110,
+            "cholesterol": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "pepperoni-pizza",
+      "name": "Pepperoni Pizza, Large 14\" Hand Tossed (1 slice)",
+      "category": "Pizzas",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 slice (1/8 of pizza)",
+          "n": {
+            "kcal": 295,
+            "fat": 12,
+            "satFat": 4.5,
+            "carbs": 33,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 11,
+            "sodium": 665,
+            "cholesterol": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "deluxe",
+      "name": "The People's Pizza - Deluxe, Large 14\" Hand Tossed (1 slice)",
+      "category": "Specialty Pizzas",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 slice (1/8 of pizza)",
+          "grams": 135,
+          "n": {
+            "kcal": 340,
+            "fat": 16,
+            "satFat": 7,
+            "carbs": 35,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 13,
+            "sodium": 680,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "extravaganzza",
+      "name": "ExtravaganZZa Pizza, Large 14\" Hand Tossed (1 slice)",
+      "category": "Specialty Pizzas",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 slice (1/8 of pizza)",
+          "grams": 153,
+          "n": {
+            "kcal": 380,
+            "fat": 19,
+            "satFat": 8,
+            "carbs": 36,
+            "fiber": 2,
+            "sugar": 3,
+            "protein": 16,
+            "sodium": 900,
+            "cholesterol": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "honolulu-hawaiian",
+      "name": "Honolulu Hawaiian Pizza, Large 14\" Hand Tossed (1 slice)",
+      "category": "Specialty Pizzas",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 slice (1/8 of pizza)",
+          "grams": 132,
+          "n": {
+            "kcal": 330,
+            "fat": 14,
+            "satFat": 6,
+            "carbs": 36,
+            "fiber": 1,
+            "sugar": 4,
+            "protein": 14,
+            "sodium": 760,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "meatzza",
+      "name": "MeatZZa Pizza, Large 14\" Hand Tossed (1 slice)",
+      "category": "Specialty Pizzas",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 slice (1/8 of pizza)",
+          "grams": 133,
+          "n": {
+            "kcal": 370,
+            "fat": 18,
+            "satFat": 8,
+            "carbs": 34,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 15,
+            "sodium": 850,
+            "cholesterol": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "memphis-bbq-chicken",
+      "name": "Memphis BBQ Chicken Pizza, Large 14\" Hand Tossed (1 slice)",
+      "category": "Specialty Pizzas",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 slice (1/8 of pizza)",
+          "grams": 128,
+          "n": {
+            "kcal": 350,
+            "fat": 14,
+            "satFat": 7,
+            "carbs": 39,
+            "fiber": 1,
+            "sugar": 7,
+            "protein": 15,
+            "sodium": 680,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "pacific-veggie",
+      "name": "Pacific Veggie Pizza, Large 14\" Hand Tossed (1 slice)",
+      "category": "Specialty Pizzas",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 slice (1/8 of pizza)",
+          "grams": 131,
+          "n": {
+            "kcal": 310,
+            "fat": 13,
+            "satFat": 6,
+            "carbs": 35,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 12,
+            "sodium": 630,
+            "cholesterol": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "philly-cheese-steak-pizza",
+      "name": "Philly Cheese Steak Pizza, Large 14\" Hand Tossed (1 slice)",
+      "category": "Specialty Pizzas",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 slice (1/8 of pizza)",
+          "grams": 118,
+          "n": {
+            "kcal": 310,
+            "fat": 13,
+            "satFat": 7,
+            "carbs": 33,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 13,
+            "sodium": 720,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "spicy-chicken-bacon-ranch",
+      "name": "Spicy Chicken Bacon Ranch Pizza, Large 14\" Hand Tossed (1 slice)",
+      "category": "Specialty Pizzas",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 slice (1/8 of pizza)",
+          "grams": 135,
+          "n": {
+            "kcal": 410,
+            "fat": 22,
+            "satFat": 8,
+            "carbs": 34,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 16,
+            "sodium": 1090,
+            "cholesterol": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "spinach-feta",
+      "name": "Spinach & Feta Pizza, Large 14\" Hand Tossed (1 slice)",
+      "category": "Specialty Pizzas",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 slice (1/8 of pizza)",
+          "grams": 115,
+          "n": {
+            "kcal": 320,
+            "fat": 15,
+            "satFat": 8,
+            "carbs": 33,
+            "fiber": 1,
+            "sugar": 2,
+            "protein": 13,
+            "sodium": 610,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "ultimate-pepperoni",
+      "name": "Ultimate Pepperoni Pizza, Large 14\" Hand Tossed (1 slice)",
+      "category": "Specialty Pizzas",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 slice (1/8 of pizza)",
+          "grams": 125,
+          "n": {
+            "kcal": 360,
+            "fat": 18,
+            "satFat": 8,
+            "carbs": 34,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 15,
+            "sodium": 830,
+            "cholesterol": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "wisconsin-6-cheese",
+      "name": "Wisconsin 6 Cheese Pizza, Large 14\" Hand Tossed (1 slice)",
+      "category": "Specialty Pizzas",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 slice (1/8 of pizza)",
+          "grams": 122,
+          "n": {
+            "kcal": 330,
+            "fat": 15,
+            "satFat": 7,
+            "carbs": 35,
+            "fiber": 1,
+            "sugar": 3,
+            "protein": 14,
+            "sodium": 670,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "plain-wings",
+      "name": "Plain Wings (No sauce)",
+      "category": "Chicken & Wings",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "4 pieces",
+          "grams": 91,
+          "n": {
+            "kcal": 250,
+            "fat": 20,
+            "satFat": 5,
+            "carbs": 8,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 14,
+            "sodium": 720,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "honey-bbq-wings",
+      "name": "Honey BBQ Wings",
+      "category": "Chicken & Wings",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "4 pieces",
+          "grams": 119,
+          "n": {
+            "kcal": 310,
+            "fat": 20,
+            "satFat": 5,
+            "carbs": 22,
+            "fiber": 0,
+            "sugar": 13,
+            "protein": 15,
+            "sodium": 940,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "hot-buffalo-wings",
+      "name": "Hot Buffalo Wings",
+      "category": "Chicken & Wings",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "4 pieces",
+          "grams": 119,
+          "n": {
+            "kcal": 260,
+            "fat": 20,
+            "satFat": 5,
+            "carbs": 9,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 15,
+            "sodium": 1520,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "mild-buffalo-wings",
+      "name": "Mild Buffalo Wings",
+      "category": "Chicken & Wings",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "4 pieces",
+          "grams": 119,
+          "n": {
+            "kcal": 260,
+            "fat": 20,
+            "satFat": 5,
+            "carbs": 10,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 15,
+            "sodium": 1420,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "garlic-parmesan-wings",
+      "name": "Garlic Parmesan Wings",
+      "category": "Chicken & Wings",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "4 pieces",
+          "grams": 119,
+          "n": {
+            "kcal": 390,
+            "fat": 34,
+            "satFat": 8,
+            "carbs": 10,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 15,
+            "sodium": 960,
+            "cholesterol": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-mango-habanero-wings",
+      "name": "Sweet Mango Habanero Wings",
+      "category": "Chicken & Wings",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "4 pieces",
+          "grams": 119,
+          "n": {
+            "kcal": 310,
+            "fat": 20,
+            "satFat": 5,
+            "carbs": 21,
+            "fiber": 0,
+            "sugar": 10,
+            "protein": 15,
+            "sodium": 790,
+            "cholesterol": 110
+          }
+        }
+      ]
+    },
+    {
+      "id": "boneless-chicken",
+      "name": "Boneless Chicken",
+      "category": "Chicken & Wings",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "3 pieces",
+          "grams": 75,
+          "n": {
+            "kcal": 170,
+            "fat": 7,
+            "satFat": 1.5,
+            "carbs": 18,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 9,
+            "sodium": 660,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "buffalo-chicken-sandwich",
+      "name": "Buffalo Chicken Sandwich",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1/2 sandwich",
+          "grams": 174,
+          "n": {
+            "kcal": 420,
+            "fat": 20,
+            "satFat": 7,
+            "carbs": 39,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 20,
+            "sodium": 1300,
+            "cholesterol": 55
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-bacon-ranch-sandwich",
+      "name": "Chicken Bacon Ranch Sandwich",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1/2 sandwich",
+          "grams": 157,
+          "n": {
+            "kcal": 450,
+            "fat": 22,
+            "satFat": 8,
+            "carbs": 37,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 23,
+            "sodium": 1190,
+            "cholesterol": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-parm-sandwich",
+      "name": "Chicken Parm Sandwich",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1/2 sandwich",
+          "grams": 161,
+          "n": {
+            "kcal": 400,
+            "fat": 15,
+            "satFat": 7,
+            "carbs": 38,
+            "fiber": 0,
+            "sugar": 2,
+            "protein": 24,
+            "sodium": 1050,
+            "cholesterol": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "italian-sandwich",
+      "name": "Italian Sandwich",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1/2 sandwich",
+          "grams": 163,
+          "n": {
+            "kcal": 420,
+            "fat": 20,
+            "satFat": 9,
+            "carbs": 37,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 21,
+            "sodium": 1530,
+            "cholesterol": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "philly-cheese-steak-sandwich",
+      "name": "Philly Cheese Steak Sandwich",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1/2 sandwich",
+          "grams": 164,
+          "n": {
+            "kcal": 380,
+            "fat": 15,
+            "satFat": 8,
+            "carbs": 38,
+            "fiber": 0,
+            "sugar": 3,
+            "protein": 20,
+            "sodium": 1280,
+            "cholesterol": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-spicy-chicken-habanero-sandwich",
+      "name": "Sweet & Spicy Chicken Habanero Sandwich",
+      "category": "Sandwiches",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1/2 sandwich",
+          "grams": 170,
+          "n": {
+            "kcal": 390,
+            "fat": 14,
+            "satFat": 7,
+            "carbs": 44,
+            "fiber": 0,
+            "sugar": 6,
+            "protein": 21,
+            "sodium": 1080,
+            "cholesterol": 55
+          }
+        }
+      ]
+    },
+    {
+      "id": "chicken-alfredo-pasta",
+      "name": "Chicken Alfredo Pasta",
+      "category": "Pasta",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Dish",
+          "grams": 326,
+          "n": {
+            "kcal": 590,
+            "fat": 28,
+            "satFat": 17,
+            "carbs": 60,
+            "fiber": 2,
+            "sugar": 5,
+            "protein": 24,
+            "sodium": 1020,
+            "cholesterol": 100
+          }
+        },
+        {
+          "label": "1/2 Bread Bowl",
+          "grams": 264,
+          "n": {
+            "kcal": 660,
+            "fat": 24,
+            "satFat": 10,
+            "carbs": 87,
+            "fiber": 3,
+            "sugar": 5,
+            "protein": 22,
+            "sodium": 950,
+            "cholesterol": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "italian-sausage-marinara-pasta",
+      "name": "Italian Sausage Marinara Pasta",
+      "category": "Pasta",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "Dish",
+          "grams": 369,
+          "n": {
+            "kcal": 680,
+            "fat": 35,
+            "satFat": 15,
+            "carbs": 65,
+            "fiber": 3,
+            "sugar": 11,
+            "protein": 26,
+            "sodium": 1230,
+            "cholesterol": 65
+          }
+        },
+        {
+          "label": "1/2 Bread Bowl",
+          "grams": 283,
+          "n": {
+            "kcal": 700,
+            "fat": 28,
+            "satFat": 9,
+            "carbs": 89,
+            "fiber": 3,
+            "sugar": 8,
+            "protein": 23,
+            "sodium": 1050,
+            "cholesterol": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "mac-and-cheese",
+      "name": "5-Cheese Mac & Cheese",
+      "category": "Pasta",
+      "role": "main",
+      "sizes": [
+        {
+          "label": "1 Dish",
+          "grams": 360,
+          "n": {
+            "kcal": 830,
+            "fat": 50,
+            "satFat": 31,
+            "carbs": 64,
+            "fiber": 2,
+            "sugar": 6,
+            "protein": 30,
+            "sodium": 1680,
+            "cholesterol": 145
+          }
+        }
+      ]
+    },
+    {
+      "id": "garlic-bread-bites",
+      "name": "Garlic Bread Bites",
+      "category": "Breads",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "4 pieces",
+          "grams": 62,
+          "n": {
+            "kcal": 210,
+            "fat": 9,
+            "satFat": 4,
+            "carbs": 27,
+            "fiber": 1,
+            "sugar": 1,
+            "protein": 5,
+            "sodium": 200,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "parmesan-bread-bites",
+      "name": "Parmesan Bread Bites",
+      "category": "Breads",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "4 pieces",
+          "grams": 63,
+          "n": {
+            "kcal": 210,
+            "fat": 9,
+            "satFat": 4.5,
+            "carbs": 27,
+            "fiber": 1,
+            "sugar": 1,
+            "protein": 5,
+            "sodium": 220,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "stuffed-cheesy-bread",
+      "name": "Stuffed Cheesy Bread",
+      "category": "Breads",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "1 piece",
+          "grams": 49,
+          "n": {
+            "kcal": 150,
+            "fat": 7,
+            "satFat": 3,
+            "carbs": 16,
+            "fiber": 1,
+            "sugar": 1,
+            "protein": 6,
+            "sodium": 250,
+            "cholesterol": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "pepperoni-stuffed-cheesy-bread",
+      "name": "Pepperoni Stuffed Cheesy Bread",
+      "category": "Breads",
+      "role": "side",
+      "sizes": [
+        {
+          "label": "1 piece",
+          "grams": 52,
+          "n": {
+            "kcal": 170,
+            "fat": 8,
+            "satFat": 3.5,
+            "carbs": 16,
+            "fiber": 1,
+            "sugar": 1,
+            "protein": 7,
+            "sodium": 310,
+            "cholesterol": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "lava-crunch-cake",
+      "name": "Chocolate Lava Crunch Cake",
+      "category": "Desserts",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 cake",
+          "grams": 85,
+          "n": {
+            "kcal": 350,
+            "fat": 17,
+            "satFat": 10,
+            "carbs": 47,
+            "fiber": 1,
+            "sugar": 30,
+            "protein": 4,
+            "sodium": 180,
+            "cholesterol": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "marbled-cookie-brownie",
+      "name": "Marbled Cookie Brownie",
+      "category": "Desserts",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "1 brownie",
+          "grams": 43,
+          "n": {
+            "kcal": 200,
+            "fat": 10,
+            "satFat": 5,
+            "carbs": 26,
+            "fiber": 1,
+            "sugar": 18,
+            "protein": 2,
+            "sodium": 125,
+            "cholesterol": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-bread-bites",
+      "name": "Cinnamon Bread Bites",
+      "category": "Desserts",
+      "role": "dessert",
+      "sizes": [
+        {
+          "label": "4 pieces",
+          "grams": 65,
+          "n": {
+            "kcal": 230,
+            "fat": 9,
+            "satFat": 4,
+            "carbs": 30,
+            "fiber": 1,
+            "sugar": 4,
+            "protein": 5,
+            "sodium": 160,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ranch-dipping-cup",
+      "name": "Ranch Dipping Cup",
+      "category": "Dipping Cups",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 cup",
+          "grams": 35,
+          "n": {
+            "kcal": 160,
+            "fat": 17,
+            "satFat": 3,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 0,
+            "sodium": 300,
+            "cholesterol": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "blue-cheese-dipping-cup",
+      "name": "Blue Cheese Dipping Cup",
+      "category": "Dipping Cups",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 cup",
+          "grams": 35,
+          "n": {
+            "kcal": 200,
+            "fat": 21,
+            "satFat": 4,
+            "carbs": 2,
+            "fiber": 0,
+            "sugar": 1,
+            "protein": 1,
+            "sodium": 270,
+            "cholesterol": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "garlic-dipping-cup",
+      "name": "Garlic Dipping Cup",
+      "category": "Dipping Cups",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 cup",
+          "grams": 28,
+          "n": {
+            "kcal": 250,
+            "fat": 28,
+            "satFat": 5,
+            "carbs": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 170,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "marinara-dipping-cup",
+      "name": "Marinara Dipping Cup",
+      "category": "Dipping Cups",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 cup",
+          "grams": 57,
+          "n": {
+            "kcal": 30,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 6,
+            "fiber": 0,
+            "sugar": 4,
+            "protein": 0,
+            "sodium": 290,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "hot-buffalo-dipping-cup",
+      "name": "Hot Buffalo Dipping Cup",
+      "category": "Dipping Cups",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 cup",
+          "grams": 35,
+          "n": {
+            "kcal": 15,
+            "fat": 1,
+            "satFat": 0,
+            "carbs": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "protein": 0,
+            "sodium": 860,
+            "cholesterol": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "honey-bbq-dipping-cup",
+      "name": "Honey BBQ Dipping Cup",
+      "category": "Dipping Cups",
+      "role": "extra",
+      "sizes": [
+        {
+          "label": "1 cup",
+          "grams": 35,
+          "n": {
+            "kcal": 70,
+            "fat": 0,
+            "satFat": 0,
+            "carbs": 17,
+            "fiber": 1,
+            "sugar": 15,
+            "protein": 0,
+            "sodium": 310,
+            "cholesterol": 0
+          }
+        }
+      ]
+    }
+  ]
+}
