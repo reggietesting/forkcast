@@ -84,11 +84,19 @@ function fromUsda(f: UsdaFood): Food {
   }
 }
 
-export async function searchUsdaBranded(q: string, signal?: AbortSignal): Promise<Food[]> {
+export function fuzzify(q: string): string {
+  return q
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((w) => (w.replace(/[^\p{L}\p{N}]/gu, '').length >= 4 ? `${w.replace(/[~'’]/g, '')}~` : w))
+    .join(' ')
+}
+
+export async function searchUsdaBranded(q: string, signal?: AbortSignal, fuzzy = false): Promise<Food[]> {
   const url = new URL('https://api.nal.usda.gov/fdc/v1/foods/search')
   url.searchParams.set('api_key', usdaKey())
-  url.searchParams.set('query', q)
-  url.searchParams.set('pageSize', '25')
+  url.searchParams.set('query', fuzzy ? fuzzify(q) : q)
+  url.searchParams.set('pageSize', fuzzy ? '50' : '25')
   url.searchParams.set('dataType', 'Branded')
   const r = await fetch(url, { signal })
   if (r.status === 429) throw new RateLimited('USDA rate limit')
@@ -165,9 +173,9 @@ function fromOff(p: OffProduct): Food | null {
 
 const OFF_FIELDS = 'code,product_name,brands,nutriments,serving_size,serving_quantity'
 
-export async function searchOff(q: string, signal?: AbortSignal): Promise<Food[]> {
+export async function searchOff(q: string, signal?: AbortSignal, fuzzy = false): Promise<Food[]> {
   const url = new URL('https://search.openfoodfacts.org/search')
-  url.searchParams.set('q', q)
+  url.searchParams.set('q', fuzzy ? fuzzify(q) : q)
   url.searchParams.set('page_size', '25')
   url.searchParams.set('fields', OFF_FIELDS)
   const r = await fetch(url, { signal })

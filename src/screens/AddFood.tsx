@@ -5,7 +5,8 @@ import { openSheet, closeSheet, toast } from '../ui/nav'
 import { IconBarcode, IconBolt, IconLabel, IconSearch, IconPlus } from '../ui/icons'
 import { useAppState } from '../store'
 import { searchLocal } from '../food/local'
-import { searchOff, searchUsdaBranded, RateLimited } from '../food/remote'
+import { searchOff, searchUsdaBranded, RateLimited, fuzzify } from '../food/remote'
+import { suggestQueries } from '../food/fuzzy'
 import { frequentFoods, myFoods, quickPortion, recentFoods, searchMine, suggestedFor } from '../food/library'
 import { FoodDetail, MEALS, MacroDots, SourceBadge, defaultPortion } from './FoodDetail'
 import { fmt, portionNutrients, describePortion, totalOf } from '../nutrients'
@@ -67,6 +68,21 @@ function FoodRow(props: { food: Food; portion?: Portion; onClick: () => void; on
   )
 }
 
+function interleave(a: Food[], b: Food[]): Food[] {
+  const list: Food[] = []
+  const seen = new Set<string>()
+  for (let i = 0; i < Math.max(a.length, b.length); i++) {
+    for (const f of [a[i], b[i]]) {
+      if (!f) continue
+      const key = `${f.name}|${f.brand ?? ''}`.toLowerCase()
+      if (seen.has(key)) continue
+      seen.add(key)
+      list.push(f)
+    }
+  }
+  return list
+}
+
 export function AddFood(props: { date: string; meal: Meal; onPick?: PickHandler; pickLabel?: string }) {
   const s = useAppState()
   const [meal, setMeal] = useState<Meal>(props.meal)
@@ -77,6 +93,7 @@ export function AddFood(props: { date: string; meal: Meal; onPick?: PickHandler;
   const [remoteState, setRemoteState] = useState<'idle' | 'loading' | 'done' | 'error' | 'limited'>('idle')
   const abortRef = useRef<AbortController | null>(null)
 
+  const [didYouMean, setDidYouMean] = useState<string[]>([])
   const mine = useMemo(() => searchMine(s, q), [s, q])
 
   useEffect(() => {
@@ -85,6 +102,7 @@ export function AddFood(props: { date: string; meal: Meal; onPick?: PickHandler;
       setLocal([])
       setRemote([])
       setRemoteState('idle')
+      setDidYouMean([])
       return
     }
     const t1 = window.setTimeout(() => {
@@ -96,25 +114,28 @@ export function AddFood(props: { date: string; meal: Meal; onPick?: PickHandler;
       const ac = new AbortController()
       abortRef.current = ac
       setRemoteState('loading')
-      Promise.allSettled([searchOff(query, ac.signal), searchUsdaBranded(query, ac.signal)]).then(([off, usda]) => {
+      setDidYouMean([])
+      const run = async () => {
+        const [off, usda] = await Promise.allSettled([searchOff(query, ac.signal), searchUsdaBranded(query, ac.signal)])
         if (ac.signal.aborted) return
-        const list: Food[] = []
-        const seen = new Set<string>()
         const a = off.status === 'fulfilled' ? off.value : []
         const b = usda.status === 'fulfilled' ? usda.value : []
-        for (let i = 0; i < Math.max(a.length, b.length); i++) {
-          for (const f of [a[i], b[i]]) {
-            if (!f) continue
-            const key = `${f.name}|${f.brand ?? ''}`.toLowerCase()
-            if (seen.has(key)) continue
-            seen.add(key)
-            list.push(f)
-          }
+        let list = interleave(a, b)
+        const limited = usda.status === 'rejected' && usda.reason instanceof RateLimited
+        const failed = off.status === 'rejected' && usda.status === 'rejected'
+        if (list.length < 4 && !failed && fuzzify(query) !== query) {
+          setRemote(list)
+          const [fo, fu] = await Promise.allSettled([searchOff(query, ac.signal, true), searchUsdaBranded(query, ac.signal, true)])
+          if (ac.signal.aborted) return
+          const fa = fo.status === 'fulfilled' ? fo.value : []
+          const fb = fu.status === 'fulfilled' ? fu.value : []
+          setDidYouMean(suggestQueries(query, [...fb, ...fa]))
+          list = interleave([...a, ...fa], [...b, ...fb])
         }
         setRemote(list)
-        const limited = usda.status === 'rejected' && usda.reason instanceof RateLimited
-        setRemoteState(off.status === 'rejected' && usda.status === 'rejected' ? (limited ? 'limited' : 'error') : limited ? 'limited' : 'done')
-      })
+        setRemoteState(failed ? (limited ? 'limited' : 'error') : limited ? 'limited' : 'done')
+      }
+      run()
     }, 550)
     return () => {
       window.clearTimeout(t1)
@@ -197,6 +218,16 @@ export function AddFood(props: { date: string; meal: Meal; onPick?: PickHandler;
 
       {searching ? (
         <>
+          {didYouMean.length > 0 && (
+            <div className="notice" style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+              <span>Did you mean</span>
+              {didYouMean.map((d) => (
+                <button key={d} className="chip on" onClick={() => setQ(d)}>
+                  {d}
+                </button>
+              ))}
+            </div>
+          )}
           {mine.length > 0 && (
             <Card title="Yours">
               {mine.map((f) => (

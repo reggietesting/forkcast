@@ -1,4 +1,5 @@
 import type { Food, NutrientKey, Nutrients } from '../types'
+import { allowedTypos, closeWord } from './fuzzy'
 
 type Row = [string, 's' | 'r', ...(number | null)[]]
 
@@ -103,6 +104,30 @@ export async function searchLocal(q: string, limit = 40): Promise<Food[]> {
     hits.push({ s: s + (it.survey ? 3 : 0) + (/\braw\b/.test(it.name) ? -1 : 0), row: it.row })
   }
   hits.sort((a, b) => b.s - a.s)
+  if (hits.length < 5 && tokens.some((t) => allowedTypos(t) > 0)) {
+    const seen = new Set(hits.map((h) => h.row))
+    const fuzzy: { s: number; row: unknown[] }[] = []
+    for (const it of idx) {
+      if (seen.has(it.row)) continue
+      let misses = 0
+      const fixed: string[] = []
+      const ok = tokens.every((t) => {
+        if (it.words.some((w) => w.startsWith(t))) {
+          fixed.push(t)
+          return true
+        }
+        const w = it.words.find((x) => closeWord(t, x))
+        if (!w) return false
+        misses++
+        fixed.push(w)
+        return true
+      })
+      if (!ok || !misses) continue
+      fuzzy.push({ s: scoreName(it.name, it.words, fixed) - misses * 3 + (it.survey ? 3 : 0), row: it.row })
+    }
+    fuzzy.sort((a, b) => b.s - a.s)
+    hits.push(...fuzzy.slice(0, limit - hits.length))
+  }
   return hits.slice(0, limit).map((h) => toFood(h.row))
 }
 
